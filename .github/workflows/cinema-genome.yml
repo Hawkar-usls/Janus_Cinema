@@ -1,0 +1,39 @@
+name: CINEMA R1.4 cultural genome
+on:
+  push:
+    branches: [main]
+    paths: ['cinema/genome*.py','.github/workflows/cinema-genome.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinema-genome
+  cancel-in-progress: false
+jobs:
+  genome:
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Verify exact SHA-256 sources
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,re
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          c=os.environ["GITHUB_SHA"]
+          assert re.fullmatch("[a-f0-9]{64}",c)
+          for name in ("__init__","rashomon","skill_coverage","spiral","spiral_runner","genome","genome_runner"):
+              path="cinema/"+name+".py"
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+path+"?ref="+c
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:d=json.load(r)
+              raw=base64.b64decode(d["content"])
+              assert d["path"]==path and hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==d["sha"]
+              p=Path(path);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          PY
+      - run: python -m cinema.genome
+      - env:
+          CINEMA_WRITE_TOKEN: ${{ github.token }}
+        run: python -m cinema.genome_runner

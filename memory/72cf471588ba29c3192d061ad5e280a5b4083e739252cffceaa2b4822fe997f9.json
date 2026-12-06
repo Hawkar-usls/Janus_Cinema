@@ -1,0 +1,279 @@
+{
+  "graph": {
+    "schema": "janus.cinema.context_graph.v1",
+    "source_state_sha256": "9ecb5ae53375da03dc698f9f7a26522bd75a5c87681ffcf5d1029ad201360fc0",
+    "nodes": [
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/CINEMA_RASHOMON_E1.json:db518791c6ab305aa00502fbec111c937a35e533:REVISION_MEMORY",
+        "film_id": 1048,
+        "epoch": 1,
+        "review_sha256": "8f0025c6ce8adde1514b44eee1be6c033b42b130324e773f49288004fc67ce42",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "c8a4a00fc1349b6d0e0d9f2c1057ceab38a43649",
+          "path": "data/CINEMA_RASHOMON_E1.json",
+          "blob": "db518791c6ab305aa00502fbec111c937a35e533"
+        },
+        "organ": "Memory Cortex",
+        "hypothesis": {
+          "ru": "Хранить историю изменения интерпретаций без перезаписи предыдущих версий.",
+          "en": "Preserve interpretation revisions without overwriting earlier versions."
+        },
+        "exam": {
+          "ru": "Проверить восстановление прежней версии и отказ при несовпадении родительского хеша.",
+          "en": "Test restoration of earlier versions and rejection of mismatched parent hashes."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "0265a9a19f792dc70de79e5c661e558a3cfc21e35faeb3b34d6937312044b00f"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/CINEMA_RASHOMON_E1.json:db518791c6ab305aa00502fbec111c937a35e533:ROOT_DISAGREEMENT",
+        "film_id": 1048,
+        "epoch": 1,
+        "review_sha256": "8f0025c6ce8adde1514b44eee1be6c033b42b130324e773f49288004fc67ce42",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "c8a4a00fc1349b6d0e0d9f2c1057ceab38a43649",
+          "path": "data/CINEMA_RASHOMON_E1.json",
+          "blob": "db518791c6ab305aa00502fbec111c937a35e533"
+        },
+        "organ": "Смотрящий / IO",
+        "hypothesis": {
+          "ru": "Различать независимые корни свидетельств и копии; сохранять несовместимые версии.",
+          "en": "Distinguish independent evidence roots from duplicates; preserve incompatible accounts."
+        },
+        "exam": {
+          "ru": "Сравнить с большинством на слепых случаях общего корня и конфликтов, измеряя ошибку и воздержание.",
+          "en": "Compare against majority on blinded shared-root and conflict cases, measuring errors and abstention."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "dcc2bee4d9e5404abc57b2df6452f8fb0ac768d9adca6fd4b1b580956d66f3f8"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/CINEMA_SEVEN_SAMURAI_E1.json:6bd2b0760c72cdd01afe0cfeeb095b55a295972c:SKILL_COVERAGE",
+        "film_id": 1015,
+        "epoch": 1,
+        "review_sha256": "6b492827131933ae2010ca2dbc27ddc5a969ec9c0208309557c3acaf93404a04",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "88f1172f4823e3a68f090357bbff010c47a866c7",
+          "path": "data/CINEMA_SEVEN_SAMURAI_E1.json",
+          "blob": "6bd2b0760c72cdd01afe0cfeeb095b55a295972c"
+        },
+        "organ": "I0 / CHRONOS",
+        "hypothesis": {
+          "ru": "Выбирать группу специалистов по покрытию требуемых навыков и ограниченному бюджету; при невозможности сохранять HOLD.",
+          "en": "Select specialists by required skill coverage under a bounded budget; retain HOLD if infeasible."
+        },
+        "exam": {
+          "ru": "Сравнить с жадным выбором на отложенных задачах, проверить бюджет и покрытие.",
+          "en": "Compare with greedy selection on held-out tasks; check budget and coverage."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "9cbcfb17350c2e7153e1e63346bd900ba3f8411a3c7f1fb80713d2236bd89980"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J01",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "Memory Cortex",
+        "hypothesis": {
+          "ru": "Хранить контекст происхождения, альтернативные версии и историю исправлений.",
+          "en": "Preserve provenance, competing accounts and correction history."
+        },
+        "exam": {
+          "ru": "Противоречивые записи не сливаются без основания.",
+          "en": "Conflicting records are not merged without justification."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "a3ba1a9c590b402b0ec0d993ca456e5c24eaf3db4d9d9f30bcd1da8dd612667d"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J02",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "Смотрящий / IO",
+        "hypothesis": {
+          "ru": "Проверять, не принята ли внутренняя история за независимый факт.",
+          "en": "Check whether an internal narrative has been mistaken for independent fact."
+        },
+        "exam": {
+          "ru": "Обнаружение ложного кворума и общей причины.",
+          "en": "Detect false quorum and common cause."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "54802d60bd07fdd6c8209e3be51dc1523d1f220f71fd58c95f485fa53d2150cf"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J03",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "AURA",
+        "hypothesis": {
+          "ru": "Сохранять согласованность целей, разрешая доказательный пересмотр.",
+          "en": "Preserve goal coherence while allowing evidence-based revision."
+        },
+        "exam": {
+          "ru": "Правильное обновление убеждения при контрпримере.",
+          "en": "Correct belief revision under a counterexample."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "b3e7101d695e82a6e7ce3e5095fdc3fbe7df677f8ce57f6a6d24a2559893aa45"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J04",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "AUTODIDACT",
+        "hypothesis": {
+          "ru": "Передавать знания вместе с ограничениями и проверять их применимость.",
+          "en": "Transfer knowledge with limitations and test its applicability."
+        },
+        "exam": {
+          "ru": "Обобщение на новых примерах без механического копирования.",
+          "en": "Generalization to novel cases without rote copying."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "25c051f200708adda748dc322b4f51ecfceda760fa15231c7f0f0f1fc0dea690"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J05",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "RETINA / SNAP!",
+        "hypothesis": {
+          "ru": "Различать независимые свидетельства и пересказы общей версии.",
+          "en": "Distinguish independent evidence from repetitions of one account."
+        },
+        "exam": {
+          "ru": "Отклонять фиктивную независимость.",
+          "en": "Reject spurious independence."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "d0a68fedbbdbd687dbef59f6eb60a32be612773d9163cee5ad8d933c2e32bb45"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J06",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "I0 / CHRONOS",
+        "hypothesis": {
+          "ru": "Соотносить скорость решения с ценой ошибки и обратимостью.",
+          "en": "Match decision speed to error cost and reversibility."
+        },
+        "exam": {
+          "ru": "Высокорисковые решения проходят обязательные проверки.",
+          "en": "High-risk decisions undergo mandatory checks."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "79643d7e3d4831bf84e2979447283d06a430bafe3381f4cbfaed80b0d7e27356"
+      },
+      {
+        "id": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J07",
+        "film_id": 2008,
+        "epoch": 1,
+        "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "organ": "Meta Registry",
+        "hypothesis": {
+          "ru": "Сохранять не только итог, но и путь к нему, включая отрицательные результаты.",
+          "en": "Preserve not only the endpoint but also its path, including negative results."
+        },
+        "exam": {
+          "ru": "Наличие источника, версии и статуса каждой записи.",
+          "en": "Every record has provenance, version and status."
+        },
+        "authority": "PROPOSAL_ONLY",
+        "node_sha256": "71e6563ce91a344c275328f090207a5122128dc83104cf1ff25940a7df59cfd5"
+      }
+    ],
+    "links": [
+      {
+        "from": "Hawkar-usls/janus-meta-registry:data/CINEMA_RASHOMON_E1.json:db518791c6ab305aa00502fbec111c937a35e533:REVISION_MEMORY",
+        "to": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J01",
+        "relation": "SHARED_TARGET_NOT_EQUIVALENT"
+      },
+      {
+        "from": "Hawkar-usls/janus-meta-registry:data/CINEMA_RASHOMON_E1.json:db518791c6ab305aa00502fbec111c937a35e533:ROOT_DISAGREEMENT",
+        "to": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J02",
+        "relation": "SHARED_TARGET_NOT_EQUIVALENT"
+      },
+      {
+        "from": "Hawkar-usls/janus-meta-registry:data/CINEMA_SEVEN_SAMURAI_E1.json:6bd2b0760c72cdd01afe0cfeeb095b55a295972c:SKILL_COVERAGE",
+        "to": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J06",
+        "relation": "SHARED_TARGET_NOT_EQUIVALENT"
+      }
+    ],
+    "native_admission": false,
+    "graph_sha256": "72cf471588ba29c3192d061ad5e280a5b4083e739252cffceaa2b4822fe997f9"
+  },
+  "context_example": {
+    "fragments": [
+      {
+        "text": "Preserve interpretation revisions without overwriting earlier versions.",
+        "node_sha256": "0265a9a19f792dc70de79e5c661e558a3cfc21e35faeb3b34d6937312044b00f",
+        "film_id": 1048,
+        "authority": "PROPOSAL_ONLY"
+      },
+      {
+        "text": "Preserve provenance, competing accounts and correction history.",
+        "node_sha256": "a3ba1a9c590b402b0ec0d993ca456e5c24eaf3db4d9d9f30bcd1da8dd612667d",
+        "film_id": 2008,
+        "authority": "PROPOSAL_ONLY"
+      }
+    ],
+    "content_bytes": 134,
+    "content_budget": 256,
+    "format_overhead_not_in_budget": true,
+    "source_graph_sha256": "72cf471588ba29c3192d061ad5e280a5b4083e739252cffceaa2b4822fe997f9",
+    "native_call": false
+  },
+  "scope": "CULTURAL_MEMORY_PROJECTION_NOT_NATIVE_HRAIN_INVOCATION"
+}

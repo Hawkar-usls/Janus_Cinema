@@ -1,0 +1,41 @@
+name: CINEMA R1.3 cultural metabolism
+on:
+  push:
+    branches: [main]
+    paths: ['cinema/skill_coverage.py','cinema/test_skill_coverage.py','cinema/metabolism_r13.py','.github/workflows/cinema-metabolism.yml']
+  schedule:
+    - cron: '49 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinema-review-spiral
+  cancel-in-progress: false
+jobs:
+  metabolism:
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - name: Verify exact SHA-256 files
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,re
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          c=os.environ["GITHUB_SHA"]
+          assert re.fullmatch("[a-f0-9]{64}",c)
+          for name in ("__init__","rashomon","spiral","spiral_runner","skill_coverage","test_skill_coverage","metabolism_r13"):
+              path="cinema/"+name+".py"
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+path+"?ref="+c
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:d=json.load(r)
+              raw=base64.b64decode(d["content"])
+              assert d["path"]==path and hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==d["sha"]
+              p=Path(path);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          PY
+      - run: python -m cinema.test_skill_coverage
+      - env:
+          CINEMA_WRITE_TOKEN: ${{ github.token }}
+        run: python -m cinema.metabolism_r13

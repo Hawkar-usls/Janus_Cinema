@@ -1,0 +1,48 @@
+{
+  "schema": "janus.cinema.capability.candidate.v1",
+  "id": "LOGICAL_CORTEX_CULTURAL_R17",
+  "status": "EXECUTABLE_RESEARCH_CANDIDATE__HOME_HOLD",
+  "implementation": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "c742f5e2f6bc0059e8f847e04daa5b258fbcf881",
+    "path": "janus_model/logical_cortex.py",
+    "call": "choose(classify(model,text),neural_callback,policy)"
+  },
+  "candidate_sha256": "6d676009306be9131f1a677f5e837ad012f69d58422a8b98864b8244b2bbc9bb",
+  "receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "b8a201094054681033a2dae87418473e5661abe8",
+    "path": "key-history/metabolism/cinema-r17-47710127263.json",
+    "blob": "13309b03d005ce2026e2b524495f6de30ee9e5eb",
+    "sha256": "87a4653448b8568f979d59d9a172941e90a5ee84425fda50eb69faf11432b59c",
+    "run_id": 47710127263
+  },
+  "metrics": {
+    "logical": {
+      "correct": 24,
+      "n": 30,
+      "neural_calls": 0
+    },
+    "neural": {
+      "correct": 16,
+      "n": 30,
+      "neural_calls": 30
+    },
+    "hybrid": {
+      "correct": 24,
+      "n": 30,
+      "neural_calls": 3
+    },
+    "retention": {
+      "anchor_after": 1.7524126768112183,
+      "anchor_before": 1.7524126768112183,
+      "core_bitwise_unchanged": true,
+      "fixed_after": 0,
+      "fixed_before": 0
+    }
+  },
+  "scope": "English synthetic five-class cultural theme classification; no formal reasoning claim or production invocation",
+  "parent_adapter": "9c50ac0dd4a9d35d011c77ba2beae5b6ae4bd18bab55c670255fed4edbcb5018",
+  "home_admission": false,
+  "paid_budget": 0
+}

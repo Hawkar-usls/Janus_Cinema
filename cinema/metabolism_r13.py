@@ -17,11 +17,12 @@ def main():
         if e.code!=404:raise
         old=None
     if old:print("ALREADY_DELIVERED");return
-    rh=head(REG)
+    rh="88f1172f4823e3a68f090357bbff010c47a866c7" # verified immutable archive from automatic registry relay
     try:archive=call(REG+"/contents/"+ARCH+"?ref="+rh)
     except HTTPError as e:
         if e.code==404:print("HOLD_ARCHIVE_PENDING");return
         raise
+    if archive["sha"]!="6bd2b0760c72cdd01afe0cfeeb095b55a295972c":raise ValueError("archive blob pin")
     doc=json.loads(blob(REG,rh,ARCH,archive["sha"]))
     if doc.get("id")!="CINEMA_SEVEN_SAMURAI_E1" or doc.get("film",{}).get("catalog_id")!=1015 or not doc.get("archivist_receipt") or doc["review"]["full_film_viewed"] is not False:raise ValueError("archive identity")
     try:review=json.loads(blob(REPO,h,REVIEW))

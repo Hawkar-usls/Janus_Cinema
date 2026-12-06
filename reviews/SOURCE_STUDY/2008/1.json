@@ -1,0 +1,18 @@
+{
+  "schema": "janus.cinema.review.v1",
+  "film_id": 2008,
+  "epoch": 1,
+  "mode": "SOURCE_STUDY",
+  "parent_sha256": null,
+  "experience_refs": [
+    "legacy:SAMURAI"
+  ],
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+    "path": "data/Самурай.json",
+    "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+  },
+  "origin": "historical archive import; primary film not directly inspected",
+  "full_film_viewed": false
+}

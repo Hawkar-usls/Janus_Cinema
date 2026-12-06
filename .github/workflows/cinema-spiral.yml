@@ -1,0 +1,42 @@
+name: CINEMA R1.2 review spiral and RUBICON
+on:
+  push:
+    branches: [main]
+    paths: ['reviews/**','cinema/spiral*.py','.janus/CINEMA_SPIRAL.json','.github/workflows/cinema-spiral.yml']
+  schedule:
+    - cron: '43 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinema-review-spiral
+  cancel-in-progress: false
+jobs:
+  compile:
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Load and verify exact SHA-256 source
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,re
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          commit=os.environ["GITHUB_SHA"]
+          assert re.fullmatch("[a-f0-9]{64}",commit)
+          for name in ("cinema/__init__.py","cinema/spiral.py","cinema/spiral_runner.py"):
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+commit
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:
+                  d=json.load(r)
+              raw=base64.b64decode(d["content"])
+              assert hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==d["sha"] and d["path"]==name
+              p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          PY
+      - run: python -m cinema.spiral
+      - name: Compile real RUBICON proposals and persist progress
+        env:
+          CINEMA_WRITE_TOKEN: ${{ github.token }}
+        run: python -m cinema.spiral_runner

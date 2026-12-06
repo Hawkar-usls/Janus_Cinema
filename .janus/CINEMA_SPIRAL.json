@@ -1,0 +1,30 @@
+{
+  "schema": "janus.cinema.spiral.v1",
+  "catalog_pin": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "8efcc95efb4dad390cc20d1095d3192620ee999a",
+    "path": "data/JANUS_FILMS_LIBRARY.json",
+    "count": 1202
+  },
+  "law": "Every catalog item receives a separate bilingual cultural archive before Rubicon compilation; each next pass preserves previous reviews and binds a changed experience snapshot.",
+  "tracks": [
+    "SOURCE_STUDY",
+    "FULL_VIEW"
+  ],
+  "full_view_requires": "lawfully accessible complete media, verified coverage and provenance; source summaries never count",
+  "epoch_rule": "No next epoch until every item in that track has an accepted review; changed experience required for each successor; unresolved or inaccessible items remain pending",
+  "rubicon": {
+    "repository": "Hawkar-usls/Demi_Head",
+    "commit": "402f42826e01e7f56347cea2cac1b7afd2d53be5",
+    "path": "tools/rubicon_builder_r1.cjs",
+    "blob": "f096e61975b41e3f777589bd884291a2a966870b",
+    "scope": "existing proposal compiler, not runtime admission"
+  },
+  "quota": {
+    "controller": "DEMIURGE_KEY_ROWAN",
+    "paid_budget": 0,
+    "local_pc": false
+  },
+  "retention": "Append immutable review records; do not delete previous interpretations; separate evidence from hypotheses; hold on unchanged context.",
+  "status": "SPIRAL_LEDGER_AND_COMPILER_BRIDGE_CANDIDATE"
+}

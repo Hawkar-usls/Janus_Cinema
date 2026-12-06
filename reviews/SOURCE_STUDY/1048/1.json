@@ -1,0 +1,19 @@
+{
+  "schema": "janus.cinema.review.v1",
+  "film_id": 1048,
+  "epoch": 1,
+  "mode": "SOURCE_STUDY",
+  "parent_sha256": null,
+  "experience_refs": [
+    "Hawkar-usls/Janus_Cinema:receipts/R11_RASHOMON.json",
+    "legacy:SAMURAI"
+  ],
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "c8a4a00fc1349b6d0e0d9f2c1057ceab38a43649",
+    "path": "data/CINEMA_RASHOMON_E1.json",
+    "blob": "db518791c6ab305aa00502fbec111c937a35e533"
+  },
+  "origin": "assistant-authored source interpretation",
+  "full_film_viewed": false
+}

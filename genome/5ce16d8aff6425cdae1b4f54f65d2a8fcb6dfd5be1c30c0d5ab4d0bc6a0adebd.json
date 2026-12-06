@@ -1,0 +1,70 @@
+{
+  "schema": "janus.cinema.genome.receipt.v1",
+  "genome": {
+    "schema": "janus.cinema.genome.v1",
+    "parent_sha256": null,
+    "nodes": [
+      {
+        "id": "RASHOMON",
+        "film_id": 1048,
+        "receipt_sha256": "9149f45945b6ccd2f0d582a40b902845a86a79c32f15cf16e89a8e69c11ce65f",
+        "capabilities": [
+          "evidence_gate"
+        ],
+        "observed": {
+          "wrong_before": 3,
+          "wrong_after": 0,
+          "abstain_after": 5,
+          "total": 8
+        }
+      },
+      {
+        "id": "SKILL_COVERAGE",
+        "film_id": 1015,
+        "receipt_sha256": "29764040043928b9d95e06292984fd3857650553528c1654c8afce7e1c730f79",
+        "capabilities": [
+          "budgeted_team"
+        ],
+        "observed": {
+          "optimal_before": 5,
+          "optimal_after": 6,
+          "total": 6
+        }
+      }
+    ],
+    "evidence_class": "SYNTHETIC_CANDIDATE_ONLY",
+    "native_admission": false,
+    "gs_delta": null,
+    "genome_sha256": "5ce16d8aff6425cdae1b4f54f65d2a8fcb6dfd5be1c30c0d5ab4d0bc6a0adebd"
+  },
+  "composition": {
+    "schema": "janus.cinema.composition.v1",
+    "genome_sha256": "5ce16d8aff6425cdae1b4f54f65d2a8fcb6dfd5be1c30c0d5ab4d0bc6a0adebd",
+    "operations": [
+      "RASHOMON",
+      "SKILL_COVERAGE"
+    ],
+    "status": "CANDIDATE",
+    "forecast": {
+      "kind": "HEURISTIC_NOT_CALIBRATED",
+      "expected_benefit": "reduce false dispatch and meet budget",
+      "probability": null
+    },
+    "native_admission": false
+  },
+  "home": {
+    "status": "HOLD",
+    "required": [
+      "independent SNAP receipt with authenticated source",
+      "retention and transfer exam",
+      "HOME runtime actuator receipt"
+    ],
+    "native_admission": false,
+    "gs_delta": null
+  },
+  "retina": "HOLD_MEDIA_RIGHTS_OR_IDENTITY",
+  "paid_budget": 0,
+  "native_training": false,
+  "independent_snap": false,
+  "receipt_sha256": "e3f33fe442dcd0fd63cfa0390b23e411b5c1269dda94c7c0087600f90b5262fc"
+}

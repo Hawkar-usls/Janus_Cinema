@@ -16,7 +16,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - name: Load exact SHA-256 source through GitHub API
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,re
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          commit=os.environ["GITHUB_SHA"]
+          assert re.fullmatch("[a-f0-9]{64}",commit)
+          for name in ("cinema/__init__.py","cinema/rashomon.py","cinema/test_rashomon.py","cinema/relay_r11.py"):
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+commit
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:
+                  data=json.load(r)
+              raw=base64.b64decode(data["content"])
+              blob=hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+              assert blob==data["sha"] and data["path"]==name
+              p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          print("SHA256_BLOB_VERIFIED")
+          PY
       - run: python -m cinema.test_rashomon
       - run: python -m cinema.test_rashomon exam
   relay:
@@ -27,9 +44,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
+      - name: Load exact SHA-256 source through GitHub API
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os,re
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          commit=os.environ["GITHUB_SHA"]
+          assert re.fullmatch("[a-f0-9]{64}",commit)
+          for name in ("cinema/__init__.py","cinema/rashomon.py","cinema/test_rashomon.py","cinema/relay_r11.py"):
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+commit
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:
+                  data=json.load(r)
+              raw=base64.b64decode(data["content"])
+              blob=hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+              assert blob==data["sha"] and data["path"]==name
+              p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          print("SHA256_BLOB_VERIFIED")
+          PY
       - env:
           CINEMA_WRITE_TOKEN: ${{ github.token }}
         run: python -m cinema.relay_r11

@@ -1,0 +1,82 @@
+{
+  "schema": "janus.cinema.r13.result.v1",
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "88f1172f4823e3a68f090357bbff010c47a866c7",
+    "path": "data/CINEMA_SEVEN_SAMURAI_E1.json",
+    "blob": "6bd2b0760c72cdd01afe0cfeeb095b55a295972c"
+  },
+  "archivist_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "9856862ce85ef49d13aacb5b4bec3bab9fed6d28",
+    "path": "key-history/metabolism/cinema-r13-1015-e1.json",
+    "blob": "9f4b49fb6c7334aeb47e91f97d030718b9a23808",
+    "receipt_sha256": "177c8b22343d0e755edfdace027738fc3e6328dec048d1a84cda4b9cbd648503",
+    "run_id": "47706661127",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "review_sha256": "6b492827131933ae2010ca2dbc27ddc5a969ec9c0208309557c3acaf93404a04",
+  "rubicon_proposal": {
+    "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_SEVEN_SAMURAI_E1.json:6bd2b0760c72cdd01afe0cfeeb095b55a295972c:SKILL_COVERAGE",
+    "mechanism_id": "CINEMA_SEVEN_SAMURAI_E1.SKILL_COVERAGE",
+    "organ": "I0 / CHRONOS",
+    "template": "cost-risk-routing",
+    "hypothesis": {
+      "ru": "Выбирать группу специалистов по покрытию требуемых навыков и ограниченному бюджету; при невозможности сохранять HOLD.",
+      "en": "Select specialists by required skill coverage under a bounded budget; retain HOLD if infeasible."
+    },
+    "exam": {
+      "ru": "Сравнить с жадным выбором на отложенных задачах, проверить бюджет и покрытие.",
+      "en": "Compare with greedy selection on held-out tasks; check budget and coverage."
+    },
+    "state": "PROPOSAL_ONLY",
+    "requirements": [
+      "review source and interpretation",
+      "implement isolated adapter",
+      "compare against baseline",
+      "run independent holdout",
+      "human review and explicit admission"
+    ]
+  },
+  "materializer": "REVIEWED_AUTHORED_TEMPLATE__NOT_AUTONOMOUS_CODE_GENERATION",
+  "mechanism": "cinema/skill_coverage.py",
+  "cross_film": "RASHOMON gating before skill coverage",
+  "exam": {
+    "calibration": {
+      "exact": {
+        "optimal_or_correct_hold": 2,
+        "hold": 0,
+        "cost_regret": 0,
+        "total": 2
+      },
+      "greedy": {
+        "optimal_or_correct_hold": 1,
+        "hold": 1,
+        "cost_regret": 0,
+        "total": 2
+      }
+    },
+    "selected": "exact",
+    "candidate": {
+      "optimal_or_correct_hold": 6,
+      "hold": 2,
+      "cost_regret": 0,
+      "total": 6
+    },
+    "baseline": {
+      "optimal_or_correct_hold": 5,
+      "hold": 3,
+      "cost_regret": 0,
+      "total": 6
+    },
+    "evidence_class": "AUTHORED_SYNTHETIC_HOLDOUT",
+    "native_training": false,
+    "independent_snap": false,
+    "gs_delta": null
+  },
+  "state_sha256": "9ecb5ae53375da03dc698f9f7a26522bd75a5c87681ffcf5d1029ad201360fc0",
+  "native_admission": false,
+  "paid_budget": 0,
+  "run_id": "47707039439",
+  "receipt_sha256": "29764040043928b9d95e06292984fd3857650553528c1654c8afce7e1c730f79"
+}

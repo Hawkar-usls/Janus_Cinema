@@ -1,0 +1,18 @@
+{
+  "schema": "janus.cinema.review.v1",
+  "film_id": 1015,
+  "epoch": 1,
+  "mode": "SOURCE_STUDY",
+  "parent_sha256": null,
+  "experience_refs": [
+    "spiral:d562b354099e6622864163ab59c81284ce46fe60231d3f9a32b86e68762c9d13"
+  ],
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "88f1172f4823e3a68f090357bbff010c47a866c7",
+    "path": "data/CINEMA_SEVEN_SAMURAI_E1.json",
+    "blob": "6bd2b0760c72cdd01afe0cfeeb095b55a295972c"
+  },
+  "origin": "AUTOMATIC_ARCHIVE_PULL__REVIEWED_RULE",
+  "full_film_viewed": false
+}

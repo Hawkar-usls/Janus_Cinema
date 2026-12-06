@@ -35,6 +35,10 @@ def main():
         review={"schema":"janus.cinema.review.v1","film_id":1015,"epoch":1,"mode":"SOURCE_STUDY","parent_sha256":None,"experience_refs":doc["review"]["experience_refs"],"archive":{"repository":REG,"commit":rh,"path":ARCH,"blob":archive["sha"]},"origin":"AUTOMATIC_ARCHIVE_PULL__REVIEWED_RULE","full_film_viewed":False}
         h=create(REVIEW,review,token)
     elif review["archive"]["blob"]!=archive["sha"]:raise ValueError("archive conflict")
+    # Recover from completed review creation or another harmless head advance.
+    h=head(REPO)
+    live=json.loads(blob(REPO,h,REVIEW))
+    if digest(live)!=digest(review):raise ValueError("review changed")
     os.environ["GITHUB_SHA"]=h
     refresh()
     h=head(REPO);state=json.loads(blob(REPO,h,"state/SPIRAL.json"))

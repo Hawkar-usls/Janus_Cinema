@@ -10,6 +10,9 @@ class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*a,**kw):return None
 def call(path,method="GET",body=None,token=None):
     headers={"User-Agent":"JANUS-CINEMA-SPIRAL","Accept":"application/vnd.github+json"}
+    if method=="GET" and path.startswith(REPO+"/"):
+        token=token or os.environ.get("CINEMA_WRITE_TOKEN")
+        headers["Cache-Control"]="no-cache"
     if token:headers["Authorization"]="Bearer "+token
     if body is not None:headers["Content-Type"]="application/json"
     with build_opener(NoRedirect()).open(Request(API+path,headers=headers,method=method,data=json.dumps(body).encode() if body is not None else None),timeout=30) as r:raw=r.read(2000001)

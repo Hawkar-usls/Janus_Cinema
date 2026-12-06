@@ -1,0 +1,13 @@
+{
+  "schema": "janus.key.cinema.request.v1",
+  "request_id": "cinema-r1-film-2008",
+  "organ": "cinema",
+  "film_id": 2008,
+  "purpose": "Discover official or reputable public contextual sources for the SAMURAI reference film; no film media or full scripts.",
+  "capability": "web_search",
+  "max_credits": 1,
+  "paid_budget": 0,
+  "source_url": "https://www.janusfilms.com/films/2008",
+  "expected_output": "SOURCE_DISCOVERY_ONLY",
+  "controller": "Hawkar-usls/Janus-Demiurge"
+}

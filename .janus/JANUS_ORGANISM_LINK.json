@@ -1,0 +1,63 @@
+{
+  "schema": "janus.organism.member_link.v1",
+  "organism_id": "JANUS_FEDERATED_ORGANISM",
+  "canonical_manifest": "Hawkar-usls/Janus:organism/JANUS_ORGANISM_v1.json",
+  "member_repository": "Hawkar-usls/Janus_Cinema",
+  "organ_key": "cinema",
+  "role": "CULTURAL_MECHANISM_EVOLUTION",
+  "consumes": [
+    "ARCHIVAL_RECORD",
+    "TYPED_ROUTE",
+    "SCOUT_REPORT",
+    "BOUNDED_REVIEW",
+    "SIMULATION_TRACE",
+    "MEASUREMENT_RECEIPT"
+  ],
+  "emits": [
+    "CULTURAL_MECHANISM_CANDIDATE",
+    "EXPERIMENT_CONTRACT",
+    "RESOURCE_REQUEST",
+    "NEGATIVE_RESULT",
+    "CHECKPOINT"
+  ],
+  "routes_to": [
+    "gateway",
+    "orchestrator",
+    "memory",
+    "guardian_cortex",
+    "proof_spine",
+    "causal_witness",
+    "hypothesis_metabolism",
+    "simulation_habitat",
+    "measurement_bench",
+    "symbolic_imagination",
+    "left_context",
+    "right_association",
+    "anomaly_lab"
+  ],
+  "authority": "CANDIDATE_GENERATION_AND_SCOPED_TESTING",
+  "evidence_authority": false,
+  "authority_delta": 0,
+  "cross_repo_write_default": "DENY",
+  "resource_policy": {
+    "broker": "Hawkar-usls/Janus-Demiurge",
+    "contract": "protocol/KEY_CINEMA_RESOURCE_ADMISSION.json",
+    "paid_budget": 0,
+    "local_pc": false,
+    "provider_secrets": "CENTRAL_ONLY",
+    "quota": "REQUEST_ONLY_UNTIL_CENTRAL_RESERVATION",
+    "direct_provider_calls": false
+  },
+  "catalog": {
+    "repo": "Hawkar-usls/janus-meta-registry",
+    "path": "data/JANUS_FILMS_LIBRARY.json",
+    "ref": "8efcc95efb4dad390cc20d1095d3192620ee999a",
+    "entries": 1202
+  },
+  "claim_boundary": [
+    "FILM_FICTION != WORLD_EVIDENCE",
+    "MECHANISM_SPEC != ACQUIRED_ABILITY",
+    "MEMBERSHIP != EXECUTION_AUTHORITY",
+    "NO_PAID_FALLBACK"
+  ]
+}

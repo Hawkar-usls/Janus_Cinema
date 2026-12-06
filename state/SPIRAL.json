@@ -1,0 +1,274 @@
+{
+  "schema": "janus.cinema.spiral.state.v1",
+  "source_study": {
+    "track": "SOURCE_STUDY",
+    "epoch": 1,
+    "completed_this_epoch": 2,
+    "catalog_count": 1202,
+    "next_film_id": 1015,
+    "parent_sha256": null,
+    "previous_experience_refs": [],
+    "state": "AWAIT_SOURCE_REVIEW",
+    "quota_controller": "DEMIURGE_KEY_ROWAN"
+  },
+  "full_view": {
+    "track": "FULL_VIEW",
+    "epoch": 1,
+    "completed_this_epoch": 0,
+    "catalog_count": 1202,
+    "next_film_id": 2008,
+    "parent_sha256": null,
+    "previous_experience_refs": [],
+    "state": "HOLD_MEDIA_ACCESS_REQUIRED",
+    "quota_controller": "DEMIURGE_KEY_ROWAN"
+  },
+  "review_count": 2,
+  "rubicon_plans": [
+    {
+      "film_id": 1048,
+      "epoch": 1,
+      "mode": "SOURCE_STUDY",
+      "review_sha256": "8f0025c6ce8adde1514b44eee1be6c033b42b130324e773f49288004fc67ce42",
+      "plan": {
+        "status": "COMPILED_PROPOSALS",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "c8a4a00fc1349b6d0e0d9f2c1057ceab38a43649",
+          "path": "data/CINEMA_RASHOMON_E1.json",
+          "blob": "db518791c6ab305aa00502fbec111c937a35e533"
+        },
+        "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+        "classification": "HYPOTHESIS_NOT_AUTHORITY",
+        "candidates": [
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_RASHOMON_E1.json:db518791c6ab305aa00502fbec111c937a35e533:ROOT_DISAGREEMENT",
+            "mechanism_id": "CINEMA_RASHOMON_E1.ROOT_DISAGREEMENT",
+            "organ": "Смотрящий / IO",
+            "template": "independence-audit",
+            "hypothesis": {
+              "ru": "Различать независимые корни свидетельств и копии; сохранять несовместимые версии.",
+              "en": "Distinguish independent evidence roots from duplicates; preserve incompatible accounts."
+            },
+            "exam": {
+              "ru": "Сравнить с большинством на слепых случаях общего корня и конфликтов, измеряя ошибку и воздержание.",
+              "en": "Compare against majority on blinded shared-root and conflict cases, measuring errors and abstention."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_RASHOMON_E1.json:db518791c6ab305aa00502fbec111c937a35e533:REVISION_MEMORY",
+            "mechanism_id": "CINEMA_RASHOMON_E1.REVISION_MEMORY",
+            "organ": "Memory Cortex",
+            "template": "memory-provenance",
+            "hypothesis": {
+              "ru": "Хранить историю изменения интерпретаций без перезаписи предыдущих версий.",
+              "en": "Preserve interpretation revisions without overwriting earlier versions."
+            },
+            "exam": {
+              "ru": "Проверить восстановление прежней версии и отказ при несовпадении родительского хеша.",
+              "en": "Test restoration of earlier versions and rejection of mismatched parent hashes."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          }
+        ],
+        "native_admission": false,
+        "automatic_execution": false,
+        "authority_delta": 0
+      }
+    },
+    {
+      "film_id": 2008,
+      "epoch": 1,
+      "mode": "SOURCE_STUDY",
+      "review_sha256": "45b0e13de7192aca32e62b4bb1abc18e6bec060f4766a7249199f3dbbab25855",
+      "plan": {
+        "status": "COMPILED_PROPOSALS",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "835c23f7952bbd68f1db98ad0b1a4602f71f4300",
+          "path": "data/Самурай.json",
+          "blob": "ce493919116cc1ffe2cba69d6859d9190c4a5790"
+        },
+        "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+        "classification": "HYPOTHESIS_NOT_AUTHORITY",
+        "candidates": [
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J01",
+            "mechanism_id": "SAMURAI.J01",
+            "organ": "Memory Cortex",
+            "template": "memory-provenance",
+            "hypothesis": {
+              "ru": "Хранить контекст происхождения, альтернативные версии и историю исправлений.",
+              "en": "Preserve provenance, competing accounts and correction history."
+            },
+            "exam": {
+              "ru": "Противоречивые записи не сливаются без основания.",
+              "en": "Conflicting records are not merged without justification."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J02",
+            "mechanism_id": "SAMURAI.J02",
+            "organ": "Смотрящий / IO",
+            "template": "independence-audit",
+            "hypothesis": {
+              "ru": "Проверять, не принята ли внутренняя история за независимый факт.",
+              "en": "Check whether an internal narrative has been mistaken for independent fact."
+            },
+            "exam": {
+              "ru": "Обнаружение ложного кворума и общей причины.",
+              "en": "Detect false quorum and common cause."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J03",
+            "mechanism_id": "SAMURAI.J03",
+            "organ": "AURA",
+            "template": "counterexample-revision",
+            "hypothesis": {
+              "ru": "Сохранять согласованность целей, разрешая доказательный пересмотр.",
+              "en": "Preserve goal coherence while allowing evidence-based revision."
+            },
+            "exam": {
+              "ru": "Правильное обновление убеждения при контрпримере.",
+              "en": "Correct belief revision under a counterexample."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J04",
+            "mechanism_id": "SAMURAI.J04",
+            "organ": "AUTODIDACT",
+            "template": "generalization-exam",
+            "hypothesis": {
+              "ru": "Передавать знания вместе с ограничениями и проверять их применимость.",
+              "en": "Transfer knowledge with limitations and test its applicability."
+            },
+            "exam": {
+              "ru": "Обобщение на новых примерах без механического копирования.",
+              "en": "Generalization to novel cases without rote copying."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J05",
+            "mechanism_id": "SAMURAI.J05",
+            "organ": "RETINA / SNAP!",
+            "template": "witness-independence",
+            "hypothesis": {
+              "ru": "Различать независимые свидетельства и пересказы общей версии.",
+              "en": "Distinguish independent evidence from repetitions of one account."
+            },
+            "exam": {
+              "ru": "Отклонять фиктивную независимость.",
+              "en": "Reject spurious independence."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J06",
+            "mechanism_id": "SAMURAI.J06",
+            "organ": "I0 / CHRONOS",
+            "template": "cost-risk-routing",
+            "hypothesis": {
+              "ru": "Соотносить скорость решения с ценой ошибки и обратимостью.",
+              "en": "Match decision speed to error cost and reversibility."
+            },
+            "exam": {
+              "ru": "Высокорисковые решения проходят обязательные проверки.",
+              "en": "High-risk decisions undergo mandatory checks."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          },
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/Самурай.json:ce493919116cc1ffe2cba69d6859d9190c4a5790:J07",
+            "mechanism_id": "SAMURAI.J07",
+            "organ": "Meta Registry",
+            "template": "lineage-receipt",
+            "hypothesis": {
+              "ru": "Сохранять не только итог, но и путь к нему, включая отрицательные результаты.",
+              "en": "Preserve not only the endpoint but also its path, including negative results."
+            },
+            "exam": {
+              "ru": "Наличие источника, версии и статуса каждой записи.",
+              "en": "Every record has provenance, version and status."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          }
+        ],
+        "native_admission": false,
+        "automatic_execution": false,
+        "authority_delta": 0
+      }
+    }
+  ],
+  "native_admission": false,
+  "paid_budget": 0,
+  "execution_scope": "ARCHIVE_VALIDATION_AND_PROPOSAL_COMPILATION_ONLY",
+  "state_sha256": "d562b354099e6622864163ab59c81284ce46fe60231d3f9a32b86e68762c9d13"
+}

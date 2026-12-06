@@ -1,0 +1,35 @@
+name: CINEMA R1.1 mechanism and KEY relay
+on:
+  push:
+    branches: [main]
+    paths: ['cinema/**','mechanisms/**','.github/workflows/cinema-r11.yml']
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinema-r11
+  cancel-in-progress: false
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m cinema.test_rashomon
+      - run: python -m cinema.test_rashomon exam
+  relay:
+    needs: exam
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          CINEMA_WRITE_TOKEN: ${{ github.token }}
+        run: python -m cinema.relay_r11

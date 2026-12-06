@@ -1,0 +1,32 @@
+{
+  "id": "RASHOMON",
+  "version": "1.0",
+  "film_id": 1048,
+  "title": "Rashomon / Расёмон",
+  "source_urls": [
+    "https://www.janusfilms.com/films/1048",
+    "https://www.criterion.com/current/posts/195-rashomon",
+    "https://www.bfi.org.uk/features/rashomon-effect-akira-kurosawa"
+  ],
+  "source_scope": "Public synopsis and critical context; full film not viewed or ingested.",
+  "decomposition": {
+    "ru": "Противоречивые версии события нельзя отождествлять с независимыми доказательствами; сохранять несогласие и воздерживаться от необоснованного решения.",
+    "en": "Conflicting accounts are not independent evidence; preserve disagreement and abstain when support is insufficient."
+  },
+  "mechanism": {
+    "id": "RASHOMON_ROOT_DISAGREEMENT",
+    "input": "Claims with externally validated source roots and verification flags",
+    "output": "Supported candidate or HOLD, including unverified claims and conflicts",
+    "baseline": "naive report-count majority",
+    "implementation": "cinema/rashomon.py",
+    "exam": "cinema/test_rashomon.py"
+  },
+  "handoff": {
+    "rubicon": "Executable candidate authored in this integration; native RUBICON call pending.",
+    "autodidact": "Select abstention threshold from separate calibration cases, preserve previous policy; neural training not performed.",
+    "snap": "Synthetic held-out fixture exam, independent external exam pending.",
+    "native_admission": false,
+    "gear_score_delta": null
+  },
+  "rights": "No copyrighted media, scripts, subtitles or copied plot text."
+}

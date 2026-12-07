@@ -1,0 +1,40 @@
+{
+  "schema": "janus.cinema.absolute.v1",
+  "id": "ABSOLUTE_CINEMA",
+  "catalog": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "8efcc95efb4dad390cc20d1095d3192620ee999a",
+    "path": "data/JANUS_FILMS_LIBRARY.json",
+    "count": 1202
+  },
+  "stages": [
+    "BEETLE",
+    "RETINA",
+    "SAMURAI",
+    "TACHYON",
+    "MEMORY_CORTEX",
+    "RUBICON",
+    "AUTODIDACT",
+    "SNAP",
+    "NIMB"
+  ],
+  "tracks": {
+    "SOURCE_STUDY": "Partial source-based interpretation; never a full view.",
+    "FULL_VIEW": "Lawful complete media with verified coverage; every stage must pass with evidence."
+  },
+  "requirements": {
+    "BEETLE": "retrieval digest and source identity",
+    "RETINA": "media rights and full visual coverage evidence",
+    "SAMURAI": "source-grounded philosophy and counterinterpretation",
+    "TACHYON": "causal narrative graph and distinction between observation and inference",
+    "MEMORY_CORTEX": "separate RU/EN JSON, immutable registry pin",
+    "RUBICON": "implemented mechanism and source-linked execution receipt, not just a proposal",
+    "AUTODIDACT": "measured learning or explicit unsuccessful attempt, no claim of gain without evidence",
+    "SNAP": "held-out transfer exam with baseline, failures and limits",
+    "NIMB": "immutable experience lineage, prior review retained"
+  },
+  "epoch_rule": "All catalog entries must satisfy all stages of FULL_VIEW before the next full intellectual epoch. SOURCE_STUDY remains a separate partial track. No skipping inaccessible entries.",
+  "paid_budget": 0,
+  "local_pc": false,
+  "authority": "RESEARCH_ONLY"
+}

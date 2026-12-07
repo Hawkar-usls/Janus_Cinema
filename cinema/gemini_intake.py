@@ -2,12 +2,21 @@
 import base64,json,os,re,subprocess
 from pathlib import Path
 from urllib.error import HTTPError
+from urllib.request import Request,build_opener,HTTPRedirectHandler
 from cinema.spiral_runner import call,blob,REPO
 from cinema.spiral import digest
 REG="Hawkar-usls/janus-meta-registry"
 ORIGIN="Hawkar-usls/Janus-Demiurge"
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self,*a,**kw):return None
+def large_tree(repo,h,recursive=False):
+    if repo not in (REG,REPO,ORIGIN) or not re.fullmatch("[a-f0-9]{40}",h):raise ValueError("tree scope")
+    url="https://api.github.com/repos/"+repo+"/git/trees/"+h+("?recursive=1" if recursive else "")
+    with build_opener(NoRedirect()).open(Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"JANUS-CINEMA-R22"}),timeout=25) as r:raw=r.read(16000001)
+    if len(raw)>16000000:raise ValueError("tree bound")
+    return json.loads(raw)
 def tree(repo,h):
-    d=call(repo+"/git/trees/"+h)
+    d=large_tree(repo,h)
     if d.get("truncated"):raise ValueError("incomplete tree")
     return d["tree"]
 def compile_doc(doc,pin):
@@ -31,7 +40,7 @@ def main():
     files=[x for x in tree(REG,dt[0]) if x["type"]=="blob" and re.fullmatch(r"CINEMA_GEMINI_[0-9]+_E1\.json",x["path"])]
     if len(files)>len(ids):raise ValueError("catalog bound")
     ct=call(REPO+"/git/commits/"+head)["tree"]["sha"]
-    existing=call(REPO+"/git/trees/"+ct+"?recursive=1")
+    existing=large_tree(REPO,ct,True)
     if existing.get("truncated"):raise ValueError("intake tree incomplete")
     paths={x["path"] for x in existing["tree"] if x["type"]=="blob"}
     done=0

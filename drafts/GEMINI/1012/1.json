@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1012,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "eecc05c8b5e6ca9cdd65136581a19086b61f780e",
+    "path": "data/CINEMA_GEMINI_1012_E1.json",
+    "blob": "2b20650b1d3171a9c67bd41a625cd4b3855fcae6"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "1343e74307aff88120a2466ae3ac72c2052c5958",
+    "path": "key-history/metabolism/cinema-gemini-film-1012.json",
+    "blob": "7ff8b690b2ddf346e52815cca23daa58f0a11a3c",
+    "receipt_sha256": "8abe6c915460e7bfa3b301504f2ea4162d4b69a60775487f10c3fa602489f738",
+    "run_id": "47793773196",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "eecc05c8b5e6ca9cdd65136581a19086b61f780e",
+      "path": "data/CINEMA_GEMINI_1012_E1.json",
+      "blob": "2b20650b1d3171a9c67bd41a625cd4b3855fcae6"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1012_E1.json:2b20650b1d3171a9c67bd41a625cd4b3855fcae6:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1012_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Способность реконструировать нелинейные нарративы из фрагментарных воспоминаний субъекта.",
+          "en": "The ability to reconstruct non-linear narratives from the subject's fragmentary memories."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать повторяющиеся эмоциональные триггеры в хаотичном потоке воспоминаний?",
+          "en": "Can the system identify recurring emotional triggers within a chaotic stream of memories?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1012_E1.json:2b20650b1d3171a9c67bd41a625cd4b3855fcae6:AUTODIDACT",
+        "mechanism_id": "CINEMA_GEMINI_1012_E1.AUTODIDACT",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Анализ мета-уровней повествования для выявления саморефлексии автора.",
+          "en": "Analysis of meta-narrative levels to identify authorial self-reflection."
+        },
+        "exam": {
+          "ru": "Способна ли система отличить вымысел внутри вымысла от реальности персонажа?",
+          "en": "Is the system capable of distinguishing fiction within fiction from the character's reality?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "1b4c70245a10007f2ba08db723539d606cbafac4b5e873ba93b0a68c6bd967ca"
+}

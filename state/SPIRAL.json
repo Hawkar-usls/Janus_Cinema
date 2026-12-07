@@ -3,9 +3,9 @@
   "source_study": {
     "track": "SOURCE_STUDY",
     "epoch": 1,
-    "completed_this_epoch": 3,
+    "completed_this_epoch": 4,
     "catalog_count": 1202,
-    "next_film_id": 1825,
+    "next_film_id": 1011,
     "parent_sha256": null,
     "previous_experience_refs": [],
     "state": "AWAIT_SOURCE_REVIEW",
@@ -22,7 +22,7 @@
     "state": "HOLD_MEDIA_ACCESS_REQUIRED",
     "quota_controller": "DEMIURGE_KEY_ROWAN"
   },
-  "review_count": 3,
+  "review_count": 4,
   "rubicon_plans": [
     {
       "film_id": 1015,
@@ -118,6 +118,50 @@
             "exam": {
               "ru": "Проверить восстановление прежней версии и отказ при несовпадении родительского хеша.",
               "en": "Test restoration of earlier versions and rejection of mismatched parent hashes."
+            },
+            "state": "PROPOSAL_ONLY",
+            "requirements": [
+              "review source and interpretation",
+              "implement isolated adapter",
+              "compare against baseline",
+              "run independent holdout",
+              "human review and explicit admission"
+            ]
+          }
+        ],
+        "native_admission": false,
+        "automatic_execution": false,
+        "authority_delta": 0
+      }
+    },
+    {
+      "film_id": 1825,
+      "epoch": 1,
+      "mode": "SOURCE_STUDY",
+      "review_sha256": "9240d613a4b412ccba29aa9fd058257841764ae7195d5b3dae391a4ac182abe4",
+      "plan": {
+        "status": "COMPILED_PROPOSALS",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "a6b3d71061a7a6766c299f5aaa7573515ccb0e20",
+          "path": "data/CINEMA_SOLARIS_E1.json",
+          "blob": "b97f206e2df1074ed4a2b383a79d50a8cd0969ba"
+        },
+        "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+        "classification": "HYPOTHESIS_NOT_AUTHORITY",
+        "candidates": [
+          {
+            "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_SOLARIS_E1.json:b97f206e2df1074ed4a2b383a79d50a8cd0969ba:PERCEPTION_PROVENANCE",
+            "mechanism_id": "CINEMA_SOLARIS_E1.PERCEPTION_PROVENANCE",
+            "organ": "Memory Cortex",
+            "template": "memory-provenance",
+            "hypothesis": {
+              "ru": "Отделять внутреннее воспоминание или вывод от независимого наблюдения; сохранять оба с происхождением.",
+              "en": "Separate internal recollection or inference from independent observation while preserving both with provenance."
+            },
+            "exam": {
+              "ru": "Проверить, что повторное внутреннее сообщение не увеличивает независимый кворум свидетельств.",
+              "en": "Verify that repeated internal reports do not increase the independent evidence quorum."
             },
             "state": "PROPOSAL_ONLY",
             "requirements": [
@@ -314,5 +358,5 @@
   "native_admission": false,
   "paid_budget": 0,
   "execution_scope": "ARCHIVE_VALIDATION_AND_PROPOSAL_COMPILATION_ONLY",
-  "state_sha256": "9ecb5ae53375da03dc698f9f7a26522bd75a5c87681ffcf5d1029ad201360fc0"
+  "state_sha256": "f7a6ed537c5cee1fd830af9b2fbb4a624221d60892835d6869ae4eb91d0cc00c"
 }

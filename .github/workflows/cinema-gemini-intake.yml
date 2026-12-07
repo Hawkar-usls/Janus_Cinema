@@ -1,0 +1,37 @@
+name: CINEMA Gemini RUBICON intake
+on:
+  push:
+    branches: [main]
+    paths: ['cinema/gemini_intake.py','.github/workflows/cinema-gemini-intake.yml']
+  schedule:
+    - cron: '33 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinema-gemini-intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Load verified SHA256 sources
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          for name in ("cinema/__init__.py","cinema/spiral.py","cinema/spiral_runner.py","cinema/gemini_intake.py"):
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+os.environ["GITHUB_SHA"]
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:d=json.load(r)
+              raw=base64.b64decode(d["content"])
+              assert d["path"]==name and hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==d["sha"]
+              p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          PY
+      - env:
+          CINEMA_WRITE_TOKEN: ${{ github.token }}
+        run: python -m cinema.gemini_intake

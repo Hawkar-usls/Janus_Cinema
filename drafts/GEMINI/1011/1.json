@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1011,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "a041e447e17775f3fa726d0f8d1888e2d80d64be",
+    "path": "data/CINEMA_GEMINI_1011_E1.json",
+    "blob": "a9af3fd992bc5069cfed46f5e32628a49f71c4aa"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "f58cdec6d50b41ae082c64632dc18388563fe52a",
+    "path": "key-history/metabolism/cinema-gemini-47792836157.json",
+    "blob": "bad622b7fcb5ee14dfc94ad50f0d0f0c0d9b3591",
+    "receipt_sha256": "92f87e20c92d0225c24b10a782b2e2aacb37d0c713864a67c9406da5d3cd25f1",
+    "run_id": "47792836157",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "a041e447e17775f3fa726d0f8d1888e2d80d64be",
+      "path": "data/CINEMA_GEMINI_1011_E1.json",
+      "blob": "a9af3fd992bc5069cfed46f5e32628a49f71c4aa"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1011_E1.json:a9af3fd992bc5069cfed46f5e32628a49f71c4aa:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1011_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоциональной дистанции между персонажами в моменты кризиса.",
+          "en": "Analysis of emotional distance between characters during moments of crisis."
+        },
+        "exam": {
+          "ru": "Определить, меняется ли интенсивность взаимодействия героев после инцидента.",
+          "en": "Determine if the intensity of character interaction shifts following the incident."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "faec2ea8819786e71bfda67b7be6506ae8a89f2279d403be029de4f519c0a8ec"
+}

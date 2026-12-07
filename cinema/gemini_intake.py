@@ -10,7 +10,7 @@ ORIGIN="Hawkar-usls/Janus-Demiurge"
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*a,**kw):return None
 def large_tree(repo,h,recursive=False):
-    if repo not in (REG,REPO,ORIGIN) or not re.fullmatch("[a-f0-9]{40}",h):raise ValueError("tree scope")
+    if repo not in (REG,REPO,ORIGIN) or not re.fullmatch("(?:[a-f0-9]{40}|[a-f0-9]{64})",h):raise ValueError("tree scope")
     url="https://api.github.com/repos/"+repo+"/git/trees/"+h+("?recursive=1" if recursive else "")
     with build_opener(NoRedirect()).open(Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"JANUS-CINEMA-R22"}),timeout=25) as r:raw=r.read(16000001)
     if len(raw)>16000000:raise ValueError("tree bound")

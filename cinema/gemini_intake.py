@@ -30,11 +30,16 @@ def main():
     if len(dt)!=1:raise ValueError("registry tree")
     files=[x for x in tree(REG,dt[0]) if x["type"]=="blob" and re.fullmatch(r"CINEMA_GEMINI_[0-9]+_E1\.json",x["path"])]
     if len(files)>len(ids):raise ValueError("catalog bound")
+    ct=call(REPO+"/git/commits/"+head)["tree"]["sha"]
+    existing=call(REPO+"/git/trees/"+ct+"?recursive=1")
+    if existing.get("truncated"):raise ValueError("intake tree incomplete")
+    paths={x["path"] for x in existing["tree"] if x["type"]=="blob"}
     done=0
     for f in sorted(files,key=lambda f:int(f["path"].split("_")[2])):
         i=int(f["path"].split("_")[2])
         if i not in ids:raise ValueError("catalog id")
         path="drafts/GEMINI/"+str(i)+"/1.json"
+        if path in paths:continue
         try:
             old=json.loads(blob(REPO,call(REPO+"/git/ref/heads/main")["object"]["sha"],path))
             if old["archive"]["blob"]!=f["sha"]:raise ValueError("immutable conflict")

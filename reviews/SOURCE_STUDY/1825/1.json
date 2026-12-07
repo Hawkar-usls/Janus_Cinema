@@ -1,0 +1,18 @@
+{
+  "schema": "janus.cinema.review.v1",
+  "film_id": 1825,
+  "epoch": 1,
+  "mode": "SOURCE_STUDY",
+  "parent_sha256": null,
+  "experience_refs": [
+    "spiral:9ecb5ae53375da03dc698f9f7a26522bd75a5c87681ffcf5d1029ad201360fc0"
+  ],
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "a6b3d71061a7a6766c299f5aaa7573515ccb0e20",
+    "path": "data/CINEMA_SOLARIS_E1.json",
+    "blob": "b97f206e2df1074ed4a2b383a79d50a8cd0969ba"
+  },
+  "origin": "CHATGPT_AUTHORED_SOURCE_STUDY__NOT_NATIVE_JANUS",
+  "full_film_viewed": false
+}

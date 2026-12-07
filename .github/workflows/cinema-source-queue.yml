@@ -1,0 +1,37 @@
+name: CINEMA fair source acquisition
+on:
+  push:
+    branches: [main]
+    paths: ['cinema/source_queue.py','.github/workflows/cinema-source-queue.yml']
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinema-source-queue
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - name: Load SHA256 verified source
+        run: |
+          python - <<'PY'
+          import base64,hashlib,json,os
+          from pathlib import Path
+          from urllib.request import Request,urlopen
+          for name in ("cinema/__init__.py","cinema/spiral.py","cinema/spiral_runner.py","cinema/source_queue.py"):
+              url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+os.environ["GITHUB_SHA"]
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:d=json.load(r)
+              raw=base64.b64decode(d["content"])
+              assert d["path"]==name and hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==d["sha"]
+              p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          PY
+      - env:
+          CINEMA_WRITE_TOKEN: ${{ github.token }}
+        run: python -m cinema.source_queue

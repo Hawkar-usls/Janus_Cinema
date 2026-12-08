@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1013,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "9a276daffdc02c0cf5c80fde2d174c2eb33a86f4",
+    "path": "data/CINEMA_GEMINI_1013_E1.json",
+    "blob": "9a17c45d29565ad19d7efe511b8da13ef2cbb354"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "44a65d14d40bcac90bd7a57ef58efb42bea67cc9",
+    "path": "key-history/metabolism/cinema-gemini-film-1013.json",
+    "blob": "d3d94870ea70872995feb2638526c65c0bc265af",
+    "receipt_sha256": "26ad3fdb3ce8fd490a65476ed06d9b422380497c287c4c5cdd08d74a05d6e2fb",
+    "run_id": "47947690001",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "9a276daffdc02c0cf5c80fde2d174c2eb33a86f4",
+      "path": "data/CINEMA_GEMINI_1013_E1.json",
+      "blob": "9a17c45d29565ad19d7efe511b8da13ef2cbb354"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1013_E1.json:9a17c45d29565ad19d7efe511b8da13ef2cbb354:AUTODIDACT",
+        "mechanism_id": "CINEMA_GEMINI_1013_E1.AUTODIDACT",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Анализ паттернов поведения героя для выявления корреляции между социальной средой и девиантным поведением.",
+          "en": "Analysis of character behavior patterns to identify correlations between social environment and deviant behavior."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать эскалацию правонарушений на основе описания школьной и семейной среды?",
+          "en": "Can the system predict the escalation of offenses based on the description of the school and family environment?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "cacc313f3232d358dfe150ced32ef2f2a5deb0e279cd0dfab77370e6350c648e"
+}

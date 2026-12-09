@@ -18,4 +18,4 @@ concurrency:
 jobs:
   node:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
-    uses: Hawkar-usls/Janus-Demiurge/.github/workflows/conductor-repository-node-r23.yml@e12e1f5e66338e34b6430814c3d25b848002c06d
+    uses: Hawkar-usls/Janus-Demiurge/.github/workflows/conductor-repository-node-r23.yml@992c55e013d3763cc4ca93ab9f79b938e1f1b0fd

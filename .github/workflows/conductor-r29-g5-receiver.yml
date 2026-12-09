@@ -22,18 +22,18 @@ jobs:
       - name: Fail closed unless G5 was durably exported
         run: |
           set -euo pipefail
-          git ls-remote --exit-code --heads https://github.com/Hawkar-usls/janus-lapis.git refs/heads/neural-mesh/g5-lapis-48366795270
+          git ls-remote --exit-code --heads https://github.com/Hawkar-usls/janus-lapis.git refs/heads/neural-mesh/g5-lapis-48367822088
       - uses: actions/checkout@v4
         with:
           repository: Hawkar-usls/janus-lapis
-          ref: neural-mesh/g5-lapis-48366795270
+          ref: neural-mesh/g5-lapis-48367822088
           path: export
           fetch-depth: 2
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: Hawkar-usls/janus-lapis
-          ref: fe94f092e1b21750df743d4947d93757966b86f6
+          ref: ac938dfb905f7122dab62e5ca08829f48e74a03e
           path: lapis
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -59,21 +59,21 @@ jobs:
       - name: Authenticate export ancestry and original examination
         run: |
           set -euo pipefail
-          test "$(git -C export rev-parse HEAD^)" = b03bc0c89baddff9c56fdcbdf6984002603d3b36
+          test "$(git -C export rev-parse HEAD^)" = 8968d99a7233d5c7de3ceefbdd83206a1eb55a2c
           python - <<'PY'
           import hashlib,json,urllib.request,os
           from pathlib import Path
-          d=Path("export/neural_mesh/g5-lapis-48366795270")
+          d=Path("export/neural_mesh/g5-lapis-48367822088")
           r=json.loads((d/"export.json").read_text())
           assert r["schema"]=="janus.conductor.r29.export.v1"
-          assert r["source_repository"]=="Hawkar-usls/janus-lapis" and r["source_run"]=="48366795270"
-          assert r["source_head"]=="fe94f092e1b21750df743d4947d93757966b86f6" and r["production_promotion"] is False
+          assert r["source_repository"]=="Hawkar-usls/janus-lapis" and r["source_run"]=="48367822088"
+          assert r["source_head"]=="ac938dfb905f7122dab62e5ca08829f48e74a03e" and r["production_promotion"] is False
           assert set(r["files"])=={"adapter_model.safetensors","adapter_config.json","training.json","exam.json"}
           for n,h in r["files"].items():
               p=d/n;assert p.is_file() and not p.is_symlink() and p.stat().st_size<6_000_000
               assert hashlib.sha256(p.read_bytes()).hexdigest()==h
           assert r["candidate_sha256"]==r["files"]["adapter_model.safetensors"]!=r["parent_sha256"]
-          for run,head in ((r["source_run"],r["source_head"]),(r["export_run"],"b03bc0c89baddff9c56fdcbdf6984002603d3b36")):
+          for run,head in ((r["source_run"],r["source_head"]),(r["export_run"],"8968d99a7233d5c7de3ceefbdd83206a1eb55a2c")):
               assert str(run).isdigit()
               req=urllib.request.Request("https://api.github.com/repos/Hawkar-usls/janus-lapis/actions/runs/"+str(run),headers={"Accept":"application/vnd.github+json","User-Agent":"janus-conductor-r29"})
               with urllib.request.urlopen(req,timeout=20) as f: a=json.load(f)
@@ -102,7 +102,7 @@ jobs:
           from tools import essence_v48_recurrent_neural as neural
           from tools import essence_v57_functional_lora as oracle
           root=Path(os.environ["GITHUB_WORKSPACE"])
-          d=root/"export/neural_mesh/g5-lapis-48366795270"
+          d=root/"export/neural_mesh/g5-lapis-48367822088"
           t=json.loads((d/"training.json").read_text())
           e=json.loads((d/"exam.json").read_text())
           receipt=json.loads((d/"export.json").read_text())
@@ -113,6 +113,8 @@ jobs:
           s.parent_check()
           fresh=s.pairs("exam")
           assert s.digest(fresh)==e["exam_digest"] and s.sha(s.DATA)==e["source_sha256"]
+          assert s.sha(s.ARCHIVE)==e["archive_sha256"]==t["archive_sha256"]
+          assert t["data_origin"]==e["data_origin"]=="NATIVE_LAPIS_COMPUTATIONAL_SCORER"
           historic=oracle.rows(oracle.LOCK["heldout_seed"],oracle.LOCK["heldout_count"],"heldout")
           old=oracle.legacy()+oracle.frozen_memory(s.SOURCE)
           cohort=fresh+historic+old

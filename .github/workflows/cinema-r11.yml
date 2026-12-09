@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
     paths: ['cinema/**','mechanisms/**','.github/workflows/cinema-r11.yml']
+  pull_request:
+    branches: [main]
+    paths: ['cinema/**','mechanisms/**','.github/workflows/cinema-r11.yml']
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:
@@ -17,6 +20,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Load exact SHA-256 source through GitHub API
+        env:
+          CINEMA_READ_TOKEN: ${{ github.token }}
         run: |
           python - <<'PY'
           import base64,hashlib,json,os,re
@@ -26,7 +31,7 @@ jobs:
           assert re.fullmatch("[a-f0-9]{64}",commit)
           for name in ("cinema/__init__.py","cinema/rashomon.py","cinema/test_rashomon.py","cinema/relay_r11.py"):
               url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+commit
-              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json","Authorization":"Bearer "+os.environ["CINEMA_READ_TOKEN"]}),timeout=20) as r:
                   data=json.load(r)
               raw=base64.b64decode(data["content"])
               blob=hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
@@ -45,6 +50,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Load exact SHA-256 source through GitHub API
+        env:
+          CINEMA_READ_TOKEN: ${{ github.token }}
         run: |
           python - <<'PY'
           import base64,hashlib,json,os,re
@@ -54,7 +61,7 @@ jobs:
           assert re.fullmatch("[a-f0-9]{64}",commit)
           for name in ("cinema/__init__.py","cinema/rashomon.py","cinema/test_rashomon.py","cinema/relay_r11.py"):
               url="https://api.github.com/repos/Hawkar-usls/Janus_Cinema/contents/"+name+"?ref="+commit
-              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json"}),timeout=20) as r:
+              with urlopen(Request(url,headers={"User-Agent":"JANUS-CINEMA-CI","Accept":"application/vnd.github+json","Authorization":"Bearer "+os.environ["CINEMA_READ_TOKEN"]}),timeout=20) as r:
                   data=json.load(r)
               raw=base64.b64decode(data["content"])
               blob=hashlib.sha256(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()

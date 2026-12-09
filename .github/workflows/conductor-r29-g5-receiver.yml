@@ -1,0 +1,144 @@
+name: CONDUCTOR R2.9B G5 neural inheritance receiver
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/conductor-r29-g5-receiver.yml'
+permissions:
+  contents: read
+concurrency:
+  group: conductor-r29-g5-cinema
+  cancel-in-progress: false
+env:
+  HF_HUB_DISABLE_TELEMETRY: '1'
+  HF_HUB_DOWNLOAD_TIMEOUT: '120'
+  TOKENIZERS_PARALLELISM: 'false'
+  OMP_NUM_THREADS: '4'
+jobs:
+  receive:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - name: Fail closed unless G5 was durably exported
+        run: |
+          set -euo pipefail
+          git ls-remote --exit-code --heads https://github.com/Hawkar-usls/janus-lapis.git refs/heads/neural-mesh/g5-lapis-48367822088
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: neural-mesh/g5-lapis-48367822088
+          path: export
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: ac938dfb905f7122dab62e5ca08829f48e74a03e
+          path: lapis
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: bc927add0bb1613ae16e138aa06194270ff8ef08
+          path: examiner
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 890a69e7b9abd8fd0886515490b4f237ada05dcf
+          path: weights
+          persist-credentials: false
+          sparse-checkout: |
+            models/v54gen0003
+            models/v57funcgen0004
+            research/essence/functional_v57_state/ledger.json
+            research/essence/peer_v48_state/ledger.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Authenticate export ancestry and original examination
+        run: |
+          set -euo pipefail
+          test "$(git -C export rev-parse HEAD^)" = 8968d99a7233d5c7de3ceefbdd83206a1eb55a2c
+          python - <<'PY'
+          import hashlib,json,urllib.request,os
+          from pathlib import Path
+          d=Path("export/neural_mesh/g5-lapis-48367822088")
+          r=json.loads((d/"export.json").read_text())
+          assert r["schema"]=="janus.conductor.r29.export.v1"
+          assert r["source_repository"]=="Hawkar-usls/janus-lapis" and r["source_run"]=="48367822088"
+          assert r["source_head"]=="ac938dfb905f7122dab62e5ca08829f48e74a03e" and r["production_promotion"] is False
+          assert set(r["files"])=={"adapter_model.safetensors","adapter_config.json","training.json","exam.json"}
+          for n,h in r["files"].items():
+              p=d/n;assert p.is_file() and not p.is_symlink() and p.stat().st_size<6_000_000
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==h
+          assert r["candidate_sha256"]==r["files"]["adapter_model.safetensors"]!=r["parent_sha256"]
+          for run,head in ((r["source_run"],r["source_head"]),(r["export_run"],"8968d99a7233d5c7de3ceefbdd83206a1eb55a2c")):
+              assert str(run).isdigit()
+              req=urllib.request.Request("https://api.github.com/repos/Hawkar-usls/janus-lapis/actions/runs/"+str(run),headers={"Accept":"application/vnd.github+json","User-Agent":"janus-conductor-r29"})
+              with urllib.request.urlopen(req,timeout=20) as f: a=json.load(f)
+              assert a["head_sha"]==head and a["status"]=="completed" and a["conclusion"]=="success"
+          PY
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface/hub
+          key: conductor-r29-cpu-py311-torch251-peft0132-qwen05b-7ae5576-v1
+      - name: Install pinned CPU runtime
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check transformers==4.48.3 peft==0.13.2 safetensors==0.5.3
+      - name: Actual CINEMA runner inference of inherited G5 and full rollback
+        working-directory: examiner
+        env:
+          PYTHONPATH: ${{ github.workspace }}/examiner:${{ github.workspace }}/lapis/research/conductor
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,resource,subprocess,time,torch
+          from pathlib import Path
+          import r28_lapis_specialization as s
+          from tools import essence_v48_recurrent_neural as neural
+          from tools import essence_v57_functional_lora as oracle
+          root=Path(os.environ["GITHUB_WORKSPACE"])
+          d=root/"export/neural_mesh/g5-lapis-48367822088"
+          t=json.loads((d/"training.json").read_text())
+          e=json.loads((d/"exam.json").read_text())
+          receipt=json.loads((d/"export.json").read_text())
+          assert e["status"]=="PASS_SHADOW_PROFILE" and e["full_rollback"] is True
+          assert e["protected_lost"]==e["profile_lost"]==0 and e["profile_gain"]>=3
+          assert t["candidate_sha256"]==e["candidate_sha256"]==receipt["candidate_sha256"]==s.sha(d/"adapter_model.safetensors")
+          assert t["parent_sha256"]==e["parent_sha256"]==s.SHA4
+          s.parent_check()
+          fresh=s.pairs("exam")
+          assert s.digest(fresh)==e["exam_digest"] and s.sha(s.DATA)==e["source_sha256"]
+          assert s.sha(s.ARCHIVE)==e["archive_sha256"]==t["archive_sha256"]
+          assert t["data_origin"]==e["data_origin"]=="NATIVE_LAPIS_COMPUTATIONAL_SCORER"
+          historic=oracle.rows(oracle.LOCK["heldout_seed"],oracle.LOCK["heldout_count"],"heldout")
+          old=oracle.legacy()+oracle.frozen_memory(s.SOURCE)
+          cohort=fresh+historic+old
+          assert len(cohort)==len(e["per_task"])
+          start=time.monotonic();torch.set_num_threads(4);torch.manual_seed(28071)
+          tk,m=s.model4()
+          g4=neural.scores(tk,m,cohort)
+          m.load_adapter(str(d),adapter_name="g5",is_trainable=False);m.set_adapter("g5")
+          g5=neural.scores(tk,m,cohort)
+          m.set_adapter("default");restored=neural.scores(tk,m,cohort)
+          rollback=all(a["answer"]==b["answer"] and abs(a["loss"]-b["loss"])<0.0001 for a,b in zip(g4,restored))
+          same=all(row.get("key")==orig["key"] and a["answer"]==orig["G4"]["answer"] and b["answer"]==orig["G5"]["answer"] and a["exact"]==orig["G4"]["exact"] and b["exact"]==orig["G5"]["exact"] for row,orig,a,b in zip(cohort,e["per_task"],g4,g5))
+          n=len(fresh);gain=sum(x["exact"] for x in g5[:n])-sum(x["exact"] for x in g4[:n])
+          lost=sum(a["exact"] and not b["exact"] for a,b in zip(g4,g5))
+          passed=rollback and same and gain>=3 and lost==0 and gain==e["profile_gain"]
+          out={"schema":"janus.conductor.r29.receiver.v1","receiver":os.environ["GITHUB_REPOSITORY"],"run_id":os.environ["GITHUB_RUN_ID"],"source_run":receipt["source_run"],"export_run":receipt["export_run"],"export_commit":subprocess.check_output(["git","-C",str(root/"export"),"rev-parse","HEAD"],text=True).strip(),"candidate_sha256":receipt["candidate_sha256"],"parent_sha256":s.SHA4,"profile_count":n,"protected_count":len(cohort)-n,"profile_gain":gain,"lost":lost,"source_per_task_reproduced":same,"full_rollback":rollback,"seconds":time.monotonic()-start,"peak_rss_kib":resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,"status":"PASS_NEURAL_HEREDITY_REPLAY" if passed else "HOLD","new_training":False,"cinema_native_profile_measured":False,"production_promotion":False,"canonical_gs_delta":0}
+          (root/"r29-receiver.json").write_text(json.dumps(out,sort_keys=True,indent=2)+"\n")
+          print(json.dumps(out,sort_keys=True))
+          assert passed
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r29-receiver-${{ github.run_id }}
+          path: r29-receiver.json
+          retention-days: 30
+          if-no-files-found: warn

@@ -1,0 +1,197 @@
+name: CONDUCTOR R3.0 cumulative neural evolution CINEMA
+on:
+  pull_request:
+    paths:
+      - 'research/conductor/r30_cumulative_neural.py'
+      - '.github/workflows/conductor-r30-cumulative.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: conductor-r30-cinema
+  cancel-in-progress: false
+env:
+  HF_HUB_DISABLE_TELEMETRY: '1'
+  HF_HUB_DOWNLOAD_TIMEOUT: '120'
+  TOKENIZERS_PARALLELISM: 'false'
+  OMP_NUM_THREADS: '4'
+  CINEMA_SOURCE_SHA: a712f8e911f4c5ddc87c86dec16ca182840a8e4c090cd82678bc0a6adcbd829c
+jobs:
+  admission:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Require successful real G5 source and CINEMA receiver
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48367929143" | jq -e '.status=="completed" and .conclusion=="success"'
+          curl --fail --silent --show-error --max-time 30 https://api.github.com/repos/Hawkar-usls/janus-lapis/actions/runs/48367822088 | jq -e '.head_sha=="ac938dfb905f7122dab62e5ca08829f48e74a03e" and .status=="completed" and .conclusion=="success"'
+          git ls-remote --exit-code --heads https://github.com/Hawkar-usls/janus-lapis.git refs/heads/neural-mesh/g5-lapis-48367822088
+  train:
+    needs: admission
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: r30
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a712f8e911f4c5ddc87c86dec16ca182840a8e4c090cd82678bc0a6adcbd829c
+          path: cinema-source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: neural-mesh/g5-lapis-48367822088
+          path: export
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: ac938dfb905f7122dab62e5ca08829f48e74a03e
+          path: lapis
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: bc927add0bb1613ae16e138aa06194270ff8ef08
+          path: examiner
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 890a69e7b9abd8fd0886515490b4f237ada05dcf
+          path: weights
+          persist-credentials: false
+          sparse-checkout: |
+            models/v54gen0003
+            models/v57funcgen0004
+            research/essence/functional_v57_state/ledger.json
+            research/essence/peer_v48_state/ledger.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367929143
+          name: r29-receiver-48367929143
+          path: receiver
+      - name: Check immutable source ancestry and receiver binding
+        run: |
+          set -euo pipefail
+          test "$(git -C export rev-parse HEAD^)" = 8968d99a7233d5c7de3ceefbdd83206a1eb55a2c
+          test "$(git -C export rev-parse HEAD)" = "$(jq -r .export_commit receiver/r29-receiver.json)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface/hub
+          key: conductor-r29-cpu-py311-torch251-peft0132-qwen05b-7ae5576-v1
+      - name: Install pinned CPU runtime
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check transformers==4.48.3 peft==0.13.2 safetensors==0.5.3
+      - name: Real cumulative LoRA training on CINEMA native source receipts
+        working-directory: examiner
+        env:
+          PYTHONPATH: ${{ github.workspace }}/examiner:${{ github.workspace }}/lapis/research/conductor
+        run: python ../r30/research/conductor/r30_cumulative_neural.py train
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r30-g6-cinema-${{ github.run_id }}
+          path: r30-output/
+          retention-days: 30
+          if-no-files-found: error
+  exam:
+    needs: train
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: r30
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a712f8e911f4c5ddc87c86dec16ca182840a8e4c090cd82678bc0a6adcbd829c
+          path: cinema-source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: neural-mesh/g5-lapis-48367822088
+          path: export
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: ac938dfb905f7122dab62e5ca08829f48e74a03e
+          path: lapis
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: bc927add0bb1613ae16e138aa06194270ff8ef08
+          path: examiner
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 890a69e7b9abd8fd0886515490b4f237ada05dcf
+          path: weights
+          persist-credentials: false
+          sparse-checkout: |
+            models/v54gen0003
+            models/v57funcgen0004
+            research/essence/functional_v57_state/ledger.json
+            research/essence/peer_v48_state/ledger.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367929143
+          name: r29-receiver-48367929143
+          path: receiver
+      - name: Check immutable source ancestry and receiver binding
+        run: |
+          set -euo pipefail
+          test "$(git -C export rev-parse HEAD^)" = 8968d99a7233d5c7de3ceefbdd83206a1eb55a2c
+          test "$(git -C export rev-parse HEAD)" = "$(jq -r .export_commit receiver/r29-receiver.json)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface/hub
+          key: conductor-r29-cpu-py311-torch251-peft0132-qwen05b-7ae5576-v1
+      - name: Install pinned CPU runtime
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check transformers==4.48.3 peft==0.13.2 safetensors==0.5.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: r30-g6-cinema-${{ github.run_id }}
+          path: r30-output/
+      - name: Separate runner cumulative retention and full rollback
+        working-directory: examiner
+        env:
+          PYTHONPATH: ${{ github.workspace }}/examiner:${{ github.workspace }}/lapis/research/conductor
+        run: python ../r30/research/conductor/r30_cumulative_neural.py exam
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r30-exam-${{ github.run_id }}
+          path: r30-output/exam.json
+          retention-days: 30
+          if-no-files-found: warn

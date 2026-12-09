@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1015,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "0c301a63243adfb31890cb5a641a002d0977dfa8",
+    "path": "data/CINEMA_GEMINI_1015_E1.json",
+    "blob": "5936daf7846f6e70b3980c1bde6c8a951122d925"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "cacc33eca16f57fa546db2d4d6360af29443c2ae",
+    "path": "key-history/metabolism/cinema-gemini-film-1015.json",
+    "blob": "63b8f3db326d76e10e476ab072b18c3156b809e2",
+    "receipt_sha256": "302a587539384543ca52eb617034ca5960a6a39f31b7723a591d9794a8f136f9",
+    "run_id": "48175139303",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "0c301a63243adfb31890cb5a641a002d0977dfa8",
+      "path": "data/CINEMA_GEMINI_1015_E1.json",
+      "blob": "5936daf7846f6e70b3980c1bde6c8a951122d925"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1015_E1.json:5936daf7846f6e70b3980c1bde6c8a951122d925:STRATEGIC_ALLIANCE_MODEL",
+        "mechanism_id": "CINEMA_GEMINI_1015_E1.STRATEGIC_ALLIANCE_MODEL",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ динамики власти в асимметричных союзах.",
+          "en": "Analysis of power dynamics in asymmetric alliances."
+        },
+        "exam": {
+          "ru": "Определить, как меняется иерархия между наемниками и заказчиками в ходе конфликта.",
+          "en": "Determine how the hierarchy between mercenaries and clients shifts during the conflict."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "333ddbb7514df9b3948e8edf07f94d2ca0dcfd3487f667854a0ece50477295ac"
+}

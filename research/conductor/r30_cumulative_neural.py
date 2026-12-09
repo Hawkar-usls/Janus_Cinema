@@ -39,6 +39,7 @@ def rows(split):
     records=[r for r in q["records"].values() if r["state"]=="SOURCE_FETCHED" and r["full_film_viewed"] is False and r["native_review"] is False and len(r.get("source_sha256",""))==64]
     records=sorted(records,key=lambda r:r["film_id"])
     assert len(records)>=32 and len({r["source_sha256"] for r in records})==len(records)
+    assert len({r["source_sha256"][:12] for r in records})==len(records)
     # Source identities, not individual prompt strings, are held out.
     part=records[:-8] if split=="train" else records[-8:]
     rng=random.Random(30011 if split=="train" else 30071)
@@ -66,6 +67,7 @@ def rows(split):
                     +"Return only SUPPORT or HOLD for the acquisition status; not for film interpretation.")
             result.append({"key":f"{split}-{i}-{int(positive)}","prompt":prompt,"answer":answer,"roots":[a["source_sha256"],b["source_sha256"]]})
     rng.shuffle(result)
+    assert len({r["prompt"] for r in result})==len(result)
     return result
 def load5(train=False):
     tk,base=neural.v46.tokenizer_and_base({})
@@ -113,7 +115,7 @@ def exam():
     cohort=fresh+old+graph;n=len(fresh)
     torch.manual_seed(30071);torch.set_num_threads(4);start=time.monotonic();tk,m=load5()
     g5=neural.scores(tk,m,cohort)
-    source_reproduced=all(z["key"]==o["key"] and z["answer"]==o["G5"]["answer"] and z["exact"]==o["G5"]["exact"] for z,o in zip(g5[n:n+len(old)],e["per_task"]))
+    source_reproduced=all(row.get("key")==o["key"] and z["answer"]==o["G5"]["answer"] and z["exact"]==o["G5"]["exact"] for row,z,o in zip(old,g5[n:n+len(old)],e["per_task"]))
     m.load_adapter(str(lapis.P3),adapter_name="g3",is_trainable=False);m.set_adapter("g3");g3graph=neural.scores(tk,m,graph)
     m.load_adapter(str(lapis.P4),adapter_name="g4",is_trainable=False);m.set_adapter("g4");g4graph=neural.scores(tk,m,graph)
     m.load_adapter(str(dest),adapter_name="g6",is_trainable=False);m.set_adapter("g6");g6=neural.scores(tk,m,cohort)

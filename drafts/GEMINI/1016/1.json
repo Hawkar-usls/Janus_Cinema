@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1016,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "8fb53b2eda5f8336a1aa0c148d77ac16b7e523ad",
+    "path": "data/CINEMA_GEMINI_1016_E1.json",
+    "blob": "8d274b2c8b2270950a364bcdd89fe8fa7c8035ce"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "f5d4d572c0493337f600c76bb2e8d20f1e3df57c",
+    "path": "key-history/metabolism/cinema-gemini-film-1016.json",
+    "blob": "b2eb4831927bdbd261a494a3a378fc1f4f094082",
+    "receipt_sha256": "e31ff32518057efe4ca245d6bca773750e98dcd524ca8523657d11638ae54f1c",
+    "run_id": "48253654559",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "8fb53b2eda5f8336a1aa0c148d77ac16b7e523ad",
+      "path": "data/CINEMA_GEMINI_1016_E1.json",
+      "blob": "8d274b2c8b2270950a364bcdd89fe8fa7c8035ce"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1016_E1.json:8d274b2c8b2270950a364bcdd89fe8fa7c8035ce:CHESS_STRATEGY_ANALYSIS",
+        "mechanism_id": "CINEMA_GEMINI_1016_E1.CHESS_STRATEGY_ANALYSIS",
+        "organ": "I0 / CHRONOS",
+        "template": "cost-risk-routing",
+        "hypothesis": {
+          "ru": "Анализ шахматной партии как способа управления временем и отсрочки финала.",
+          "en": "Analysis of the chess match as a method of time management and delaying the finale."
+        },
+        "exam": {
+          "ru": "Может ли алгоритм предсказать исход партии на основе психологического состояния игрока?",
+          "en": "Can the algorithm predict the game outcome based on the player's psychological state?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "c8dcfac1b3a2492be7037306324ccd2666cb7f6c9d5f3c5042f6c64f3ad949fd"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1017,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "b426f4828444bb4c608264e9bf041debbf2c9254",
+    "path": "data/CINEMA_GEMINI_1017_E1.json",
+    "blob": "a5b3c0af90f660b167bf74eefca1d9456ff1a643"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "156568e54d4060416549aa21a802d12510d44972",
+    "path": "key-history/metabolism/cinema-gemini-film-1017.json",
+    "blob": "6bf116989c56a3123b64cff8fbdff78573b63bd9",
+    "receipt_sha256": "069c2fec3c076cae93be81adae74fddc17ea52210ce445b64f46be4f93b62fc8",
+    "run_id": "48429841746",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "b426f4828444bb4c608264e9bf041debbf2c9254",
+      "path": "data/CINEMA_GEMINI_1017_E1.json",
+      "blob": "a5b3c0af90f660b167bf74eefca1d9456ff1a643"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1017_E1.json:a5b3c0af90f660b167bf74eefca1d9456ff1a643:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1017_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ ассоциативных связей между текущими событиями и травматическими воспоминаниями.",
+          "en": "Analysis of associative links between current events and traumatic memories."
+        },
+        "exam": {
+          "ru": "Может ли система сопоставить визуальный стимул с эмоционально окрашенным эпизодом из прошлого?",
+          "en": "Can the system map a visual stimulus to an emotionally charged episode from the past?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "92c564897f6c8731de2eee1d4bdd4f3ff89a5cabc5360e0e0284b72575b61d9c"
+}

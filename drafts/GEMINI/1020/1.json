@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1020,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "60e01663ffeadb73174ea43ffa2cbe3cc6cc4fd2",
+    "path": "data/CINEMA_GEMINI_1020_E1.json",
+    "blob": "e987bad065a3ed3882ea1d0380015129baa0a1c1"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "12bd055b885f519d81d5a066c5aad6939723d4d8",
+    "path": "key-history/metabolism/cinema-gemini-film-1020.json",
+    "blob": "5e431ba2f7901a9a6cb6e17dd3317486d21133c8",
+    "receipt_sha256": "569696c4d0943121ea418ec6b9aeed906bf65f02c0bf00c0a18934179ec5993b",
+    "run_id": "48737549526",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "60e01663ffeadb73174ea43ffa2cbe3cc6cc4fd2",
+      "path": "data/CINEMA_GEMINI_1020_E1.json",
+      "blob": "e987bad065a3ed3882ea1d0380015129baa0a1c1"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1020_E1.json:e987bad065a3ed3882ea1d0380015129baa0a1c1:POWER_DYNAMICS_ANALYSIS",
+        "mechanism_id": "CINEMA_GEMINI_1020_E1.POWER_DYNAMICS_ANALYSIS",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ иерархических отношений и принуждения в межличностных связях.",
+          "en": "Analysis of hierarchical relationships and coercion in interpersonal bonds."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать признаки принуждения в диалогах персонажей?",
+          "en": "Can the system identify markers of coercion within character dialogue?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "8198ff2060525898b6731487b4bfec3f5fa3faeeaf2f9db47e278ada37a5143b"
+}

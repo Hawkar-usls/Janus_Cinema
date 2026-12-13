@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1021,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "35467c6f189cf677a46daad80488d9b4d6c353e5",
+    "path": "data/CINEMA_GEMINI_1021_E1.json",
+    "blob": "18450f4f76eb82f13e5b75699f250c126d225fa8"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "a794b7564ed5fe751a08149ad344aa5d2d2039c6",
+    "path": "key-history/metabolism/cinema-gemini-film-1021.json",
+    "blob": "b09f5ea13766f2d8d5170bfab6aa0156f61e7dd9",
+    "receipt_sha256": "eeb5c4515c431b5fec9c951aa2a0b52d89209323074a16747aa8156170d2186a",
+    "run_id": "48912819615",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "35467c6f189cf677a46daad80488d9b4d6c353e5",
+      "path": "data/CINEMA_GEMINI_1021_E1.json",
+      "blob": "18450f4f76eb82f13e5b75699f250c126d225fa8"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1021_E1.json:18450f4f76eb82f13e5b75699f250c126d225fa8:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1021_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ паттернов повторения в поведении персонажей для выявления скрытых эмоциональных привязанностей.",
+          "en": "Analysis of repetition patterns in character behavior to identify latent emotional attachments."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать моменты, когда формальная вежливость маскирует растущую близость?",
+          "en": "Can the system identify moments where formal politeness masks growing intimacy?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1021_E1.json:18450f4f76eb82f13e5b75699f250c126d225fa8:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1021_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Оценка визуальной эстетики и темпа повествования как инструментов передачи невысказанного романтического томления.",
+          "en": "Evaluation of visual aesthetics and narrative pacing as tools for conveying unspoken romantic longing."
+        },
+        "exam": {
+          "ru": "Способна ли система соотнести визуальные маркеры с эмоциональным состоянием героев?",
+          "en": "Is the system capable of correlating visual markers with the characters' emotional states?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "c261f7deedf7c6ffaf203e8b4e5b65cba240614c7bf60a3ea01765ffeaf011b2"
+}

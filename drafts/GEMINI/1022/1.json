@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1022,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "35467c6f189cf677a46daad80488d9b4d6c353e5",
+    "path": "data/CINEMA_GEMINI_1022_E1.json",
+    "blob": "f383964ce78f45874b112149cc58277df9cc8787"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "a794b7564ed5fe751a08149ad344aa5d2d2039c6",
+    "path": "key-history/metabolism/cinema-gemini-film-1022.json",
+    "blob": "b00373d2f3b3c03aa60377288d8f82fc6d92b927",
+    "receipt_sha256": "10cf7047b99e0270b2a5dcaa7ebae0e6279fb33ed78f53bfd3c09d468a27adff",
+    "run_id": "48999866002",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "35467c6f189cf677a46daad80488d9b4d6c353e5",
+      "path": "data/CINEMA_GEMINI_1022_E1.json",
+      "blob": "f383964ce78f45874b112149cc58277df9cc8787"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1022_E1.json:f383964ce78f45874b112149cc58277df9cc8787:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1022_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Способность агрегировать и фильтровать внутренние монологи множества субъектов одновременно.",
+          "en": "The ability to aggregate and filter the internal monologues of multiple subjects simultaneously."
+        },
+        "exam": {
+          "ru": "Может ли система выделить доминирующую эмоциональную доминанту из потока мыслей группы людей?",
+          "en": "Can the system isolate a dominant emotional theme from a stream of thoughts from a group of people?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "a14aed5968411e7be5f447a88feec1925c95315a71c45103c9fc4ae8df092d3b"
+}

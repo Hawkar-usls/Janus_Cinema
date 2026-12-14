@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1023,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "b8e8f38ddf8afeb0386cd1c3e32ee9c7de6d8af3",
+    "path": "data/CINEMA_GEMINI_1023_E1.json",
+    "blob": "e016b714dfc751deabcf48040d217f7b217684ef"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "c06935310313fee72c9aa24fb5811556dc31b00b",
+    "path": "key-history/metabolism/cinema-gemini-film-1023.json",
+    "blob": "d4d0d9340647e29dbecad76e1e393ffc36023532",
+    "receipt_sha256": "56527bd17fed0c9706a0164703d8983236062bb4f69774815a5016fbc862d644",
+    "run_id": "49078661044",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "b8e8f38ddf8afeb0386cd1c3e32ee9c7de6d8af3",
+      "path": "data/CINEMA_GEMINI_1023_E1.json",
+      "blob": "e016b714dfc751deabcf48040d217f7b217684ef"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1023_E1.json:e016b714dfc751deabcf48040d217f7b217684ef:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1023_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Реконструкция событий через субъективную память ребенка.",
+          "en": "Reconstruction of events through the subjective memory of a child."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать искажения в повествовании, вызванные детским восприятием?",
+          "en": "Can the system identify narrative distortions caused by childhood perception?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1023_E1.json:e016b714dfc751deabcf48040d217f7b217684ef:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1023_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального тона семейных взаимодействий.",
+          "en": "Analysis of the emotional tone of family interactions."
+        },
+        "exam": {
+          "ru": "Способна ли система классифицировать сцены по шкале меланхолия-радость?",
+          "en": "Is the system capable of classifying scenes on a melancholy-joy scale?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "b5d2262e5b231d54ce2f059096a289c80880c617126579ac4307a97df0091a61"
+}

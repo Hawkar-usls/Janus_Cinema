@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1024,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "50834c76fb71a0ae413c37fe938f21fa68b8269a",
+    "path": "data/CINEMA_GEMINI_1024_E1.json",
+    "blob": "c3071f71673db07d4998e8dac28e73275fb8be71"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "fc1de633261eb4625266f0f55f1082ce4622acb3",
+    "path": "key-history/metabolism/cinema-gemini-film-1024.json",
+    "blob": "9a417d8f33adb29e3e17043d56427b6bc2867683",
+    "receipt_sha256": "965dd8e0d8f95ce246f13334868249b9845b0a22730744d3d3b938775c729988",
+    "run_id": "49174434967",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "50834c76fb71a0ae413c37fe938f21fa68b8269a",
+      "path": "data/CINEMA_GEMINI_1024_E1.json",
+      "blob": "c3071f71673db07d4998e8dac28e73275fb8be71"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1024_E1.json:c3071f71673db07d4998e8dac28e73275fb8be71:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1024_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Способность извлекать и структурировать фрагментированные воспоминания в единый карнавальный нарратив.",
+          "en": "The ability to extract and structure fragmented memories into a unified carnivalesque narrative."
+        },
+        "exam": {
+          "ru": "Может ли система классифицировать элементы сюжета как 'ностальгические' или 'сатирические'?",
+          "en": "Can the system classify plot elements as 'nostalgic' or 'satirical'?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "3b329f451ef6bddca4576e1831790ad387a5c71e3aa296e0c737bf3acf7632e8"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1025,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "3b3ce19ddfc72e8456e83d253e6d603d320e37ca",
+    "path": "data/CINEMA_GEMINI_1025_E1.json",
+    "blob": "7df5d12049d6fd0b2e1e4ac19aba842b5b3ec704"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "c6a0d5c5d66f8fece0a5f3b20e90657839048a08",
+    "path": "key-history/metabolism/cinema-gemini-film-1025.json",
+    "blob": "76177927fbbbb579312a744ff54b2a089de67dde",
+    "receipt_sha256": "ce69fa82c0128cb4553105f1360614d0814e896ba7394ffab99b16eef8bfee3d",
+    "run_id": "49267294588",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "3b3ce19ddfc72e8456e83d253e6d603d320e37ca",
+      "path": "data/CINEMA_GEMINI_1025_E1.json",
+      "blob": "7df5d12049d6fd0b2e1e4ac19aba842b5b3ec704"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1025_E1.json:7df5d12049d6fd0b2e1e4ac19aba842b5b3ec704:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1025_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального резонанса между персонажами в условиях отсутствия внешнего стимула.",
+          "en": "Analysis of emotional resonance between characters in the absence of external stimuli."
+        },
+        "exam": {
+          "ru": "Способна ли система идентифицировать сдвиг в динамике отношений при отсутствии сюжетного прогресса?",
+          "en": "Can the system identify a shift in relationship dynamics in the absence of plot progression?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "d9afc3e25bfa9cdbddd4c72fdaca0d6ff207e95c88ce0689748cbc45f696debe"
+}

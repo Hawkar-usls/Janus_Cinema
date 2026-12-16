@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1027,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "d8a604cd000988c711c60cf514849c6c47c49941",
+    "path": "data/CINEMA_GEMINI_1027_E1.json",
+    "blob": "2099bf127579d106b94a59fbc3730f389ed56395"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "8337342ba22553b694effbc119574190c89c49e5",
+    "path": "key-history/metabolism/cinema-gemini-film-1027.json",
+    "blob": "748a669df20aeb2f4c94527e20920697a1a09ccc",
+    "receipt_sha256": "f54e0cf8fa9bb052a5cc01ff1777d1ca778ba1883fbac9fc23cfc4061d5db89f",
+    "run_id": "49716905671",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "d8a604cd000988c711c60cf514849c6c47c49941",
+      "path": "data/CINEMA_GEMINI_1027_E1.json",
+      "blob": "2099bf127579d106b94a59fbc3730f389ed56395"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1027_E1.json:2099bf127579d106b94a59fbc3730f389ed56395:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1027_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ сопоставления бытовых деталей и исторических событий для выявления контраста.",
+          "en": "Analysis of the juxtaposition between mundane details and historical events to identify contrast."
+        },
+        "exam": {
+          "ru": "Может ли система классифицировать сцены по степени их связи с войной или личной жизнью?",
+          "en": "Can the system classify scenes by their degree of connection to the war versus personal life?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1027_E1.json:2099bf127579d106b94a59fbc3730f389ed56395:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1027_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Оценка ироничного и нежного тона повествования как инструмента дистанцирования.",
+          "en": "Evaluation of the wry and tender narrative tone as a distancing tool."
+        },
+        "exam": {
+          "ru": "Способна ли система определить эмоциональный окрас описания в контексте трагических событий?",
+          "en": "Is the system able to determine the emotional coloring of the description in the context of tragic events?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "21c1c756f168d940815713a344491ad54032c30ce5c666c46ee367fbc1698a02"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1026,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "5d13809d7d92ebfc162f6cf8995382fc79dbd854",
+    "path": "data/CINEMA_GEMINI_1026_E1.json",
+    "blob": "a0f6016b67096a48ec7b0e1ace3d8020571197f5"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "4252c8f5965fd59e2a9e66542ace135b340e30b0",
+    "path": "key-history/metabolism/cinema-gemini-film-1026.json",
+    "blob": "63fc6a3cf52c53c2022ff03d899092f7958fe784",
+    "receipt_sha256": "2742784160e1f5d122ca475f36100a0f66a1ff084b64b71ee3efc39f4bd31d7b",
+    "run_id": "49498414111",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "5d13809d7d92ebfc162f6cf8995382fc79dbd854",
+      "path": "data/CINEMA_GEMINI_1026_E1.json",
+      "blob": "a0f6016b67096a48ec7b0e1ace3d8020571197f5"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1026_E1.json:a0f6016b67096a48ec7b0e1ace3d8020571197f5:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1026_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального резонанса между отцом и сыном в условиях социальной депривации.",
+          "en": "Analysis of the emotional resonance between father and son under conditions of social deprivation."
+        },
+        "exam": {
+          "ru": "Определить, как меняется динамика отношений персонажей по мере нарастания отчаяния.",
+          "en": "Determine how the character relationship dynamics shift as desperation increases."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "4ca453c93f7b03ae0ab6f13e583fded8de4bed468d266b416ce36c569044cc37"
+}

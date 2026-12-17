@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1031,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "12007ffd37e809cd0277c44128426ad2564cddef",
+    "path": "data/CINEMA_GEMINI_1031_E1.json",
+    "blob": "c0e8501a1aae2e5d04a1e4b06fa5931ec5fbb901"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "deee2ea07db19169ed403f9c0ddcfc8898dab48b",
+    "path": "key-history/metabolism/cinema-gemini-film-1031.json",
+    "blob": "5ebdf790be54d96596c470bd3fe1c00cc3d50bc4",
+    "receipt_sha256": "2ed963531fab05bc911fc67bc999425506bbd78fe507737ff69f383bc1ff397d",
+    "run_id": "50023240531",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "12007ffd37e809cd0277c44128426ad2564cddef",
+      "path": "data/CINEMA_GEMINI_1031_E1.json",
+      "blob": "c0e8501a1aae2e5d04a1e4b06fa5931ec5fbb901"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1031_E1.json:c0e8501a1aae2e5d04a1e4b06fa5931ec5fbb901:URBAN_SPATIAL_MAPPING",
+        "mechanism_id": "CINEMA_GEMINI_1031_E1.URBAN_SPATIAL_MAPPING",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Способность соотносить социальные взаимодействия с конкретными городскими ландшафтами.",
+          "en": "The ability to correlate social interactions with specific urban landscapes."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать культурные маркеры в поведении персонажей на основе их географического контекста?",
+          "en": "Can the system identify cultural markers in character behavior based on their geographic context?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "5090edbece41c52406d7b0900b45f4fe7d18b1476335afab63491540e6f9a33c"
+}

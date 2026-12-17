@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1029,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "a98a7dd8605f18538a90581701cc2f0f15759b77",
+    "path": "data/CINEMA_GEMINI_1029_E1.json",
+    "blob": "929d9744a1ef8059f91b25747ad686a263e1e244"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "75a025ed1c416e44a0a8146948c4b42a092edc20",
+    "path": "key-history/metabolism/cinema-gemini-film-1029.json",
+    "blob": "069268ed75d443ffb29817b5771d92957a723ee6",
+    "receipt_sha256": "28bf531ae450921c84c9d47293ab71e70c4f5f70d1a5ae4bfb56fc4179eaf66d",
+    "run_id": "49926796618",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "a98a7dd8605f18538a90581701cc2f0f15759b77",
+      "path": "data/CINEMA_GEMINI_1029_E1.json",
+      "blob": "929d9744a1ef8059f91b25747ad686a263e1e244"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1029_E1.json:929d9744a1ef8059f91b25747ad686a263e1e244:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1029_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального резонанса персонажей для оценки их влияния на динамику группы.",
+          "en": "Analysis of character emotional resonance to evaluate their influence on group dynamics."
+        },
+        "exam": {
+          "ru": "Может ли модель предсказать изменение эмоционального климата при введении третьего лица?",
+          "en": "Can the model predict the shift in emotional climate upon the introduction of a third party?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "8fac8a2ed7d47e7b4fbacae7906cae2e04c9a937da8d5f92359bc52627526515"
+}

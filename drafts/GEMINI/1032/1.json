@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1032,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "12007ffd37e809cd0277c44128426ad2564cddef",
+    "path": "data/CINEMA_GEMINI_1032_E1.json",
+    "blob": "bbb6eb7fac0a16f81088360e0de3fb68fea2fa98"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "deee2ea07db19169ed403f9c0ddcfc8898dab48b",
+    "path": "key-history/metabolism/cinema-gemini-film-1032.json",
+    "blob": "5b9860d650518284179d3ff5a4ceeaff2e14a038",
+    "receipt_sha256": "202de652c8aec6f8ae42c67a7550f6a5fb540248a5f3756a54e5ebda933cf105",
+    "run_id": "50101222993",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "12007ffd37e809cd0277c44128426ad2564cddef",
+      "path": "data/CINEMA_GEMINI_1032_E1.json",
+      "blob": "bbb6eb7fac0a16f81088360e0de3fb68fea2fa98"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1032_E1.json:bbb6eb7fac0a16f81088360e0de3fb68fea2fa98:RETINA",
+        "mechanism_id": "CINEMA_GEMINI_1032_E1.RETINA",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Анализ микровыражений лица для детекции эмоциональных состояний агонии и экстаза.",
+          "en": "Analysis of facial micro-expressions to detect emotional states of agony and ecstasy."
+        },
+        "exam": {
+          "ru": "Может ли алгоритм различить мученичество и физическую боль по статичным кадрам?",
+          "en": "Can the algorithm distinguish between martyrdom and physical pain from static frames?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1032_E1.json:bbb6eb7fac0a16f81088360e0de3fb68fea2fa98:MEMORY",
+        "mechanism_id": "CINEMA_GEMINI_1032_E1.MEMORY",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Кодирование визуальных паттернов лица как репрезентации исторического мученичества.",
+          "en": "Encoding visual facial patterns as representations of historical martyrdom."
+        },
+        "exam": {
+          "ru": "Способна ли система соотнести визуальный ряд с концептом институционального давления?",
+          "en": "Is the system capable of correlating the visual sequence with the concept of institutional pressure?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "0a226fa4beb47bf68f30f438c50b4492e0f19ec9b3e714092f129b49714a5fdc"
+}

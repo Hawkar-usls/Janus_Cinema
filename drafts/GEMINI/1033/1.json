@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1033,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "d066947cde5e59f33f6b121e3308e3764ff754f7",
+    "path": "data/CINEMA_GEMINI_1033_E1.json",
+    "blob": "da877edea04867012adadb4b6a41210d2def75e0"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "da3bdfae40b8d35aea230fd347affbb62d9a2c56",
+    "path": "key-history/metabolism/cinema-gemini-film-1033.json",
+    "blob": "dc4b72b5899ff5a0ea891bc740800b936d54bbd1",
+    "receipt_sha256": "7be9adcc144c7e83e0e9f59b018c387d7747d43034552b5a1b644a1fb36f59a4",
+    "run_id": "50158101892",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "d066947cde5e59f33f6b121e3308e3764ff754f7",
+      "path": "data/CINEMA_GEMINI_1033_E1.json",
+      "blob": "da877edea04867012adadb4b6a41210d2def75e0"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1033_E1.json:da877edea04867012adadb4b6a41210d2def75e0:RETINA",
+        "mechanism_id": "CINEMA_GEMINI_1033_E1.RETINA",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Анализ паттернов движения рук для идентификации навыков манипуляции.",
+          "en": "Analysis of hand movement patterns to identify manipulation skills."
+        },
+        "exam": {
+          "ru": "Способна ли система распознать ритмическую структуру жеста карманника?",
+          "en": "Can the system recognize the rhythmic structure of a pickpocket's gesture?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "b928f893bce6ea5735844921afc6682d0257d47f9e32c16c18646b727b86e315"
+}

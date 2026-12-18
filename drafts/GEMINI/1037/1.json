@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1037,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "848681ad2a0cfb97b4df1f033f3803b3f4dc2d63",
+    "path": "data/CINEMA_GEMINI_1037_E1.json",
+    "blob": "bdbee77003825788b6d4cc2157245e012f7d4459"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "1a1d4b85e3a8e2f66628fca0193c659b730a68d9",
+    "path": "key-history/metabolism/cinema-gemini-film-1037.json",
+    "blob": "178c56f9606865b763826db8a80a11bfc7c2d903",
+    "receipt_sha256": "5b0af71cc45ce0d84f4115703e8e347549b4a5adf05e86c70e013f9a7545d9c7",
+    "run_id": "50364330122",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "848681ad2a0cfb97b4df1f033f3803b3f4dc2d63",
+      "path": "data/CINEMA_GEMINI_1037_E1.json",
+      "blob": "bdbee77003825788b6d4cc2157245e012f7d4459"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1037_E1.json:bdbee77003825788b6d4cc2157245e012f7d4459:EXISTENTIAL_MAPPING",
+        "mechanism_id": "CINEMA_GEMINI_1037_E1.EXISTENTIAL_MAPPING",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Способность сопоставлять физическое перемещение в пространстве с внутренним состоянием субъекта.",
+          "en": "The ability to map physical movement through space to the internal state of a subject."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать корреляцию между ландшафтом и психологическим кризисом персонажа?",
+          "en": "Can the system identify the correlation between landscape and the character's psychological crisis?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "81d4b6b06bf80b811763cc0eec00951704b634f3954df4ba8bc7b2199a3c62cd"
+}

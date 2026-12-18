@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1036,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "03e64ba4df97d270dd1071260059828678fc1f90",
+    "path": "data/CINEMA_GEMINI_1036_E1.json",
+    "blob": "c9043c9fac30b1c98d0d76688ea2b9adfa4be0e6"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "5ea267c2600a1f29fdc10c21994bc77732972070",
+    "path": "key-history/metabolism/cinema-gemini-film-1036.json",
+    "blob": "87c9dfc0eb5434feda1f31c45ade08dbed2808c8",
+    "receipt_sha256": "d638569059143e697fd8b4306dbec3239877dec184b067e6b6ce8b9f9e280a3c",
+    "run_id": "50308045680",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "03e64ba4df97d270dd1071260059828678fc1f90",
+      "path": "data/CINEMA_GEMINI_1036_E1.json",
+      "blob": "c9043c9fac30b1c98d0d76688ea2b9adfa4be0e6"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1036_E1.json:c9043c9fac30b1c98d0d76688ea2b9adfa4be0e6:CHRONOS_ANALYSIS",
+        "mechanism_id": "CINEMA_GEMINI_1036_E1.CHRONOS_ANALYSIS",
+        "organ": "I0 / CHRONOS",
+        "template": "cost-risk-routing",
+        "hypothesis": {
+          "ru": "Сопоставление временных пластов для выявления паттернов насилия.",
+          "en": "Juxtaposition of temporal layers to identify patterns of violence."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать повторяющиеся структуры насилия в разных исторических контекстах?",
+          "en": "Can the system identify recurring structures of violence across different historical contexts?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "482c86ae936d0f2a63debeba88b39115f62ae1d2ed065c4cabb39f0c399c4df4"
+}

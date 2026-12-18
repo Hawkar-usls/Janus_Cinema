@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1038,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "fa837f95ceb8a413b6edf933e045710895f683ec",
+    "path": "data/CINEMA_GEMINI_1038_E1.json",
+    "blob": "37931496262d8f2745451bdeb6402a3d1ffff6c1"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "3870eacfa0e98fad015b705a85d477dea57dd223",
+    "path": "key-history/metabolism/cinema-gemini-film-1038.json",
+    "blob": "09d874f5d967db6b42bfaeae9571dc77d446a3e0",
+    "receipt_sha256": "76805618e5e5c9cdc58e5045bb70905fdae65cfaf8de19cb181fb538c9a58c4d",
+    "run_id": "50403876094",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "fa837f95ceb8a413b6edf933e045710895f683ec",
+      "path": "data/CINEMA_GEMINI_1038_E1.json",
+      "blob": "37931496262d8f2745451bdeb6402a3d1ffff6c1"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1038_E1.json:37931496262d8f2745451bdeb6402a3d1ffff6c1:TEMPORAL_MAPPING",
+        "mechanism_id": "CINEMA_GEMINI_1038_E1.TEMPORAL_MAPPING",
+        "organ": "I0 / CHRONOS",
+        "template": "cost-risk-routing",
+        "hypothesis": {
+          "ru": "Способность соотносить внешние события с внутренним психологическим временем.",
+          "en": "The ability to correlate external events with internal psychological time."
+        },
+        "exam": {
+          "ru": "Может ли система сопоставить темп повествования с эмоциональным состоянием персонажа?",
+          "en": "Can the system map narrative pacing to the character's emotional state?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1038_E1.json:37931496262d8f2745451bdeb6402a3d1ffff6c1:URBAN_SEMANTICS",
+        "mechanism_id": "CINEMA_GEMINI_1038_E1.URBAN_SEMANTICS",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Анализ визуальных объектов города как знаков экзистенциального состояния.",
+          "en": "Analysis of urban visual objects as signs of an existential state."
+        },
+        "exam": {
+          "ru": "Способна ли система интерпретировать городские детали как метафоры страха?",
+          "en": "Is the system capable of interpreting urban details as metaphors for fear?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "a6a5df8c722825c5d3d8ed67f2c96284f3cd72c3bea843098cf7a416c350c57a"
+}

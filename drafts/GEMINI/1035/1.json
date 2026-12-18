@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1035,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "2ec63a8dd9f535c0fe07ac421cbdc3b4314f1ecd",
+    "path": "data/CINEMA_GEMINI_1035_E1.json",
+    "blob": "2debea6ad8588216d1d1546cb4c8e611293c8485"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "a48994d36d541762d5514e92757622cda6fe3f51",
+    "path": "key-history/metabolism/cinema-gemini-film-1035.json",
+    "blob": "850b3cfe8c1575b48c543031c3080117333004be",
+    "receipt_sha256": "889c970d5aa13a5e10e5a827f316d9ad6fd29f8e56598125e5ac3b30d87a277f",
+    "run_id": "50240351881",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "2ec63a8dd9f535c0fe07ac421cbdc3b4314f1ecd",
+      "path": "data/CINEMA_GEMINI_1035_E1.json",
+      "blob": "2debea6ad8588216d1d1546cb4c8e611293c8485"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1035_E1.json:2debea6ad8588216d1d1546cb4c8e611293c8485:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1035_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального резонанса между персонажами в сценах бдения.",
+          "en": "Analysis of emotional resonance between characters during vigil scenes."
+        },
+        "exam": {
+          "ru": "Определить, коррелирует ли цветовая насыщенность с интенсивностью взаимодействия персонажей.",
+          "en": "Determine if color saturation correlates with the intensity of character interactions."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1035_E1.json:2debea6ad8588216d1d1546cb4c8e611293c8485:RETINA",
+        "mechanism_id": "CINEMA_GEMINI_1035_E1.RETINA",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Распознавание визуальных паттернов, маркирующих переход от реальности к кошмару.",
+          "en": "Recognition of visual patterns marking the transition from reality to nightmare."
+        },
+        "exam": {
+          "ru": "Выявить повторяющиеся визуальные маркеры, предваряющие смену тональности сцены.",
+          "en": "Identify recurring visual markers preceding a shift in scene tonality."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "d8d8438cd18571a60244b52162807e670aec7cd6bda67c8fbede05db2aa842d6"
+}

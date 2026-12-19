@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1040,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "a1dc9eff19ee382f359154a0835a668f060d6c65",
+    "path": "data/CINEMA_GEMINI_1040_E1.json",
+    "blob": "dc291764ca8f458278a2166896efd277dbddd4b7"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "df697ea8f3e12ce44dfb5e348a2e75c0ed17e8d8",
+    "path": "key-history/metabolism/cinema-gemini-film-1040.json",
+    "blob": "49f1bae90e681bb5caee5f3a40b4174d8be8f062",
+    "receipt_sha256": "21d1eafedb22683a712a9bf130126c1a3a9a0e338e68e3bd75fa7bcbff7c333e",
+    "run_id": "50461591255",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "a1dc9eff19ee382f359154a0835a668f060d6c65",
+      "path": "data/CINEMA_GEMINI_1040_E1.json",
+      "blob": "dc291764ca8f458278a2166896efd277dbddd4b7"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1040_E1.json:dc291764ca8f458278a2166896efd277dbddd4b7:SOCIAL_DYNAMICS_ANALYSIS",
+        "mechanism_id": "CINEMA_GEMINI_1040_E1.SOCIAL_DYNAMICS_ANALYSIS",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Моделирование социальных ожиданий в условиях дефицита ресурсов.",
+          "en": "Modeling social expectations under conditions of resource scarcity."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать уровень фрустрации индивида при заданном соотношении полов?",
+          "en": "Can the system predict an individual's frustration level given a specific gender ratio?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "126524a90820db47d7a446a8f6606cdf1f5edb6699d507b73b9dbbb84eb125ee"
+}

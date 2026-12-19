@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1042,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "b5f7f64cf8ff0c6df6832e7e8f2b1af95f5cd202",
+    "path": "data/CINEMA_GEMINI_1042_E1.json",
+    "blob": "9dc7b02eefb7334bd8dc2a12ca55d8ae8dca8477"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "b58ca500708e15972599c1ced075169bca914b59",
+    "path": "key-history/metabolism/cinema-gemini-film-1042.json",
+    "blob": "307dcb53858386f136eabf40132491bf0d62e386",
+    "receipt_sha256": "67e7fcae72843ffff9ad0fb90d87edbce56e9d24052604cf23fd8af85fd51339",
+    "run_id": "50522533996",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "b5f7f64cf8ff0c6df6832e7e8f2b1af95f5cd202",
+      "path": "data/CINEMA_GEMINI_1042_E1.json",
+      "blob": "9dc7b02eefb7334bd8dc2a12ca55d8ae8dca8477"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1042_E1.json:9dc7b02eefb7334bd8dc2a12ca55d8ae8dca8477:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1042_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эстетики нуара и монохромной съемки для определения эмоционального тона фильма.",
+          "en": "Analysis of noir aesthetics and monochrome cinematography to determine the film's emotional tone."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать визуальные маркеры нуара в черно-белых кадрах?",
+          "en": "Can the system identify visual markers of noir within black-and-white frames?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1042_E1.json:9dc7b02eefb7334bd8dc2a12ca55d8ae8dca8477:AUTODIDACT",
+        "mechanism_id": "CINEMA_GEMINI_1042_E1.AUTODIDACT",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Синтез контекста независимого кино 80-х годов для оценки исторического значения фильма.",
+          "en": "Synthesis of 1980s independent cinema context to evaluate the film's historical significance."
+        },
+        "exam": {
+          "ru": "Способна ли система сопоставить фильм с движением New Queer Cinema?",
+          "en": "Is the system capable of correlating the film with the New Queer Cinema movement?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "835a1271ce19247949b851101a256499fb2e8dec4f2efe122e63ee2aceaef47d"
+}

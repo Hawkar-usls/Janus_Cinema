@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1039,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "a1dc9eff19ee382f359154a0835a668f060d6c65",
+    "path": "data/CINEMA_GEMINI_1039_E1.json",
+    "blob": "d889d1cdaa2dc86042a9d89946a99df7d034251d"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "2ee38858a4f2a530654823668c30bc7abcefa5fa",
+    "path": "key-history/metabolism/cinema-gemini-film-1039.json",
+    "blob": "caefca079a8c06575394a7755c98d3e4d9df757e",
+    "receipt_sha256": "6996fd4396d1a2d9fdd419bca32b00e7b7036ccc31bc2305383cfd121e7a8399",
+    "run_id": "50428732542",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "a1dc9eff19ee382f359154a0835a668f060d6c65",
+      "path": "data/CINEMA_GEMINI_1039_E1.json",
+      "blob": "d889d1cdaa2dc86042a9d89946a99df7d034251d"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1039_E1.json:d889d1cdaa2dc86042a9d89946a99df7d034251d:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1039_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ фрагментарных воспоминаний для выявления противоречий в описании одного и того же субъекта.",
+          "en": "Analysis of fragmented memories to identify contradictions in the description of the same subject."
+        },
+        "exam": {
+          "ru": "Могут ли разные свидетели описать одно событие с несовместимыми деталями?",
+          "en": "Can different witnesses describe the same event with incompatible details?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1039_E1.json:d889d1cdaa2dc86042a9d89946a99df7d034251d:I0_CHRONOS",
+        "mechanism_id": "CINEMA_GEMINI_1039_E1.I0_CHRONOS",
+        "organ": "I0 / CHRONOS",
+        "template": "cost-risk-routing",
+        "hypothesis": {
+          "ru": "Реконструкция хронологии событий на основе нелинейных флешбэков.",
+          "en": "Reconstruction of event chronology based on non-linear flashbacks."
+        },
+        "exam": {
+          "ru": "Возможно ли выстроить линейную биографию из разрозненных воспоминаний?",
+          "en": "Is it possible to construct a linear biography from disparate recollections?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "3333f93d04f0a0a54c3feff31c186927dc40610c07833520cf7cb0928a385ad3"
+}

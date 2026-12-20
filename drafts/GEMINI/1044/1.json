@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1044,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "8022676bb062dfaa10cfcf70a093f2e53070b300",
+    "path": "data/CINEMA_GEMINI_1044_E1.json",
+    "blob": "8972b4da6527e0fc61694db15ac3a3ffaa5b18a7"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "75574ee15210b3e894dc88394539574efef08713",
+    "path": "key-history/metabolism/cinema-gemini-film-1044.json",
+    "blob": "60b9d72bdb5d969f188e26d5f03c6133aaf2fbf8",
+    "receipt_sha256": "0dae614703046f37ac709d6f623870078fd448cd9ccb40fd63c738e272d3a505",
+    "run_id": "50561488473",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "8022676bb062dfaa10cfcf70a093f2e53070b300",
+      "path": "data/CINEMA_GEMINI_1044_E1.json",
+      "blob": "8972b4da6527e0fc61694db15ac3a3ffaa5b18a7"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1044_E1.json:8972b4da6527e0fc61694db15ac3a3ffaa5b18a7:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1044_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ деградации этических норм в условиях социальной катастрофы.",
+          "en": "Analysis of the degradation of ethical norms under conditions of social catastrophe."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать переход от выживания к аморальному поведению?",
+          "en": "Can the system identify the transition from survival to immoral behavior?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "a1eacb940ee61085628bcc2dcd4a427107b782d1128f08ece99668564084dbc0"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1045,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "9d40e0db492b1518e3c2cdb67b5e3c7a366005cc",
+    "path": "data/CINEMA_GEMINI_1045_E1.json",
+    "blob": "9c89ca4e8f9e36fe74542c02be5aca69a4ab0d78"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "9dcf046a33a474598f2031ad22cb30b8dcfa70e5",
+    "path": "key-history/metabolism/cinema-gemini-film-1045.json",
+    "blob": "9d6ca5b5bd2cc6a3b4e5e256b17ba4704094d113",
+    "receipt_sha256": "bbe319eab845bfc7057797e1e604abf67f7df2ed7c454712e5f4048c1caafc8d",
+    "run_id": "50589561957",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "9d40e0db492b1518e3c2cdb67b5e3c7a366005cc",
+      "path": "data/CINEMA_GEMINI_1045_E1.json",
+      "blob": "9c89ca4e8f9e36fe74542c02be5aca69a4ab0d78"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1045_E1.json:9c89ca4e8f9e36fe74542c02be5aca69a4ab0d78:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1045_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоциональной дистанции между персонажами через статику кадра.",
+          "en": "Analysis of emotional distance between characters through static framing."
+        },
+        "exam": {
+          "ru": "Определить, как неподвижность камеры влияет на восприятие близости героев.",
+          "en": "Determine how camera stillness affects the perception of character intimacy."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "4795683bee9d76c19c9651e4dfecb5cf2de42ce4dc55c0c4f859fce4bd436d3c"
+}

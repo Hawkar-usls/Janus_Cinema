@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1048,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "88cc388dfa49ded1501597df7bb94ca3440f7d45",
+    "path": "data/CINEMA_GEMINI_1048_E1.json",
+    "blob": "37faafa559c9802c0947f6e322eb06bd716faa9b"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "e5b63945a1c25333c43243e7c33144721a70f00e",
+    "path": "key-history/metabolism/cinema-gemini-film-1048.json",
+    "blob": "2d4288d770446ecdc4b27588b1b23f6266c045da",
+    "receipt_sha256": "f55cf8a3f1fa511180981fb5be99143408e84f12215d02d056dca2d14ac63602",
+    "run_id": "50682310181",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "88cc388dfa49ded1501597df7bb94ca3440f7d45",
+      "path": "data/CINEMA_GEMINI_1048_E1.json",
+      "blob": "37faafa559c9802c0947f6e322eb06bd716faa9b"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1048_E1.json:37faafa559c9802c0947f6e322eb06bd716faa9b:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1048_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ расхождений в показаниях для выявления когнитивных искажений.",
+          "en": "Analysis of testimonial discrepancies to identify cognitive biases."
+        },
+        "exam": {
+          "ru": "Может ли система классифицировать мотивы лжи в показаниях?",
+          "en": "Can the system classify the motives for lying in the testimonies?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "5f13e847aa83a40962a7d8af3790060ac4da328ad97f9d3b9ae162e4bcd1b39f"
+}

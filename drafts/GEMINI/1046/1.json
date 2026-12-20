@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1046,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "9d40e0db492b1518e3c2cdb67b5e3c7a366005cc",
+    "path": "data/CINEMA_GEMINI_1046_E1.json",
+    "blob": "6fb0246bf6e2854d757d5fb4157a324cab7e1865"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "b9b876dc1bd670be2cb5498d054f5bd8be50e3c9",
+    "path": "key-history/metabolism/cinema-gemini-film-1046.json",
+    "blob": "4a5df7ccb7f988b4cea51e30c59a38ddfe88f048",
+    "receipt_sha256": "7155ea6937fe8f3acca7772f27991bf71197498ad8a2b876ef45ba1f7d2ebbbd",
+    "run_id": "50622258336",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "9d40e0db492b1518e3c2cdb67b5e3c7a366005cc",
+      "path": "data/CINEMA_GEMINI_1046_E1.json",
+      "blob": "6fb0246bf6e2854d757d5fb4157a324cab7e1865"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1046_E1.json:6fb0246bf6e2854d757d5fb4157a324cab7e1865:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1046_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ темпоральной плотности бытовых действий для выявления эмоционального напряжения.",
+          "en": "Analysis of the temporal density of domestic actions to identify emotional tension."
+        },
+        "exam": {
+          "ru": "Измеряет ли изменение ритма движений персонажа рост внутреннего беспокойства?",
+          "en": "Does the change in the rhythm of the character's movements measure the rise of internal anxiety?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "d47e5bfc75e02fecc8e21c9c3a002222cf348522b57c564a51dba18ba5291c53"
+}

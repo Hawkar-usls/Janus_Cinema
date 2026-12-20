@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1047,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "9d40e0db492b1518e3c2cdb67b5e3c7a366005cc",
+    "path": "data/CINEMA_GEMINI_1047_E1.json",
+    "blob": "7d18883e52d608eabeab936451607fd21b20a887"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "b9b876dc1bd670be2cb5498d054f5bd8be50e3c9",
+    "path": "key-history/metabolism/cinema-gemini-film-1047.json",
+    "blob": "0a60ea0aef1b47f0a11f1baa7ecefb2100e6a50c",
+    "receipt_sha256": "0d75fc7e0fd2aee1b2c747a697967829ba0f6ed0d07a4820e7bda937c660eb0e",
+    "run_id": "50655140861",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "9d40e0db492b1518e3c2cdb67b5e3c7a366005cc",
+      "path": "data/CINEMA_GEMINI_1047_E1.json",
+      "blob": "7d18883e52d608eabeab936451607fd21b20a887"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1047_E1.json:7d18883e52d608eabeab936451607fd21b20a887:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1047_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ нелинейных ассоциативных связей между визуальными образами и личными воспоминаниями.",
+          "en": "Analysis of non-linear associative links between visual imagery and personal memories."
+        },
+        "exam": {
+          "ru": "Способность соотносить визуальный ряд с абстрактными концептами времени.",
+          "en": "Ability to correlate visual sequences with abstract concepts of time."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "4aab77438127707048e4a8b181a3015992f2d2665d67921e9f8262a30f7f302a"
+}

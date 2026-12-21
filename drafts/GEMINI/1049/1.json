@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1049,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "2e065dca3e83543c9737efdb41b4cd8dc024c018",
+    "path": "data/CINEMA_GEMINI_1049_E1.json",
+    "blob": "624c72f4d0ce2abec819294cb8019a272c785a6a"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "cb0aa7b3e45f22da0a51428c36b91263d1614e6b",
+    "path": "key-history/metabolism/cinema-gemini-film-1049.json",
+    "blob": "c523b23430e165e06ad1af89830dc2d25506d54c",
+    "receipt_sha256": "05cb6f9f0d535c85f04bb791f0225cccde073f0f0ffebaee3312376ac100af76",
+    "run_id": "50705629841",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "2e065dca3e83543c9737efdb41b4cd8dc024c018",
+      "path": "data/CINEMA_GEMINI_1049_E1.json",
+      "blob": "624c72f4d0ce2abec819294cb8019a272c785a6a"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1049_E1.json:624c72f4d0ce2abec819294cb8019a272c785a6a:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1049_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ способности реконструировать нарратив из дискретных визуальных фрагментов.",
+          "en": "Analysis of the ability to reconstruct a narrative from discrete visual fragments."
+        },
+        "exam": {
+          "ru": "Может ли субъект восстановить связную историю, имея только набор несвязанных статичных кадров?",
+          "en": "Can a subject reconstruct a coherent story given only a set of disconnected static frames?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "1a9a39772b63a2d0551ca4d6576800e3920720879cb96c894a4f1e7c8db2d8ea"
+}

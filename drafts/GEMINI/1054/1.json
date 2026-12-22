@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1054,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "bbdca221658e94a27cf0e6b16ae48d8d425bbb97",
+    "path": "data/CINEMA_GEMINI_1054_E1.json",
+    "blob": "fd96a2f3e940da607e30dd122ca3b5ac2281d441"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "09c66432332762050d3c01c7c2907d33b1c06e24",
+    "path": "key-history/metabolism/cinema-gemini-film-1054.json",
+    "blob": "16b3e26749acdba66f65520a5e3da4ee23312839",
+    "receipt_sha256": "b91e46711fdadd9e4330166f5a2055af9577988eee42d0650c064e386fdab6db",
+    "run_id": "51100364330",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "bbdca221658e94a27cf0e6b16ae48d8d425bbb97",
+      "path": "data/CINEMA_GEMINI_1054_E1.json",
+      "blob": "fd96a2f3e940da607e30dd122ca3b5ac2281d441"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1054_E1.json:fd96a2f3e940da607e30dd122ca3b5ac2281d441:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1054_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ паттернов повторного посещения мест как триггеров эмоциональной регрессии.",
+          "en": "Analysis of patterns of revisiting locations as triggers for emotional regression."
+        },
+        "exam": {
+          "ru": "Может ли повторное посещение места изменить восприятие персонажем своего прошлого?",
+          "en": "Can revisiting a location alter a character's perception of their past?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1054_E1.json:fd96a2f3e940da607e30dd122ca3b5ac2281d441:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1054_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Оценка влияния смены локации на динамику межличностных конфликтов.",
+          "en": "Assessment of the impact of location changes on the dynamics of interpersonal conflicts."
+        },
+        "exam": {
+          "ru": "Как смена обстановки влияет на интенсивность конфликта между любовниками?",
+          "en": "How does a change in environment affect the intensity of conflict between lovers?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "d8efbd5ce32a32044825c204fdecc1d52395c843a9929a7f0f3dd98a28f797dc"
+}

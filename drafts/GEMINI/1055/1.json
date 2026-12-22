@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1055,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "560448eea45ec0578d1e7c6cf253902f7ef00119",
+    "path": "data/CINEMA_GEMINI_1055_E1.json",
+    "blob": "cdde11e19b10a97280bb9bc9a8657139b95826da"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "de2c56543392d5b80050c6c0532e910c38f4dfff",
+    "path": "key-history/metabolism/cinema-gemini-film-1055.json",
+    "blob": "ded710e5a02620a49af36ae61b949827a0d758f4",
+    "receipt_sha256": "c8769e90c9aa2da73b40b7d061bb40207d3279b571166f5e25e315e2e4a9ab38",
+    "run_id": "51173649568",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "560448eea45ec0578d1e7c6cf253902f7ef00119",
+      "path": "data/CINEMA_GEMINI_1055_E1.json",
+      "blob": "cdde11e19b10a97280bb9bc9a8657139b95826da"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1055_E1.json:cdde11e19b10a97280bb9bc9a8657139b95826da:HISTORICAL_ANALOGY",
+        "mechanism_id": "CINEMA_GEMINI_1055_E1.HISTORICAL_ANALOGY",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Способность сопоставлять исторические суеверия с современными медицинскими диагнозами.",
+          "en": "The ability to map historical superstitions onto contemporary medical diagnoses."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать общие симптомы в описаниях средневековых ведьм и пациентов психиатрических клиник?",
+          "en": "Can the system identify shared symptoms in descriptions of medieval witches and psychiatric patients?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "eb9ad78de97e05d453fdcc346f77406c2b7e3e826e608dfe6c9056b3043fbc1e"
+}

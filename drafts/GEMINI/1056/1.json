@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1056,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "66fa127ae1263d62f44c86756df94c720269ba6f",
+    "path": "data/CINEMA_GEMINI_1056_E1.json",
+    "blob": "21a3368173b6b1aa8ed2617597ef41f59ce98d28"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "ba4f276383d60fb3d7d85ac61f657438a51bbd4d",
+    "path": "key-history/metabolism/cinema-gemini-film-1056.json",
+    "blob": "7c49758c7e3637d0a9c41046bbd29e555f251534",
+    "receipt_sha256": "2045a2dd1f0eebd7ff44b1f365d548f4d85042a15b0ceb3874b7cc1e3f9ae681",
+    "run_id": "51225449479",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "66fa127ae1263d62f44c86756df94c720269ba6f",
+      "path": "data/CINEMA_GEMINI_1056_E1.json",
+      "blob": "21a3368173b6b1aa8ed2617597ef41f59ce98d28"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1056_E1.json:21a3368173b6b1aa8ed2617597ef41f59ce98d28:MEM_01",
+        "mechanism_id": "CINEMA_GEMINI_1056_E1.MEM_01",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ ретроспективного переосмысления прожитых лет в условиях ограниченного времени.",
+          "en": "Analysis of retrospective re-evaluation of past years under conditions of limited time."
+        },
+        "exam": {
+          "ru": "Может ли субъект переоценить прошлые события, когда будущее ограничено?",
+          "en": "Can a subject re-evaluate past events when the future is limited?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1056_E1.json:21a3368173b6b1aa8ed2617597ef41f59ce98d28:PURP_01",
+        "mechanism_id": "CINEMA_GEMINI_1056_E1.PURP_01",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Процесс перехода от пассивного исполнения обязанностей к активному созданию социального блага.",
+          "en": "The process of transitioning from passive duty fulfillment to active creation of social good."
+        },
+        "exam": {
+          "ru": "Определяет ли осознание конечности бытия смену приоритетов с рутины на созидание?",
+          "en": "Does the awareness of finitude trigger a shift from routine to creation?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "863961fc50fbf29c6f99425300f45220c3fcfe3c615f64b78374c33ccb8f4763"
+}

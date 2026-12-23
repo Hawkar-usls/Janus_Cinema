@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1057,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "439094fde1580a4ac0eafcaa94f5c69a75397a17",
+    "path": "data/CINEMA_GEMINI_1057_E1.json",
+    "blob": "4dc09ae067a260f855d4121c2877d9f0754adff3"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "616911247776b5890411ebe0d5a6c34df757232c",
+    "path": "key-history/metabolism/cinema-gemini-film-1057.json",
+    "blob": "dfed073eabdda9e217dd6c692c30293d31e19123",
+    "receipt_sha256": "11c74f4c9315842af51426a052928814c9c4664de4f1062be75df070bbb75772",
+    "run_id": "51289455882",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "439094fde1580a4ac0eafcaa94f5c69a75397a17",
+      "path": "data/CINEMA_GEMINI_1057_E1.json",
+      "blob": "4dc09ae067a260f855d4121c2877d9f0754adff3"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1057_E1.json:4dc09ae067a260f855d4121c2877d9f0754adff3:SITUATIONAL_DISRUPTION",
+        "mechanism_id": "CINEMA_GEMINI_1057_E1.SITUATIONAL_DISRUPTION",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Способность распознавать паттерны социального порядка и предсказывать их нарушение через внешнее вмешательство.",
+          "en": "The ability to recognize patterns of social order and predict their disruption through external interference."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать, как конкретное действие персонажа приведет к каскадному сбою в социальной среде?",
+          "en": "Can the system predict how a specific character action will lead to a cascading failure in a social environment?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "0186515c1e0017d7547a97fcfba800fe434fc71371e0c5e5c399e7ca7137f249"
+}

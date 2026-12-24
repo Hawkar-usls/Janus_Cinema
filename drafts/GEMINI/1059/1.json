@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1059,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "99cf3520b170358e50938726b1a4518e9982c556",
+    "path": "data/CINEMA_GEMINI_1059_E1.json",
+    "blob": "408163535e6c37a58d2ff4c720825f4c5e07ac34"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "34c0ff061fd64875f84f25fff30c4aab28d46e85",
+    "path": "key-history/metabolism/cinema-gemini-film-1059.json",
+    "blob": "536be0a8f1860cea3d5210271c7d2bb2c5ee24f5",
+    "receipt_sha256": "14c6a6b3dec31cf217e45cfc7c27369b04da1e262a113d183321caa208b2a99b",
+    "run_id": "51446981655",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "99cf3520b170358e50938726b1a4518e9982c556",
+      "path": "data/CINEMA_GEMINI_1059_E1.json",
+      "blob": "408163535e6c37a58d2ff4c720825f4c5e07ac34"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1059_E1.json:408163535e6c37a58d2ff4c720825f4c5e07ac34:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1059_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального резонанса между персонажами в условиях подавляющей среды.",
+          "en": "Analysis of emotional resonance between characters within an oppressive environment."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать моменты человеческой близости в нечеловеческих условиях?",
+          "en": "Can the system identify moments of human intimacy within non-human conditions?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1059_E1.json:408163535e6c37a58d2ff4c720825f4c5e07ac34:AUTODIDACT",
+        "mechanism_id": "CINEMA_GEMINI_1059_E1.AUTODIDACT",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Моделирование процесса адаптации индивида к правилам бюрократической структуры.",
+          "en": "Modeling the process of individual adaptation to the rules of a bureaucratic structure."
+        },
+        "exam": {
+          "ru": "Способна ли модель предсказать потерю индивидуальности при вхождении в иерархию?",
+          "en": "Is the model capable of predicting the loss of individuality upon entering a hierarchy?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "7febb823ac835ee8766071810cdbcec8e0e51e617aec3a9076af4fb89f248112"
+}

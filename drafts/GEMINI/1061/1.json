@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1061,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "f7b501abfd69606cb37f223a2c167842a5d531f1",
+    "path": "data/CINEMA_GEMINI_1061_E1.json",
+    "blob": "12def3a8cbc301acbcaf05cbc2d346122e80d945"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "f62f9036f36c0fea07e923ce68d1ee95d187b78f",
+    "path": "key-history/metabolism/cinema-gemini-film-1061.json",
+    "blob": "d8595f17dd9cff37d7306d92cc64559cfd1e1ee2",
+    "receipt_sha256": "f5489e87b060e8e5aa7fa91195f868557051c027503c4cfa0ada8f52d822933f",
+    "run_id": "51562274921",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "f7b501abfd69606cb37f223a2c167842a5d531f1",
+      "path": "data/CINEMA_GEMINI_1061_E1.json",
+      "blob": "12def3a8cbc301acbcaf05cbc2d346122e80d945"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1061_E1.json:12def3a8cbc301acbcaf05cbc2d346122e80d945:MACHIAVELLIAN_STRATEGY",
+        "mechanism_id": "CINEMA_GEMINI_1061_E1.MACHIAVELLIAN_STRATEGY",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ последовательности действий для достижения политической цели.",
+          "en": "Analysis of a sequence of actions to achieve a political goal."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать следующий шаг персонажа на основе его предыдущих предательств?",
+          "en": "Can the system predict the character's next move based on his previous betrayals?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "837f3bac190b55ab9210176da2fb80758f1a83b0292e17a8eb5e0f3eaae20d84"
+}

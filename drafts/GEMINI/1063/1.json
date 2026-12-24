@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1063,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "f7d3f8b5464cd235fa722e493b77d9dd301466b3",
+    "path": "data/CINEMA_GEMINI_1063_E1.json",
+    "blob": "1402ba164c539e13ed4faa4951c87b43df860f10"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "e3f57493a057c06fc19cc9eeb83957018b23b308",
+    "path": "key-history/metabolism/cinema-gemini-film-1063.json",
+    "blob": "535800c4b742c85d4b47e1516252c50310ef8d39",
+    "receipt_sha256": "e46188349773b83989cbf58d8acad1875f175bf0445b80b24849f0048664df33",
+    "run_id": "51680742392",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "f7d3f8b5464cd235fa722e493b77d9dd301466b3",
+      "path": "data/CINEMA_GEMINI_1063_E1.json",
+      "blob": "1402ba164c539e13ed4faa4951c87b43df860f10"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1063_E1.json:1402ba164c539e13ed4faa4951c87b43df860f10:MEMORY_CORTEX_01",
+        "mechanism_id": "CINEMA_GEMINI_1063_E1.MEMORY_CORTEX_01",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ эмоциональной окраски воспоминаний героини о венецианском лете.",
+          "en": "Analysis of the emotional valence of the protagonist's memories regarding the Venetian summer."
+        },
+        "exam": {
+          "ru": "Определить, является ли финал фильма для героини травматичным или освобождающим.",
+          "en": "Determine whether the film's ending is traumatic or liberating for the protagonist."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "ccb7e4f95eab9a80cdab4ccaca4b67ee578c0740302628246806522e1a3952e0"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1062,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "81d8c63409db531d123eb0ce25c7a0611f943ac2",
+    "path": "data/CINEMA_GEMINI_1062_E1.json",
+    "blob": "4f9f580b41ff3b06134d4b9abd155015a3be209c"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "c40f659a9135528410b39c21b1dd5c996375f906",
+    "path": "key-history/metabolism/cinema-gemini-film-1062.json",
+    "blob": "973f68dae79ed39d9777215ba4bbfa22a6de95e1",
+    "receipt_sha256": "cb877ab0492c9d0a5c29ad898df4b15c0e9cfe88207575b450b84ad11cedb78e",
+    "run_id": "51632070574",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "81d8c63409db531d123eb0ce25c7a0611f943ac2",
+      "path": "data/CINEMA_GEMINI_1062_E1.json",
+      "blob": "4f9f580b41ff3b06134d4b9abd155015a3be209c"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1062_E1.json:4f9f580b41ff3b06134d4b9abd155015a3be209c:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1062_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Механизм интеграции кинематографических образов в структуру личных воспоминаний ребенка.",
+          "en": "Mechanism for integrating cinematic imagery into the structure of a child's personal memories."
+        },
+        "exam": {
+          "ru": "Может ли субъект отличить вымышленный визуальный опыт от реального события после сильного эмоционального воздействия?",
+          "en": "Can the subject distinguish between a fictional visual experience and a real event after intense emotional impact?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "db071a3e3eac540b489739ba3bdc2b5437cf21370f269791afe60e2062a16bb6"
+}

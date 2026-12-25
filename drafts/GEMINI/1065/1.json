@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1065,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "1a364245f53d23a21728761a1f14c329f972c99e",
+    "path": "data/CINEMA_GEMINI_1065_E1.json",
+    "blob": "6b41c8af6eeca089553775a13b89c57818ee04e9"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "3ff1073d242451af37b25678fe301615ef10a431",
+    "path": "key-history/metabolism/cinema-gemini-film-1065.json",
+    "blob": "34304dafba5869d014e1e9ad2c207dc13b78ca09",
+    "receipt_sha256": "3ff9aaab5ef78f8465f4aed61a697071dc644d3cbac7aa69451e87372e28f652",
+    "run_id": "51769139050",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "1a364245f53d23a21728761a1f14c329f972c99e",
+      "path": "data/CINEMA_GEMINI_1065_E1.json",
+      "blob": "6b41c8af6eeca089553775a13b89c57818ee04e9"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1065_E1.json:6b41c8af6eeca089553775a13b89c57818ee04e9:RISK_ASSESSMENT_ENGINE",
+        "mechanism_id": "CINEMA_GEMINI_1065_E1.RISK_ASSESSMENT_ENGINE",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ вероятности катастрофического отказа системы при внешнем воздействии.",
+          "en": "Analysis of the probability of catastrophic system failure under external impact."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать детонацию при заданном уровне вибрации?",
+          "en": "Can the system predict detonation at a given vibration level?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1065_E1.json:6b41c8af6eeca089553775a13b89c57818ee04e9:STRESS_THRESHOLD_MODEL",
+        "mechanism_id": "CINEMA_GEMINI_1065_E1.STRESS_THRESHOLD_MODEL",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Оценка психологической устойчивости субъекта в условиях экстремального давления.",
+          "en": "Evaluation of subject psychological resilience under extreme pressure."
+        },
+        "exam": {
+          "ru": "Способна ли модель определить момент срыва при накоплении стрессовых факторов?",
+          "en": "Is the model capable of identifying the breaking point during the accumulation of stressors?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "27fd981ce710393e3888d64d0734c9ad356e1d76c527cd1b98cd1005b25376c1"
+}

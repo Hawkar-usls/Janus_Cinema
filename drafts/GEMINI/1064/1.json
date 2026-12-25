@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1064,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "5c72a38960065f891f86faa033601b80c80302b4",
+    "path": "data/CINEMA_GEMINI_1064_E1.json",
+    "blob": "7e61e907014edf60a2dfc73307b46ef73225f876"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "ec5170f6b56695117ace7e6e39e9bf4c3b9ac832",
+    "path": "key-history/metabolism/cinema-gemini-film-1064.json",
+    "blob": "234a548e1c03f8e4cff58ce71af2579e5ad74bf3",
+    "receipt_sha256": "4b270c7c7a8def562c1cda056b5ce4c6e635a7d21805d78c89d1752ba217cda2",
+    "run_id": "51713443830",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "5c72a38960065f891f86faa033601b80c80302b4",
+      "path": "data/CINEMA_GEMINI_1064_E1.json",
+      "blob": "7e61e907014edf60a2dfc73307b46ef73225f876"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1064_E1.json:7e61e907014edf60a2dfc73307b46ef73225f876:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1064_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ долгосрочных последствий морального выбора в условиях кризиса.",
+          "en": "Analysis of long-term consequences of moral choices under crisis conditions."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать социальный распад на основе индивидуальных амбиций?",
+          "en": "Can the system predict social decay based on individual ambition?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1064_E1.json:7e61e907014edf60a2dfc73307b46ef73225f876:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1064_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Идентификация эмоционального резонанса между визуальным стилем и трагическим повествованием.",
+          "en": "Identification of emotional resonance between visual style and tragic narrative."
+        },
+        "exam": {
+          "ru": "Определяет ли система связь между длиной кадра и восприятием фатализма?",
+          "en": "Does the system identify the link between shot length and the perception of fatalism?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "68828053f21e7185efc8fc9d68f2bb19ae12444f9ddc9deff85946066f8ee700"
+}

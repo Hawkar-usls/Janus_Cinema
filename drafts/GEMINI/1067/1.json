@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1067,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "ba4c1ddfb303ab9601feb254254d423690ee817f",
+    "path": "data/CINEMA_GEMINI_1067_E1.json",
+    "blob": "fc143bcc2f6b5470976273f344267974880e1994"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "e914c686da54817fea572c8ee995e1fe218dbd0d",
+    "path": "key-history/metabolism/cinema-gemini-film-1067.json",
+    "blob": "84f7d0a2f8176d014249281382594b820cd150f6",
+    "receipt_sha256": "02882d647e0fc11ce6b62ae6056c5b129f6ad4c6f80ab800d639a74da6f6c1b2",
+    "run_id": "51859462963",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "ba4c1ddfb303ab9601feb254254d423690ee817f",
+      "path": "data/CINEMA_GEMINI_1067_E1.json",
+      "blob": "fc143bcc2f6b5470976273f344267974880e1994"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1067_E1.json:fc143bcc2f6b5470976273f344267974880e1994:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1067_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ трансформации моральных установок персонажа под воздействием внешней среды.",
+          "en": "Analysis of the transformation of a character's moral framework under environmental pressure."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать смену поведения Виридианы после контакта с нищими?",
+          "en": "Can the system predict the shift in Viridiana's behavior following contact with the paupers?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "38446c82b5a13fefe0e7a83623c047c3192dd2ccf67cc17e18914579c93121fa"
+}

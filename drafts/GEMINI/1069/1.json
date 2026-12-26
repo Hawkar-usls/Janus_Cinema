@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1069,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "608e5d02bf3b41f962aee0a6dde6e99b208129bb",
+    "path": "data/CINEMA_GEMINI_1069_E1.json",
+    "blob": "cb9fa09f3bff45928d703c1280e89f64d595e7e0"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "5436c958baae761bc28221965fd6dd76a405df5b",
+    "path": "key-history/metabolism/cinema-gemini-film-1069.json",
+    "blob": "8e40a5bb263c9aa7a131fc5b093f9b4b260fd133",
+    "receipt_sha256": "3f4ffbef9f2cbd0051e3ae294736a65548a78b9d693e7eb9e8e2b43e22f28dfe",
+    "run_id": "51930008188",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "608e5d02bf3b41f962aee0a6dde6e99b208129bb",
+      "path": "data/CINEMA_GEMINI_1069_E1.json",
+      "blob": "cb9fa09f3bff45928d703c1280e89f64d595e7e0"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1069_E1.json:cb9fa09f3bff45928d703c1280e89f64d595e7e0:VOYEUR_SPLIT",
+        "mechanism_id": "CINEMA_GEMINI_1069_E1.VOYEUR_SPLIT",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Анализ визуального разделения экрана как инструмента для сопоставления двух состояний сознания.",
+          "en": "Analysis of split-screen visuals as a tool for juxtaposing two states of consciousness."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать параллельные действия как отражение психического расщепления?",
+          "en": "Can the system identify parallel actions as a reflection of psychic splitting?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "1bb1fcd70ee673a29e592492284f3ba66b89461ee2ec7ee870964c4ca7446720"
+}

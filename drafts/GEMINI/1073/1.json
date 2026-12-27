@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1073,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "32a2aa43a1bd6cb91e727b43c854ae6eb997f767",
+    "path": "data/CINEMA_GEMINI_1073_E1.json",
+    "blob": "71363f697535b96e955cd24490c1b7975ccdd7cf"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "d10264c012ab1d7d5f5debff70c14a65d97c4fc7",
+    "path": "key-history/metabolism/cinema-gemini-film-1073.json",
+    "blob": "205954daa5108e0de9523012f94123ed69a37a4c",
+    "receipt_sha256": "160c115509794102b99291a753dd2f2c2e5c85446f2a38c2ac3b72ab35e8e641",
+    "run_id": "52072527929",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "32a2aa43a1bd6cb91e727b43c854ae6eb997f767",
+      "path": "data/CINEMA_GEMINI_1073_E1.json",
+      "blob": "71363f697535b96e955cd24490c1b7975ccdd7cf"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1073_E1.json:71363f697535b96e955cd24490c1b7975ccdd7cf:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1073_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоциональной дистанции в длинных кадрах для оценки степени отчужденности персонажа.",
+          "en": "Analysis of emotional distance in long takes to assess the degree of character alienation."
+        },
+        "exam": {
+          "ru": "Измеряет ли зритель дистанцию между Гертруд и её партнерами через статичность камеры?",
+          "en": "Does the viewer measure the distance between Gertrud and her partners through camera stasis?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1073_E1.json:71363f697535b96e955cd24490c1b7975ccdd7cf:AUTODIDACT",
+        "mechanism_id": "CINEMA_GEMINI_1073_E1.AUTODIDACT",
+        "organ": "AUTODIDACT",
+        "template": "generalization-exam",
+        "hypothesis": {
+          "ru": "Моделирование системы ценностей Гертруд как набора жестких этических императивов.",
+          "en": "Modeling Gertrud's value system as a set of rigid ethical imperatives."
+        },
+        "exam": {
+          "ru": "Можно ли предсказать отказ Гертруд от партнера на основе её неприятия компромиссов?",
+          "en": "Can Gertrud's rejection of a partner be predicted based on her intolerance for compromise?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "a7a9af89deb015c04e7ce8085ae045244fc86ce9186b6008e93d8eaf795ce830"
+}

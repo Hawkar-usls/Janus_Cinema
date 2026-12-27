@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1071,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "995ecd33ed94f28a7c2c77b16006a08144cf5fcc",
+    "path": "data/CINEMA_GEMINI_1071_E1.json",
+    "blob": "fc88f8bf3bbe3682b9f7bffba8a48293691d0e80"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "e4516a6a8255a528588a6eb18ef53ded6ad3e909",
+    "path": "key-history/metabolism/cinema-gemini-film-1071.json",
+    "blob": "36bca70a4182ab737a7e2d7bedf0c20ba7af3d3d",
+    "receipt_sha256": "7c429526e1668597cb118b74918b2dd3e04034ee63e94b3cab9b544555bfc125",
+    "run_id": "52006488198",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "995ecd33ed94f28a7c2c77b16006a08144cf5fcc",
+      "path": "data/CINEMA_GEMINI_1071_E1.json",
+      "blob": "fc88f8bf3bbe3682b9f7bffba8a48293691d0e80"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1071_E1.json:fc88f8bf3bbe3682b9f7bffba8a48293691d0e80:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1071_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Способность распознавать иррациональные убеждения как катализаторы физических изменений в среде.",
+          "en": "The capacity to recognize irrational beliefs as catalysts for physical changes in the environment."
+        },
+        "exam": {
+          "ru": "Может ли система предсказать исход конфликта, основываясь на интенсивности веры участников?",
+          "en": "Can the system predict the outcome of a conflict based on the intensity of the participants' belief?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "5033f52d20912f9f4883a6c5a12f41d39ac9424f6d569c2c37354bbbb42e35d2"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1072,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "27c2f019125c75be8ce2e39cc5d9a405292e4093",
+    "path": "data/CINEMA_GEMINI_1072_E1.json",
+    "blob": "df818dcc8a6b39a7db7c15b3be9f28e33364dab0"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "a5043c689c2aa6c1150ae12a8fc308830b5a5acd",
+    "path": "key-history/metabolism/cinema-gemini-film-1072.json",
+    "blob": "230f78536617d48f00009416981c12144b5f36de",
+    "receipt_sha256": "a3aaf081f912e6b9332b1755788caaab5d86c64195614eb68f4a2064eb8facaa",
+    "run_id": "52032533154",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "27c2f019125c75be8ce2e39cc5d9a405292e4093",
+      "path": "data/CINEMA_GEMINI_1072_E1.json",
+      "blob": "df818dcc8a6b39a7db7c15b3be9f28e33364dab0"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1072_E1.json:df818dcc8a6b39a7db7c15b3be9f28e33364dab0:SOCIAL_PARANOIA_DETECTOR",
+        "mechanism_id": "CINEMA_GEMINI_1072_E1.SOCIAL_PARANOIA_DETECTOR",
+        "organ": "Смотрящий / IO",
+        "template": "independence-audit",
+        "hypothesis": {
+          "ru": "Способность выявлять паттерны социальной репрессии в исторических нарративах.",
+          "en": "The ability to identify patterns of social repression within historical narratives."
+        },
+        "exam": {
+          "ru": "Может ли система соотнести действия персонажей с климатом оккупации?",
+          "en": "Can the system correlate character actions with the climate of occupation?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "466f9dbe96e8443e3695596a2b4b7506083361e3738909d02cee2ffcbaabc80d"
+}

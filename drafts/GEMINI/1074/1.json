@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1074,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "4355ffcc3174845795555ac51b31ed6007c74df7",
+    "path": "data/CINEMA_GEMINI_1074_E1.json",
+    "blob": "f304bc95ce9986eda1dcd110cfd6e8655db13af6"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "723b7ae5b2cc70ac2bed4c2863d26f4a8b53a0f4",
+    "path": "key-history/metabolism/cinema-gemini-film-1074.json",
+    "blob": "66d91704ef5e5f635b36e8d059eef59d7fc89b70",
+    "receipt_sha256": "4c45436dc04c86d466a5733b23f55d670a80cd87f94e44aa5f07615fe68d3566",
+    "run_id": "52122659322",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "4355ffcc3174845795555ac51b31ed6007c74df7",
+      "path": "data/CINEMA_GEMINI_1074_E1.json",
+      "blob": "f304bc95ce9986eda1dcd110cfd6e8655db13af6"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1074_E1.json:f304bc95ce9986eda1dcd110cfd6e8655db13af6:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1074_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ моральной позиции автора через призму исторических событий.",
+          "en": "Analysis of the author's moral stance through the lens of historical events."
+        },
+        "exam": {
+          "ru": "Может ли система выявить корреляцию между критикой интернирования и личными убеждениями режиссера?",
+          "en": "Can the system identify a correlation between the critique of internment and the director's personal convictions?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "2d25f314c2d7cc2a56c268105ec05bffbf2de5b829a2d3f4cd28f6242870da5c"
+}

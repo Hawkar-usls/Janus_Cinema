@@ -1,7 +1,7 @@
 {
   "schema": "janus.cinema.bounded_review_intake.v1",
   "id": "JANUS_CINEMA_TIME_GRAVITY_SEMIKHATOV_R1",
-  "status": "PROPOSAL_ONLY_HOLD_NO_RUNTIME_EXECUTION",
+  "status": "PROPOSAL_ONLY_AWAITING_RUBICON_ACTIONS_RECEIPT",
   "date_kyiv": "2026-12-29",
   "purpose": "Cross-film synthesis of Semikhatov's Time and Gravity for JANUS CINEMA interpretive review, without converting documentary claims to physics evidence or training authority.",
   "cinema_contract": {
@@ -16,81 +16,183 @@
   },
   "sources": [
     {
-      "role": "TIME",
+      "role": "TIME_MAP",
       "repository": "Hawkar-usls/janus-meta-registry",
-      "ref": "aa72e229391d6431a7bbd9f85ed917abd19e1479",
+      "commit": "3f19e1921f954d06a2b821458a24a27137cff148",
       "path": "data/JANUS-TIME-SEMIKHATOV-FILM-R1-2026-12-29.json",
-      "git_blob_sha": "22c787bebf37b4c85fee7214020ed78b36c93ed8",
-      "transcript_provider_text_sha256": "3f5688b896b577fe7d1ec4cf23b5debe77db7adfa78f69c1b81057701304581b",
-      "evidence_class": "SECONDARY_EDUCATIONAL_SOURCE"
+      "blob": "22c787bebf37b4c85fee7214020ed78b36c93ed8",
+      "sha256_utf8": "bb28f065b1ba9821971938d32917cbca584fec6fd6c4440ec84466b66b9b5ce0",
+      "utf8_bytes": 22073
     },
     {
       "role": "TIME_GATE",
       "repository": "Hawkar-usls/janus-meta-registry",
-      "ref": "3f19e1921f954d06a2b821458a24a27137cff148",
+      "commit": "3f19e1921f954d06a2b821458a24a27137cff148",
       "path": "data/autonomy_loop/chronos/JANUS_TIME_SEMIKHATOV_INTAKE_R2-2026-12-29.json",
-      "git_blob_sha": "4e11b1e3f4a23790fc6f5fd1e65ed21fec6e276f"
+      "blob": "4e11b1e3f4a23790fc6f5fd1e65ed21fec6e276f",
+      "sha256_utf8": "880efd018dd10e33c07817d0e5e4968e1bc809ee70e5cc7a48d4b2aeca7ce8c8",
+      "utf8_bytes": 10050
     },
     {
-      "role": "GRAVITY",
+      "role": "GRAVITY_MAP_R2_1",
       "repository": "Hawkar-usls/janus-meta-registry",
-      "ref": "81582ba54d3b89aab510dee92bc9ce07ec9b818a",
+      "commit": "f9b21b9b2b57ce822890939c2a667417c78f1050",
       "path": "data/autonomy_loop/chronos/JANUS_GRAVITY_SEMIKHATOV_INTAKE_R2-2026-12-29.json",
-      "git_blob_sha": "91d64b2671d5fc3e6e43fc9b3fabc46f896514f6",
-      "evidence_class": "SECONDARY_EDUCATIONAL_SOURCE",
-      "transcript_sha256": null,
-      "merge_state": "PR_997_DRAFT_NOT_MAIN"
+      "blob": "a494154432693677a108d5462c210c6b06916514",
+      "sha256_utf8": "81e816607ee9200e685282285604f904d3a726694131b206ac741db9d51deb2c",
+      "utf8_bytes": 34373
     },
     {
-      "role": "GRAVITY_PREDECESSOR",
+      "role": "EINSTEIN_THEORY",
       "repository": "Hawkar-usls/janus-meta-registry",
-      "ref": "aa72e229391d6431a7bbd9f85ed917abd19e1479",
-      "path": "data/JANUS-CHRONOS-GRAVITY-R1-2026-12-26.json",
-      "status": "HOLD_NO_LEARNED_GAIN"
+      "commit": "ba436f2f317779fd57814fa84f93aa0b4c279f28",
+      "path": "data/autonomy_loop/chronos/JANUS_EINSTEIN_FIELD_EQUATION_TIME_GRAVITY_R1_2026-12-29.json",
+      "blob": "c0e0ee382490c79df27eaf6d4399a1f96ac47534",
+      "sha256_utf8": "242615a066a03493462fcaec725ee5469d9d1763f4d3909fbe00c6801aec3b33",
+      "utf8_bytes": 4667
     }
   ],
   "synthesis": [
     {
-      "id": "CLOCK_VS_PROPER_TIME",
-      "time_theme": "Clock measures duration and proper time along an observer worldline.",
-      "gravity_theme": "Clock rates vary with gravitational potential; observer comparisons require frames, epochs and signal paths.",
-      "cinema_question": "Can JANUS distinguish character-perceived time, coordinate time and physically measured proper time without conflating them?",
-      "proposed_organs": [
-        "CHRONOS",
-        "TACHYON",
-        "CORTEX"
-      ]
+      "id": "CLOCKS_AND_METRIC",
+      "time_sections": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T14"
+      ],
+      "gravity_sections": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G17",
+        "G20",
+        "G21",
+        "G22",
+        "G24"
+      ],
+      "interpretation_ru": "Часы измеряют собственное время по мировой линии; метрика определяет интервал. Сравнивать показания можно только при известных путях, системах отсчёта, эпохе и калибровке; периодические процессы не задают универсальную абсолютную шкалу.",
+      "measurement_family": "GRAVITATIONAL_REDSHIFT",
+      "classification": "ASSISTANT_AUTHORED_SOURCE_PINNED_SYNTHESIS__NOT_NATIVE_RESULT"
     },
     {
-      "id": "LIGHT_SIGNAL_VS_GRAVITY",
-      "time_theme": "Finite propagation of light and clock synchronization.",
-      "gravity_theme": "Light propagation, redshift, gravitational time dilation and spacetime geometry.",
-      "cinema_question": "Can a narrative sequence separate emission, propagation, reception and clock calibration?",
-      "proposed_organs": [
-        "LightGPT",
-        "CHRONOS"
-      ]
+      "id": "SIGNALS_AND_CAUSALITY",
+      "time_sections": [
+        "T06",
+        "T08",
+        "T09",
+        "T10",
+        "T14"
+      ],
+      "gravity_sections": [
+        "G05",
+        "G09",
+        "G16",
+        "G22",
+        "G23",
+        "G25"
+      ],
+      "interpretation_ru": "События испускания и приёма связаны распространением сигнала по геометрии; задержка доставки не равна изменению темпа часов. Световые конусы ограничивают причинное влияние; координатная разница не доказывает обращения причинности.",
+      "measurement_family": "GRAVITATIONAL_WAVES",
+      "classification": "ASSISTANT_AUTHORED_SOURCE_PINNED_SYNTHESIS__NOT_NATIVE_RESULT"
     },
     {
-      "id": "CAUSALITY_VS_GEOMETRY",
-      "time_theme": "Causal order and reversibility are not evidence of backward signaling.",
-      "gravity_theme": "Spacetime geometry, horizons and gravitational waves affect accessible observations.",
-      "cinema_question": "Can the model flag when an apparent narrative reversal is viewpoint-dependent rather than a causal inversion?",
-      "proposed_organs": [
-        "TACHYON",
-        "PRISM"
-      ]
+      "id": "GRADIENTS_AND_EXTENDED_BODIES",
+      "time_sections": [
+        "T03",
+        "T13",
+        "T14"
+      ],
+      "gravity_sections": [
+        "G07",
+        "G08",
+        "G11",
+        "G12",
+        "G13",
+        "G14",
+        "G25"
+      ],
+      "interpretation_ru": "Приливные эффекты определяются неоднородностью поля и относительным движением соседних мировых линий. Изменение вращения и энтропийная необратимость — разные процессы; нельзя выводить термодинамическую стрелу из одного уравнения поля.",
+      "measurement_family": "FRAME_DRAGGING",
+      "classification": "ASSISTANT_AUTHORED_SOURCE_PINNED_SYNTHESIS__NOT_NATIVE_RESULT"
     },
     {
-      "id": "SUBJECTIVE_VS_PHYSICAL_TIME",
-      "time_theme": "Human subjective duration and temporal ordering.",
-      "gravity_theme": "Physical redshift and measured clock-rate differences.",
-      "cinema_question": "Can it keep psychological, cinematic and physical time as typed distinct quantities?",
-      "proposed_organs": [
-        "CORTEX",
-        "CHRONOS",
-        "AGAPE"
-      ]
+      "id": "COSMIC_MATTER_AND_GEOMETRY",
+      "time_sections": [
+        "T03",
+        "T15",
+        "T17",
+        "T18"
+      ],
+      "gravity_sections": [
+        "G06",
+        "G10",
+        "G11",
+        "G12",
+        "G15",
+        "G18",
+        "G19",
+        "G21",
+        "G27"
+      ],
+      "interpretation_ru": "Вещество, давление и импульс входят в тензор энергии-импульса. Для предсказаний нужны уравнения вещества и начальные/граничные условия. Наблюдения звёзд, галактик и растений не одинаковы по измеряемой величине или доказательной силе; тёмная материя и альтернативы требуют отдельных проверок.",
+      "measurement_family": null,
+      "classification": "ASSISTANT_AUTHORED_SOURCE_PINNED_SYNTHESIS__NOT_NATIVE_RESULT"
+    },
+    {
+      "id": "OBSERVER_AND_HORIZON",
+      "time_sections": [
+        "T05",
+        "T07",
+        "T09",
+        "T10",
+        "T14",
+        "T15",
+        "T16",
+        "T18"
+      ],
+      "gravity_sections": [
+        "G08",
+        "G09",
+        "G10",
+        "G16",
+        "G20",
+        "G22",
+        "G25",
+        "G26"
+      ],
+      "interpretation_ru": "Различать субъективную длительность, порядок монтажа, координатное время и инвариантное собственное время. Конечное собственное время пересечения горизонта совместимо с недоступностью соответствующего сигнала далёкому наблюдателю. Кротовые норы и предел классической теории не доказывают обратную причинность.",
+      "measurement_family": null,
+      "classification": "ASSISTANT_AUTHORED_SOURCE_PINNED_SYNTHESIS__NOT_NATIVE_RESULT"
+    },
+    {
+      "id": "EQUIVALENCE_AND_SCOPE",
+      "time_sections": [
+        "T01",
+        "T08",
+        "T09",
+        "T14",
+        "T15",
+        "T18"
+      ],
+      "gravity_sections": [
+        "G02",
+        "G03",
+        "G04",
+        "G07",
+        "G20",
+        "G21",
+        "G26"
+      ],
+      "interpretation_ru": "Локальный свободно падающий наблюдатель и неподвижный наблюдатель имеют разные акселерационные условия. Универсальность свободного падения проверяема, но не отменяет приливную кривизну; лабораторные тесты имеют пределы точности.",
+      "measurement_family": "WEAK_EQUIVALENCE_PRINCIPLE",
+      "classification": "ASSISTANT_AUTHORED_SOURCE_PINNED_SYNTHESIS__NOT_NATIVE_RESULT"
     }
   ],
   "bounded_review_tasks": [
@@ -110,7 +212,9 @@
       "classification": "PUBLISHED_AGGREGATE_ALREADY_USED_IN_TIME_R2_NOT_NEW_EXPERIMENT"
     },
     "primary_bytes_verified": false,
-    "independent_source_family_exclusion": false
+    "independent_source_family_exclusion": false,
+    "primary_publication_checks": 4,
+    "raw_gw_data_locator": "https://gwosc.org/s/events/GW150914/GW150914.html"
   },
   "gates": {
     "cinema_processing_executed": false,
@@ -123,7 +227,72 @@
     "sealed_exam_access": false,
     "paid_provider_calls": 0,
     "simulations": 0,
-    "production_authority": false
+    "production_authority": false,
+    "source_study_only": true
   },
-  "next_step": "Independent CINEMA reviewer and CI; only existing authorized organ routing may consume approved archival proposal. Keep native learning HOLD."
+  "next_step": "Read-only one-shot PR action: validate immutable source pins and invoke existing pinned CINEMA Rubicon compiler for typed proposals; no neural inference claim, no native admission, no catalog or schedule mutation.",
+  "revision": "R2_TIME_GRAVITY_EINSTEIN_PINNED",
+  "previous_intake": {
+    "commit": "6aae91de5a56d238c963becd38342d3bc4b5ef6171f39dbf1c5b2aef6d6ff12b",
+    "blob": "2fd745817bd230cab3aeb24721cce9932a5c7dd507a47beb22e27676435bada4",
+    "preserved": true
+  },
+  "combined_archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "c5236c4b4909497f00012e4250ca04a2c6711a33",
+    "path": "data/autonomy_loop/chronos/JANUS_TIME_GRAVITY_EINSTEIN_CINEMA_R2_2026-12-29.json",
+    "blob": "e2c39a4a7f10613b0869903a968778a9afaf66a2",
+    "sha256_utf8": "f269c9bb11283ac0c6f3996511e3236b30d05dd92b37ffa1799ca97fb8de6e43",
+    "utf8_bytes": 29512
+  },
+  "theoretical_bridge": {
+    "class": "ESTABLISHED_THEORY_NOT_MEASUREMENT",
+    "einstein_field_latex": "R_{\\mu\\nu}-\\frac{1}{2}g_{\\mu\\nu}R=\\frac{8\\pi G}{c^{4}}T_{\\mu\\nu}",
+    "with_lambda_latex": "R_{\\mu\\nu}-\\frac12 g_{\\mu\\nu}R+\\Lambda g_{\\mu\\nu}=\\frac{8\\pi G}{c^4}T_{\\mu\\nu}",
+    "metric_signature": "(-,+,+,+), x^0=ct",
+    "interval_latex": "ds^2=g_{\\mu\\nu}dx^\\mu dx^\\nu",
+    "proper_time_latex": "d\\tau=\\frac{1}{c}\\sqrt{-g_{\\mu\\nu}dx^\\mu dx^\\nu}\\quad(\\text{timelike})",
+    "null_signal_latex": "g_{\\mu\\nu}dx^\\mu dx^\\nu=0",
+    "weak_field_clock_latex": "\\frac{\\Delta\\nu}{\\nu}\\simeq\\frac{\\Delta\\Phi}{c^2}",
+    "assumptions": "Weak stationary field; stationary observers, signed Newtonian potential convention and same comparison protocol; account for relative motion and signal propagation separately. Full solution requires stress-energy, matter equations, boundary/initial conditions and gauge choices. Coordinate components are not all independent observable degrees of freedom.",
+    "causal_chain": [
+      "Matter and boundary conditions constrain spacetime metric",
+      "Metric determines intervals and null/timelike geodesics",
+      "Worldline and signal propagation determine observation",
+      "Compare calibrated real observations and uncertainties; retain disagreements"
+    ],
+    "limits": [
+      "No inference of absolute time or backward signaling from coordinate selection.",
+      "CINEMA narrative hypotheses do not provide physical observations.",
+      "No quantum gravity or singularity-resolution claim."
+    ]
+  },
+  "coverage": {
+    "time_sections": 18,
+    "gravity_sections": 27,
+    "time_mapped_unique": 18,
+    "gravity_mapped_unique": 27,
+    "time_provider_segments_recorded": 272,
+    "gravity_provider_segments_recorded": 278,
+    "full_film_viewed": false
+  },
+  "runtime_contract": {
+    "organ": "Hawkar-usls/Janus_Cinema",
+    "member_contract_blob": "55dcbe62455b39df47f83074cfa2ee8873c8162337b2330a019e04ba3fbfa702",
+    "existing_spiral_runner_blob": "fe7efa025dd973facce1f66a22236fbca0ba56b885e64452ba481d5cfe31cbc3",
+    "existing_rubicon_compiler": {
+      "repository": "Hawkar-usls/Demi_Head",
+      "commit": "402f42826e01e7f56347cea2cac1b7afd2d53be5",
+      "path": "tools/rubicon_builder_r1.cjs",
+      "blob": "f096e61975b41e3f777589bd884291a2a966870b",
+      "scope": "existing proposal compiler, not runtime admission"
+    },
+    "mode": "BOUNDED_REVIEW_PROPOSAL_COMPILATION",
+    "catalog_id": null,
+    "not_gemini_draft": true,
+    "no_written_spiral_state": true,
+    "paid_budget": 0,
+    "provider_calls_in_cinema": 0,
+    "execution_claim": "Pending real Actions receipt; compiler is deterministic, not a neural inference engine."
+  }
 }

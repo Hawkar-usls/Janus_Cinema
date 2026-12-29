@@ -1,0 +1,136 @@
+name: CINEMA one-shot TIME GRAVITY Einstein bounded review
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - 'research/intake/JANUS_CINEMA_TIME_GRAVITY_SEMIKHATOV_R1_2026-12-29.json'
+      - '.github/workflows/cinema-bounded-time-gravity-review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: cinema-time-gravity-einstein-pr5
+  cancel-in-progress: false
+jobs:
+  bounded-review:
+    if: github.repository == 'Hawkar-usls/Janus_Cinema' && github.event.pull_request.number == 5 && github.head_ref == 'research/time-gravity-semikhatov-cinema-20261229' && github.event.pull_request.head.repo.full_name == 'Hawkar-usls/Janus_Cinema'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Verify real source pins and invoke existing Cinema Rubicon compiler
+        run: |
+          python - <<'PY'
+          import ast, base64, gzip, hashlib, json, math, os, re, subprocess, sys, traceback
+          from pathlib import Path
+          from typing import Iterable
+          from urllib.request import Request, urlopen
+          from urllib.parse import quote
+          C='Hawkar-usls/Janus_Cinema'
+          M='Hawkar-usls/janus-meta-registry'
+          D='Hawkar-usls/Janus-Demiurge'
+          def fetch(repo, commit, path, expected):
+              if repo not in (C,M,D,'Hawkar-usls/Demi_Head'):
+                  raise ValueError('repository scope')
+              if not re.fullmatch(r'[a-f0-9]{40}|[a-f0-9]{64}',commit):
+                  raise ValueError('commit scope')
+              url='https://api.github.com/repos/'+repo+'/contents/'+quote(path,safe='/')+'?ref='+commit
+              with urlopen(Request(url,headers={'User-Agent':'JANUS-CINEMA-BOUNDED-REVIEW','Accept':'application/vnd.github+json'}),timeout=25) as r:
+                  obj=json.loads(r.read(2_000_001))
+              raw=base64.b64decode(obj['content'])
+              fn=hashlib.sha256 if len(obj['sha'])==64 else hashlib.sha1
+              if obj['path']!=path or obj['sha']!=expected or fn(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()!=expected:
+                  raise ValueError('Git blob mismatch: '+path)
+              return raw
+          def put(path,raw):
+              p=Path(path);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          def digest(raw): return hashlib.sha256(raw).hexdigest()
+          receipt={'schema':'janus.cinema.bounded_review_execution.r1','run_id':os.environ['GITHUB_RUN_ID'],'run_attempt':os.environ['GITHUB_RUN_ATTEMPT'],'head':os.environ['HEAD_SHA'],'mode':'EXISTING_CINEMA_RUBICON_PROPOSAL_COMPILATION_ONLY','native_admission':False,'native_weights_changed':False,'survive':'UNCHANGED_NOT_RUN','maat':'HOLD','synthetic_measurements':0,'paid_provider_calls':0,'sealed_exam_access':False,'authority_delta':0,'status':'HOLD'}
+          try:
+              intake=json.loads(fetch(C,os.environ['HEAD_SHA'],'research/intake/JANUS_CINEMA_TIME_GRAVITY_SEMIKHATOV_R1_2026-12-29.json','1dd3c8dea10a2746b463b275829c0c895615d5605a4f5babcbcb90c26abbee94'))
+              pin=intake['combined_archive']
+              assert pin==json.loads('{"repository":"Hawkar-usls/janus-meta-registry","commit":"c5236c4b4909497f00012e4250ca04a2c6711a33","path":"data/autonomy_loop/chronos/JANUS_TIME_GRAVITY_EINSTEIN_CINEMA_R2_2026-12-29.json","blob":"e2c39a4a7f10613b0869903a968778a9afaf66a2","sha256_utf8":"f269c9bb11283ac0c6f3996511e3236b30d05dd92b37ffa1799ca97fb8de6e43","utf8_bytes":29512}')
+              # Reuse the existing Cinema runner's pin reader, not its main/ledger writer.
+              put('cinema/spiral.py',fetch(C,'88f5fa160d2254cc277ce239ae0952dedf030e03842ef4e35a05a932590cf30b','cinema/spiral.py','f1af507252ee207fa0fc43314052b03eff264c5a58e2c0cd0734e6e9a19ac4d1'))
+              put('cinema/spiral_runner.py',fetch(C,'88f5fa160d2254cc277ce239ae0952dedf030e03842ef4e35a05a932590cf30b','cinema/spiral_runner.py','fe7efa025dd973facce1f66a22236fbca0ba56b885e64452ba481d5cfe31cbc3'))
+              from cinema.spiral_runner import blob
+              archive=blob(pin['repository'],pin['commit'],pin['path'],pin['blob'])
+              assert len(archive)==pin['utf8_bytes'] and digest(archive)==pin['sha256_utf8']
+              doc=json.loads(archive)
+              assert doc['id']=='JANUS_TIME_GRAVITY_EINSTEIN_CINEMA_R2' and doc['governance']['native_admission'] is False
+              verified=[]; raw_sources={}
+              for src in doc['sources']:
+                  raw=blob(src['repository'],src['commit'],src['path'],src['blob'])
+                  assert len(raw)==src['utf8_bytes'] and digest(raw)==src['sha256_utf8']
+                  verified.append(dict(src,verified=True));raw_sources[src['role']]=(src,raw)
+              t=json.loads(raw_sources['TIME_MAP'][1]);g=json.loads(raw_sources['GRAVITY_MAP_R2_1'][1]);e=json.loads(raw_sources['EINSTEIN_THEORY'][1])
+              assert len(t['timeline_sections'])==18 and len(g['timeline_sections'])==27
+              assert sum(x['provider_segment_count_in_chapter'] for x in g['timeline_sections'])==278
+              assert all(x['summary_ru'] and x['end_s']>x['start_s'] for x in g['timeline_sections'])
+              assert set(v for x in doc['crosswalk'] for v in x['time_sections'])==set(x['id'] for x in doc['time_index'])
+              assert set(v for x in doc['crosswalk'] for v in x['gravity_sections'])==set(x['id'] for x in doc['gravity_index'])
+              assert doc['theoretical_bridge']['einstein_field_latex']==e['equation']['latex']
+              receipt.update(archive=pin,source_pins=verified,coverage=doc['coverage'],formula_exact_match=True)
+              # Exercise the real corpus path iterator on exact fetched source bytes and the actual TIME manifest.
+              # This is a bounded selector test, NOT a complete production corpus build.
+              corpus=fetch(D,'90335b2bbf4cd898530b12e6ee070f3ec0f5f116','janus_model/corpus.py','f51dc0b4fbdfe0c366badd751ba0879eaf8b1ea8')
+              firewall=fetch(D,'90335b2bbf4cd898530b12e6ee070f3ec0f5f116','janus_model/reflection_firewall.py','d87998ee26e2aed11a2dd567599c7eb799a9e800')
+              ns={'Path':Path,'Iterable':Iterable,'json':json,'re':re}
+              exec(compile(firewall,'pinned_reflection_firewall.py','exec'),ns)
+              tree=ast.parse(corpus)
+              names={'load_eye_exclusions','iter_source_files'}
+              constants={'SEMANTIC_EXTENSIONS','SECRETISH'}
+              kept=[n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name in names or isinstance(n,ast.Assign) and any(isinstance(a,ast.Name) and a.id in constants for a in n.targets)]
+              assert len(kept)==4
+              exec(compile(ast.Module(body=kept,type_ignores=[]),'pinned_corpus_selector.py','exec'),ns)
+              manifest_path='EYE/training/EYE-META-REGISTRY-TRAINING-MANIFEST-v1.0.json'
+              manifest=fetch(M,'3f19e1921f954d06a2b821458a24a27137cff148',manifest_path,'5b9dc022dfcbe1a605df9c2974855bc6116d840c')
+              root=Path('actual_pinned_registry_subset');put(root/manifest_path,manifest)
+              tested=[]
+              for src,raw in raw_sources.values():
+                  put(root/src['path'],raw);tested.append(src['path'])
+              put(root/pin['path'],archive);tested.append(pin['path'])
+              selected=[p.relative_to(root).as_posix() for p in ns['iter_source_files'](root)]
+              assert manifest_path in selected and not set(tested)&set(selected)
+              receipt['eye_selector_test']={'scope':'ACTUAL_PINNED_FILES_AND_TIME_PR_MANIFEST__NOT_FULL_PRODUCTION_CORPUS','excluded_paths':tested,'positive_control_selected':manifest_path,'production_exclusion_proven':False}
+              # Real archived data only; optional custody check, no waveform modelling or synthetic data.
+              data_results=[]
+              for name,md5 in [('H-H1_LOSC_4_V2-1126259446-32.txt.gz','30a842c8a69f2bc757c8a62f30342cca'),('L-L1_LOSC_4_V2-1126259446-32.txt.gz','4637eb4db39a7fa7d2adc60338068560')]:
+                  item={'filename':name,'expected_published_md5':md5,'dataset_doi':'10.7935/K5MW2F23','source':'https://gwosc.org/s/events/GW150914/'+name}
+                  try:
+                      with urlopen(Request(item['source'],headers={'User-Agent':'JANUS-SOURCE-CUSTODY'}),timeout=25) as resp: raw=resp.read(4_000_001)
+                      assert len(raw)<=4_000_000 and hashlib.md5(raw).hexdigest()==md5
+                      lines=gzip.decompress(raw).decode('ascii').splitlines()
+                      values=[float(x.strip()) for x in lines if x.strip() and not x.lstrip().startswith('#')]
+                      assert len(values)==131072 and all(math.isfinite(v) for v in values)
+                      item.update(status='PUBLISHED_DATA_BYTES_AND_SAMPLE_COUNT_VERIFIED',sha256=digest(raw),bytes=len(raw),samples=len(values),sample_hz=4096,duration_s=32)
+                  except Exception as err:
+                      item.update(status='HOLD_DATA_ACQUISITION',error=str(err)[:300])
+                  data_results.append(item)
+              receipt['public_strain_custody']=data_results
+              # Existing compiler exactly as pinned by Cinema's spiral manifest.
+              cfg=json.loads(fetch(C,'88f5fa160d2254cc277ce239ae0952dedf030e03842ef4e35a05a932590cf30b','.janus/CINEMA_SPIRAL.json','5c9a9ad67f1e633340f50a70c3f9b7212cc22fd24391d20cf71a53a42f1b1d44'))
+              rub=cfg['rubicon']
+              assert rub['repository']=='Hawkar-usls/Demi_Head' and rub['commit']=='402f42826e01e7f56347cea2cac1b7afd2d53be5' and rub['blob']=='f096e61975b41e3f777589bd884291a2a966870b'
+              put('rubicon.cjs',blob(rub['repository'],rub['commit'],rub['path'],rub['blob']))
+              out=subprocess.run(['node','-e',"const c=require('./rubicon.cjs');const d=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(c.compileRubicon(d.doc,d.source)))"],input=json.dumps({'doc':doc,'source':{k:pin[k] for k in ('repository','commit','path','blob')}}),text=True,capture_output=True,check=True,timeout=15)
+              plan=json.loads(out.stdout)
+              assert plan['status']=='COMPILED_PROPOSALS' and len(plan['candidates'])==5 and plan['native_admission'] is False and plan['automatic_execution'] is False and plan['authority_delta']==0
+              assert all(x['state']=='PROPOSAL_ONLY' for x in plan['candidates'])
+              receipt.update(status='COMPILED_PROPOSALS_NATIVE_HOLD',compiler=rub,plan=plan,cinema_processing_executed=True,neural_inference_executed=False,full_film_viewed=False)
+          except Exception as err:
+              receipt.update(status='HOLD_EXECUTION_ERROR',error=str(err)[:500])
+              traceback.print_exc()
+          finally:
+              Path('receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+              print('JANUS_CINEMA_BOUNDED_RECEIPT',json.dumps(receipt,ensure_ascii=False,separators=(',',':')))
+          if receipt['status']!='COMPILED_PROPOSALS_NATIVE_HOLD': sys.exit(1)
+          PY
+      - name: Preserve execution receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CINEMA-TIME-GRAVITY-EINSTEIN-BOUNDED-RECEIPT
+          path: receipt.json
+          if-no-files-found: error
+          retention-days: 14

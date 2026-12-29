@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1080,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "eb75c08b65abf04967a30d4bc6083b059928736c",
+    "path": "data/CINEMA_GEMINI_1080_E1.json",
+    "blob": "633dc5f8da43e61afa47fc54d6e247f16ba24b4a"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "de0060a731247bcbd1aac5117b0252c8c2550ae6",
+    "path": "key-history/metabolism/cinema-gemini-film-1080.json",
+    "blob": "41d502ef95e8fc9b8ff03eacf5eddc9c74751f20",
+    "receipt_sha256": "7ea4f380666bb537f3e94463cf1c776b2df8b8b66669b7a577f5ce5913018d9c",
+    "run_id": "52421471924",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "eb75c08b65abf04967a30d4bc6083b059928736c",
+      "path": "data/CINEMA_GEMINI_1080_E1.json",
+      "blob": "633dc5f8da43e61afa47fc54d6e247f16ba24b4a"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1080_E1.json:633dc5f8da43e61afa47fc54d6e247f16ba24b4a:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1080_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ пространственных отношений между архитектурными формами и светом.",
+          "en": "Analysis of spatial relationships between architectural forms and light."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать органические паттерны в архитектуре?",
+          "en": "Can the system identify organic patterns in architecture?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1080_E1.json:633dc5f8da43e61afa47fc54d6e247f16ba24b4a:RETINA",
+        "mechanism_id": "CINEMA_GEMINI_1080_E1.RETINA",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Визуальное картирование архитектурных деталей для выявления эстетических закономерностей.",
+          "en": "Visual mapping of architectural details to identify aesthetic patterns."
+        },
+        "exam": {
+          "ru": "Способна ли система сопоставить визуальный ритм монтажа с геометрией зданий?",
+          "en": "Is the system capable of correlating the visual rhythm of editing with the geometry of buildings?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "520ebe22777377a9f8bfbce09e2045a755512ad3b4fb8f21fbbd4775fe7b909e"
+}

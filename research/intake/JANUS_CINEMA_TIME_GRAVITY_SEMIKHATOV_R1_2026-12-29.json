@@ -1,0 +1,129 @@
+{
+  "schema": "janus.cinema.bounded_review_intake.v1",
+  "id": "JANUS_CINEMA_TIME_GRAVITY_SEMIKHATOV_R1",
+  "status": "PROPOSAL_ONLY_HOLD_NO_RUNTIME_EXECUTION",
+  "date_kyiv": "2026-12-29",
+  "purpose": "Cross-film synthesis of Semikhatov's Time and Gravity for JANUS CINEMA interpretive review, without converting documentary claims to physics evidence or training authority.",
+  "cinema_contract": {
+    "repository": "Hawkar-usls/Janus_Cinema",
+    "organ_key": "cinema",
+    "consumes": "BOUNDED_REVIEW",
+    "authority": "CANDIDATE_GENERATION_AND_SCOPED_TESTING",
+    "evidence_authority": false,
+    "authority_delta": 0,
+    "cross_repo_write_default": "DENY",
+    "note": "Explicit user-requested proposal committed to isolated Cinema PR branch, not live cross-repository transport or executed organ invocation."
+  },
+  "sources": [
+    {
+      "role": "TIME",
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "ref": "aa72e229391d6431a7bbd9f85ed917abd19e1479",
+      "path": "data/JANUS-TIME-SEMIKHATOV-FILM-R1-2026-12-29.json",
+      "git_blob_sha": "22c787bebf37b4c85fee7214020ed78b36c93ed8",
+      "transcript_provider_text_sha256": "3f5688b896b577fe7d1ec4cf23b5debe77db7adfa78f69c1b81057701304581b",
+      "evidence_class": "SECONDARY_EDUCATIONAL_SOURCE"
+    },
+    {
+      "role": "TIME_GATE",
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "ref": "3f19e1921f954d06a2b821458a24a27137cff148",
+      "path": "data/autonomy_loop/chronos/JANUS_TIME_SEMIKHATOV_INTAKE_R2-2026-12-29.json",
+      "git_blob_sha": "4e11b1e3f4a23790fc6f5fd1e65ed21fec6e276f"
+    },
+    {
+      "role": "GRAVITY",
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "ref": "81582ba54d3b89aab510dee92bc9ce07ec9b818a",
+      "path": "data/autonomy_loop/chronos/JANUS_GRAVITY_SEMIKHATOV_INTAKE_R2-2026-12-29.json",
+      "git_blob_sha": "91d64b2671d5fc3e6e43fc9b3fabc46f896514f6",
+      "evidence_class": "SECONDARY_EDUCATIONAL_SOURCE",
+      "transcript_sha256": null,
+      "merge_state": "PR_997_DRAFT_NOT_MAIN"
+    },
+    {
+      "role": "GRAVITY_PREDECESSOR",
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "ref": "aa72e229391d6431a7bbd9f85ed917abd19e1479",
+      "path": "data/JANUS-CHRONOS-GRAVITY-R1-2026-12-26.json",
+      "status": "HOLD_NO_LEARNED_GAIN"
+    }
+  ],
+  "synthesis": [
+    {
+      "id": "CLOCK_VS_PROPER_TIME",
+      "time_theme": "Clock measures duration and proper time along an observer worldline.",
+      "gravity_theme": "Clock rates vary with gravitational potential; observer comparisons require frames, epochs and signal paths.",
+      "cinema_question": "Can JANUS distinguish character-perceived time, coordinate time and physically measured proper time without conflating them?",
+      "proposed_organs": [
+        "CHRONOS",
+        "TACHYON",
+        "CORTEX"
+      ]
+    },
+    {
+      "id": "LIGHT_SIGNAL_VS_GRAVITY",
+      "time_theme": "Finite propagation of light and clock synchronization.",
+      "gravity_theme": "Light propagation, redshift, gravitational time dilation and spacetime geometry.",
+      "cinema_question": "Can a narrative sequence separate emission, propagation, reception and clock calibration?",
+      "proposed_organs": [
+        "LightGPT",
+        "CHRONOS"
+      ]
+    },
+    {
+      "id": "CAUSALITY_VS_GEOMETRY",
+      "time_theme": "Causal order and reversibility are not evidence of backward signaling.",
+      "gravity_theme": "Spacetime geometry, horizons and gravitational waves affect accessible observations.",
+      "cinema_question": "Can the model flag when an apparent narrative reversal is viewpoint-dependent rather than a causal inversion?",
+      "proposed_organs": [
+        "TACHYON",
+        "PRISM"
+      ]
+    },
+    {
+      "id": "SUBJECTIVE_VS_PHYSICAL_TIME",
+      "time_theme": "Human subjective duration and temporal ordering.",
+      "gravity_theme": "Physical redshift and measured clock-rate differences.",
+      "cinema_question": "Can it keep psychological, cinematic and physical time as typed distinct quantities?",
+      "proposed_organs": [
+        "CORTEX",
+        "CHRONOS",
+        "AGAPE"
+      ]
+    }
+  ],
+  "bounded_review_tasks": [
+    "Verify source SHA/blob pins and distinguish film paraphrases from primary physics observations.",
+    "Produce typed causal and narrative map for the two documentaries, noting uncertainty and disagreements.",
+    "Identify reusable existing CINEMA narrative/context adapters; no synthetic evaluation accepted as physical evidence.",
+    "Return candidate mechanisms and negative results only, with independent physical test proposal and explicit holdout separation."
+  ],
+  "physical_evidence_policy": {
+    "historical_optical_clock_2024": {
+      "distance_km": 457,
+      "chronometric_geopotential_m2_s2": 3918.1,
+      "chronometric_sigma_m2_s2": 2.6,
+      "geodetic_geopotential_m2_s2": 3915.88,
+      "geodetic_sigma_m2_s2": 0.3,
+      "source": "https://doi.org/10.1103/PhysRevApplied.21.L061001",
+      "classification": "PUBLISHED_AGGREGATE_ALREADY_USED_IN_TIME_R2_NOT_NEW_EXPERIMENT"
+    },
+    "primary_bytes_verified": false,
+    "independent_source_family_exclusion": false
+  },
+  "gates": {
+    "cinema_processing_executed": false,
+    "consumer_receipt": null,
+    "cinema_model_weights_changed": false,
+    "native_training_admitted": false,
+    "gradient_updates": 0,
+    "survive": "UNCHANGED_NOT_RUN",
+    "maat": "HOLD",
+    "sealed_exam_access": false,
+    "paid_provider_calls": 0,
+    "simulations": 0,
+    "production_authority": false
+  },
+  "next_step": "Independent CINEMA reviewer and CI; only existing authorized organ routing may consume approved archival proposal. Keep native learning HOLD."
+}

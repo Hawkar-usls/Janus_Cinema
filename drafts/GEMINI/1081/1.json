@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1081,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "2151dca1f42bef629f83fb6a2c9a605d6cbe9e9b",
+    "path": "data/CINEMA_GEMINI_1081_E1.json",
+    "blob": "49cf955e08b235a2b97e91cca0f29eaf09516d9e"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "62462bf4de7a4bd0c30c9732cbd01183e630320a",
+    "path": "key-history/metabolism/cinema-gemini-film-1081.json",
+    "blob": "b4364078e8fd3e5800089ef6dcea75fdde1eb43a",
+    "receipt_sha256": "396dd002bd6716af45e9fda7d188c6759c604e4e7dc510913f0a4d0410286da8",
+    "run_id": "52479251689",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "2151dca1f42bef629f83fb6a2c9a605d6cbe9e9b",
+      "path": "data/CINEMA_GEMINI_1081_E1.json",
+      "blob": "49cf955e08b235a2b97e91cca0f29eaf09516d9e"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1081_E1.json:49cf955e08b235a2b97e91cca0f29eaf09516d9e:SOCIAL_STRATIFICATION_ANALYSIS",
+        "mechanism_id": "CINEMA_GEMINI_1081_E1.SOCIAL_STRATIFICATION_ANALYSIS",
+        "organ": "Meta Registry",
+        "template": "lineage-receipt",
+        "hypothesis": {
+          "ru": "Анализ корреляции между социальным статусом и этическим выбором персонажей.",
+          "en": "Analysis of the correlation between social status and the ethical choices of characters."
+        },
+        "exam": {
+          "ru": "Способен ли алгоритм предсказать действия персонажа на основе его классовой принадлежности?",
+          "en": "Can the algorithm predict a character's actions based on their class affiliation?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "dadbbb5def02a0c9a1092304a78cb647f66fc708defe377dd15eaafd4309667a"
+}

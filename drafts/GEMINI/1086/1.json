@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1086,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "ea22c3cf6953d352a3f1e94f629586155ec78b7d",
+    "path": "data/CINEMA_GEMINI_1086_E1.json",
+    "blob": "789151fc2c2312531954818efd0cb0489aeec1d1"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "45820985253d4695cfb10bcb0c2664e399d68f62",
+    "path": "key-history/metabolism/cinema-gemini-film-1086.json",
+    "blob": "9362dd48c6f6ffce5fc80d0c52257fe10e4e121f",
+    "receipt_sha256": "704af592994188a3805339f41da4be4962448729c53ff03190536852c74cfc79",
+    "run_id": "52823079567",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "ea22c3cf6953d352a3f1e94f629586155ec78b7d",
+      "path": "data/CINEMA_GEMINI_1086_E1.json",
+      "blob": "789151fc2c2312531954818efd0cb0489aeec1d1"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1086_E1.json:789151fc2c2312531954818efd0cb0489aeec1d1:MEMORY_CORTEX",
+        "mechanism_id": "CINEMA_GEMINI_1086_E1.MEMORY_CORTEX",
+        "organ": "Memory Cortex",
+        "template": "memory-provenance",
+        "hypothesis": {
+          "ru": "Анализ автобиографических элементов для реконструкции исторического контекста.",
+          "en": "Analysis of autobiographical elements to reconstruct historical context."
+        },
+        "exam": {
+          "ru": "Может ли система сопоставить личные воспоминания автора с историческими фактами оккупации?",
+          "en": "Can the system correlate the author's personal memories with historical facts of the occupation?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1086_E1.json:789151fc2c2312531954818efd0cb0489aeec1d1:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1086_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Оценка эмоционального резонанса через описание утраты и дружбы.",
+          "en": "Assessment of emotional resonance through the description of loss and friendship."
+        },
+        "exam": {
+          "ru": "Способна ли система идентифицировать эмоциональные маркеры в описании трагического пробуждения?",
+          "en": "Is the system able to identify emotional markers in the description of a tragic awakening?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "5263ddd551a6d6ce9a9744e21b1ed85520313cdbe779bf0540ed3370d0961d59"
+}

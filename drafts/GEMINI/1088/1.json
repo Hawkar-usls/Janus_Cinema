@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1088,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "cf733cbb4d7b2fc7cc1804a80ed566bb11489065",
+    "path": "data/CINEMA_GEMINI_1088_E1.json",
+    "blob": "44102d2738ae8c86bd00150d0f0521fd305ae5a8"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "7343ab14727039d46d8ac36ac4a42ec7a1736455",
+    "path": "key-history/metabolism/cinema-gemini-film-1088.json",
+    "blob": "9592526a83559f62ffb7d6df0daf2973a2bd7cf8",
+    "receipt_sha256": "fb7fadbb814e9e00913a3b89546b4762e7059d42b7b96902d5da339a91d2738d",
+    "run_id": "52926860135",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "cf733cbb4d7b2fc7cc1804a80ed566bb11489065",
+      "path": "data/CINEMA_GEMINI_1088_E1.json",
+      "blob": "44102d2738ae8c86bd00150d0f0521fd305ae5a8"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1088_E1.json:44102d2738ae8c86bd00150d0f0521fd305ae5a8:RETINA",
+        "mechanism_id": "CINEMA_GEMINI_1088_E1.RETINA",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Анализ визуальных искажений для идентификации паттернов психотического восприятия.",
+          "en": "Analysis of visual distortions to identify patterns of psychotic perception."
+        },
+        "exam": {
+          "ru": "Может ли алгоритм классифицировать визуальные стимулы как 'субъективные' на основе искажений?",
+          "en": "Can the algorithm classify visual stimuli as 'subjective' based on distortions?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1088_E1.json:44102d2738ae8c86bd00150d0f0521fd305ae5a8:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1088_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Синтез звуковых ландшафтов для моделирования когнитивного диссонанса.",
+          "en": "Synthesis of soundscapes to model cognitive dissonance."
+        },
+        "exam": {
+          "ru": "Способна ли система сопоставить звуковые паттерны с эмоциональным состоянием персонажа?",
+          "en": "Is the system capable of mapping sound patterns to the character's emotional state?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "21f64bc16b43949fe71b01fbb3eefdb57311ea0254c693e974ee5461a0b64c62"
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1087,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "24921cb13fae4ddfe5dff12adf73c9dec6f90ea0",
+    "path": "data/CINEMA_GEMINI_1087_E1.json",
+    "blob": "fd92bc02c627b526ab70440454df69794f5d951d"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "cd07a51c64ec39c4ea9f98299820d3f76f34aa96",
+    "path": "key-history/metabolism/cinema-gemini-film-1087.json",
+    "blob": "ebc85ba5593edfe307c107efa98d0507de2092c2",
+    "receipt_sha256": "2d3575918b9b3315a0d5ea927f0959aff44c14b49ded60f6759547260c0bcef9",
+    "run_id": "52874890569",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "24921cb13fae4ddfe5dff12adf73c9dec6f90ea0",
+      "path": "data/CINEMA_GEMINI_1087_E1.json",
+      "blob": "fd92bc02c627b526ab70440454df69794f5d951d"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1087_E1.json:fd92bc02c627b526ab70440454df69794f5d951d:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1087_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ сопоставления архивных материалов и игровых сцен для оценки эмоционального воздействия.",
+          "en": "Analysis of the juxtaposition between archival materials and fictional scenes to evaluate emotional impact."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать эмоциональный диссонанс при смене типа визуального ряда?",
+          "en": "Can the system identify emotional dissonance when switching between visual media types?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1087_E1.json:fd92bc02c627b526ab70440454df69794f5d951d:CHRONOS",
+        "mechanism_id": "CINEMA_GEMINI_1087_E1.CHRONOS",
+        "organ": "I0 / CHRONOS",
+        "template": "cost-risk-routing",
+        "hypothesis": {
+          "ru": "Синхронизация исторического времени хроники с субъективным временем персонажа.",
+          "en": "Synchronization of the historical time of the footage with the subjective time of the character."
+        },
+        "exam": {
+          "ru": "Способна ли система отследить темпоральный сдвиг между документальным и художественным слоями?",
+          "en": "Is the system capable of tracking the temporal shift between documentary and fictional layers?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "2e6194f501025469e5cd0d991367af74dce2a5d4b8565e048a33131196f6ad21"
+}

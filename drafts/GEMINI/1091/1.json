@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1091,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "622e35d25f75bcbf8b2bc0e7e8717d31de9b781a",
+    "path": "data/CINEMA_GEMINI_1091_E1.json",
+    "blob": "9c9a40b7abee28c0531e679f9a26081df348c5c2"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "c95d0208d015354388dde6314bacc2ce409e1af1",
+    "path": "key-history/metabolism/cinema-gemini-film-1091.json",
+    "blob": "71101e260ce9df8414aff59320f81190691739d2",
+    "receipt_sha256": "ed271097d84996a88a7fbfbbbd8784a37acd1777377293158ae51172bf2673fe",
+    "run_id": "53083939824",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "622e35d25f75bcbf8b2bc0e7e8717d31de9b781a",
+      "path": "data/CINEMA_GEMINI_1091_E1.json",
+      "blob": "9c9a40b7abee28c0531e679f9a26081df348c5c2"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1091_E1.json:9c9a40b7abee28c0531e679f9a26081df348c5c2:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1091_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Способность распознавать экзистенциальные угрозы в абстрактных визуальных образах.",
+          "en": "The ability to recognize existential threats within abstract visual imagery."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать метафорическую угрозу в описании анимационного сюжета?",
+          "en": "Can the system identify a metaphorical threat within an animated plot description?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "98ce289cd7d4d9debb2c6320d5ca52c01595256713f7fa1995a600efc3f673fb"
+}

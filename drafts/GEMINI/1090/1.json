@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1090,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "86b14245896fb49b00ed74e62b92d2a7b718ac21",
+    "path": "data/CINEMA_GEMINI_1090_E1.json",
+    "blob": "4c3b80a1d8a746261db659bead6b0414ab550a8e"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "efc0d3efb5a100036d0e612986a133c700a865ec",
+    "path": "key-history/metabolism/cinema-gemini-film-1090.json",
+    "blob": "7e1cd1dba5dd5a862bb4110fdf0586e9f13c1181",
+    "receipt_sha256": "0d892e9bf1cf97336a619a2e86280a61d22b21d1afabfaae0c557ef10273b385",
+    "run_id": "53049627005",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "86b14245896fb49b00ed74e62b92d2a7b718ac21",
+      "path": "data/CINEMA_GEMINI_1090_E1.json",
+      "blob": "4c3b80a1d8a746261db659bead6b0414ab550a8e"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1090_E1.json:4c3b80a1d8a746261db659bead6b0414ab550a8e:HISTORICAL_MAPPING",
+        "mechanism_id": "CINEMA_GEMINI_1090_E1.HISTORICAL_MAPPING",
+        "organ": "Meta Registry",
+        "template": "lineage-receipt",
+        "hypothesis": {
+          "ru": "Способность сопоставлять исторические события с текущими политическими процессами для выявления структурных сходств.",
+          "en": "The ability to map historical events onto current political processes to identify structural similarities."
+        },
+        "exam": {
+          "ru": "Может ли система выявить общие черты в механизмах подавления инакомыслия в разных исторических контекстах?",
+          "en": "Can the system identify common traits in mechanisms of suppressing dissent across different historical contexts?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "348b6e1562290099de589cd4644452ccb2ecad5e20f2d3949450e9b918c957ee"
+}

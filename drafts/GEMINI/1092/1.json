@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1092,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "e49d389c8600e663c9405cdbb8bf5089f571eba2",
+    "path": "data/CINEMA_GEMINI_1092_E1.json",
+    "blob": "47f2f597112bb7fa56de2c5aef295418dbc2442c"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "7180ee5c15981816ae6dbaf184d0bc34171ab08d",
+    "path": "key-history/metabolism/cinema-gemini-film-1092.json",
+    "blob": "408f11036da6625b701c4922476cf5fae1e31668",
+    "receipt_sha256": "29fd69d2d60c09480cfcb1913b2b8c0778b9470c55c87857e9aa2037915b023d",
+    "run_id": "53139620190",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "e49d389c8600e663c9405cdbb8bf5089f571eba2",
+      "path": "data/CINEMA_GEMINI_1092_E1.json",
+      "blob": "47f2f597112bb7fa56de2c5aef295418dbc2442c"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1092_E1.json:47f2f597112bb7fa56de2c5aef295418dbc2442c:PRIMITIVISM_DETECTION",
+        "mechanism_id": "CINEMA_GEMINI_1092_E1.PRIMITIVISM_DETECTION",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ паттернов поведения для выявления перехода от социальных норм к атавистическим реакциям.",
+          "en": "Analysis of behavioral patterns to identify the transition from social norms to atavistic reactions."
+        },
+        "exam": {
+          "ru": "Способность классифицировать действия персонажей как 'социальные' или 'первобытные' на основе контекста.",
+          "en": "Ability to classify character actions as 'social' or 'primitive' based on context."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "24de63f621680142ffcf44e7e53b532d4e3e1838c39f9bee70f0356b18426c49"
+}

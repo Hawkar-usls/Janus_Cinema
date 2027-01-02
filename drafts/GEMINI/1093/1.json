@@ -1,0 +1,86 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1093,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "67c4f00319c43fc5d3e6238c12c98f2ac740528f",
+    "path": "data/CINEMA_GEMINI_1093_E1.json",
+    "blob": "64d62b38181c5d0faab6d456081bb52a0fe69ed3"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "ddc98a1fd603da2e13f7c316ae006e5d25384539",
+    "path": "key-history/metabolism/cinema-gemini-film-1093.json",
+    "blob": "d3b0e9a0692a841ce9fb4c4c21d6c6b63dbbb62e",
+    "receipt_sha256": "5d446ea16530001642b524c3bcf5a2b449489b87cd9e17b3378fcd75cb6f6396",
+    "run_id": "53197591326",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "67c4f00319c43fc5d3e6238c12c98f2ac740528f",
+      "path": "data/CINEMA_GEMINI_1093_E1.json",
+      "blob": "64d62b38181c5d0faab6d456081bb52a0fe69ed3"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1093_E1.json:64d62b38181c5d0faab6d456081bb52a0fe69ed3:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1093_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ атмосферного воздействия визуальных образов на восприятие зрителем иррационального.",
+          "en": "Analysis of the atmospheric impact of visual imagery on the viewer's perception of the irrational."
+        },
+        "exam": {
+          "ru": "Определить, как визуальные маркеры ландшафта коррелируют с чувством тревоги.",
+          "en": "Determine how visual markers of the landscape correlate with the sense of unease."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      },
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1093_E1.json:64d62b38181c5d0faab6d456081bb52a0fe69ed3:RETINA",
+        "mechanism_id": "CINEMA_GEMINI_1093_E1.RETINA",
+        "organ": "RETINA / SNAP!",
+        "template": "witness-independence",
+        "hypothesis": {
+          "ru": "Идентификация визуальных паттернов, связанных с репрессией и классовыми различиями.",
+          "en": "Identification of visual patterns associated with repression and class distinctions."
+        },
+        "exam": {
+          "ru": "Выявить визуальные коды, указывающие на социальную иерархию в кадрах с ученицами.",
+          "en": "Identify visual codes indicating social hierarchy in frames featuring the students."
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "9a50ee0201ade1134f922d7aa8a3a6b7cf3bc1a58a64b33e493cbac69d5be91e"
+}

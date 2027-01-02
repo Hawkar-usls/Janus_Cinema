@@ -1,0 +1,64 @@
+{
+  "schema": "janus.cinema.gemini.intake.v1",
+  "film_id": 1094,
+  "epoch": 1,
+  "archive": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "016f43c0967902331db10da9e7ad446aad10b888",
+    "path": "data/CINEMA_GEMINI_1094_E1.json",
+    "blob": "856fe83eabc4a53fc153d1d7490213e985f02d83"
+  },
+  "external_receipt": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "8a437d96ccadcef058e2fd6501c548e1a9ebd922",
+    "path": "key-history/metabolism/cinema-gemini-film-1094.json",
+    "blob": "3d8e522d3f2f8d1bb34a9161d49e2fa71a1ced5e",
+    "receipt_sha256": "8dfd79ee4c6f1a98b0921316ac57af3f5105161cf9645adbd2009c0360360fff",
+    "run_id": "53232486008",
+    "relay": "AUTOMATIC_PULL"
+  },
+  "rubicon": {
+    "status": "COMPILED_PROPOSALS",
+    "source": {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "016f43c0967902331db10da9e7ad446aad10b888",
+      "path": "data/CINEMA_GEMINI_1094_E1.json",
+      "blob": "856fe83eabc4a53fc153d1d7490213e985f02d83"
+    },
+    "source_authentication": "CALLER_PIN_NOT_INDEPENDENTLY_VERIFIED",
+    "classification": "HYPOTHESIS_NOT_AUTHORITY",
+    "candidates": [
+      {
+        "key": "Hawkar-usls/janus-meta-registry:data/CINEMA_GEMINI_1094_E1.json:856fe83eabc4a53fc153d1d7490213e985f02d83:AURA",
+        "mechanism_id": "CINEMA_GEMINI_1094_E1.AURA",
+        "organ": "AURA",
+        "template": "counterexample-revision",
+        "hypothesis": {
+          "ru": "Анализ эмоционального резонанса между персонажами в условиях экзистенциального давления.",
+          "en": "Analysis of emotional resonance between characters under existential pressure."
+        },
+        "exam": {
+          "ru": "Может ли система идентифицировать моменты, где неуверенность пастора блокирует коммуникацию?",
+          "en": "Can the system identify moments where the pastor's uncertainty blocks communication?"
+        },
+        "state": "PROPOSAL_ONLY",
+        "requirements": [
+          "review source and interpretation",
+          "implement isolated adapter",
+          "compare against baseline",
+          "run independent holdout",
+          "human review and explicit admission"
+        ]
+      }
+    ],
+    "native_admission": false,
+    "automatic_execution": false,
+    "authority_delta": 0
+  },
+  "status": "PROPOSAL_QUEUE__SEMANTIC_AND_IMPLEMENTATION_HOLD",
+  "full_film_viewed": false,
+  "native_training": false,
+  "native_admission": false,
+  "paid_budget": 0,
+  "receipt_sha256": "f771b3d3d3944139836e4b0b0b6f42836212edc3bf98b0751e22e300272bd7aa"
+}
